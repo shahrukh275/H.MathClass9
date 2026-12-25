@@ -37,9 +37,11 @@ def main():
         n = ch["num"]
         board_mcq = sum(1 for m in ch.get("mcqs", []) if m.get("source"))
         board_cq = sum(1 for c in ch.get("cqs", []) if c.get("source"))
-        alts = sum(1 for k in ("examples", "exercises") for it in ch.get(k, [])
-                   if it.get("alt"))
-        for kind in ("mcqs", "cqs", "examples", "exercises"):
+        alts = sum(1 for k in ("examples", "activities", "exercises")
+                   for it in ch.get(k, []) if it.get("alt"))
+        cq_alts = sum(1 for c in ch.get("cqs", [])
+                      for p in c.get("part_solutions", []) if p.get("alt"))
+        for kind in ("mcqs", "cqs", "examples", "activities", "exercises"):
             for i, item in enumerate(ch.get(kind, [])):
                 label = "ch%02d %s[%d]" % (n, kind, i)
                 bn = item.get("question") or item.get("statement")
@@ -86,8 +88,11 @@ def main():
                             if not p.get("marks"):
                                 problems.append("%s: part %s without marks"
                                                 % (label, p.get("key")))
+        if n <= 14 and len(ch.get("activities", [])) < 2:
+            problems.append("ch%02d: fewer than two in-text activities" % n)
         stats.append({"chapter": n, "board_mcq": board_mcq, "board_cq": board_cq,
-                      "alt_methods": alts,
+                      "alt_methods": alts, "cq_part_alts": cq_alts,
+                      "activities": len(ch.get("activities", [])),
                       "mcq": len(ch.get("mcqs", [])),
                       "cq": len(ch.get("cqs", [])),
                       "examples": len(ch.get("examples", [])),
@@ -98,6 +103,8 @@ def main():
         "board_mcq": sum(s["board_mcq"] for s in stats),
         "board_cq": sum(s["board_cq"] for s in stats),
         "alt_methods": sum(s["alt_methods"] for s in stats),
+        "cq_part_alts": sum(s["cq_part_alts"] for s in stats),
+        "activities": sum(s["activities"] for s in stats),
         "problems": len(problems),
         "duplicates": len(dupes),
     }

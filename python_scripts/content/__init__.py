@@ -7,6 +7,8 @@ from .board import BOARD
 from .board_cq import BOARD_CQ
 from .board_2025 import BOARD_2025
 from .alt_methods import ALT
+from .activities import ACTIVITIES
+from .cq_part_alts import PART_ALT
 from .figures import FIGURES
 
 CHAPTERS = [
@@ -28,3 +30,14 @@ for _ch in CHAPTERS:
 for _ch in CHAPTERS:
     for _kind, _idx, _alt in ALT.get(_ch["num"], []):
         _ch[_kind][_idx]["alt"] = _alt
+
+# In-text কাজ / নিজে কর tasks, rendered between the examples and the exercise.
+for _ch in CHAPTERS:
+    _ch["activities"] = ACTIVITIES.get(_ch["num"], [])
+
+# Alternative methods for individual board-CQ sub-questions.
+for (_num, _idx, _kind), _alt in PART_ALT.items():
+    _cq = BOARD_CQ[_num][_idx]
+    _hit = [p for p in _cq["part_solutions"] if p["kind"] == _kind]
+    assert _hit, "no part %s in CQ %d/%d" % (_kind, _num, _idx)
+    _hit[0]["alt"] = _alt

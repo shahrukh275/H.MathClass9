@@ -26,8 +26,12 @@ def deck_info(path):
     prs = Presentation(path)
     total = len(prs.slides._sldIdLst)
     hidden = sum(1 for s in prs.slides if s._element.get("show") == "0")
+    timing = sum(1 for s in prs.slides
+                 if s._element.find(
+                     "{http://schemas.openxmlformats.org/presentationml/2006/main}timing")
+                 is not None)
     return {"total": total, "hidden": hidden, "visible": total - hidden,
-            "kb": round(os.path.getsize(path) / 1024, 1)}
+            "timing": timing, "kb": round(os.path.getsize(path) / 1024, 1)}
 
 
 def load_json(name):
@@ -47,8 +51,13 @@ def board_mcq_items():
 
 
 def alt_count(ch):
-    return sum(1 for k in ("examples", "exercises") for it in ch.get(k, [])
-               if it.get("alt"))
+    return sum(1 for k in ("examples", "activities", "exercises")
+               for it in ch.get(k, []) if it.get("alt"))
+
+
+def cq_alt_count(ch):
+    return sum(1 for c in ch.get("cqs", [])
+               for p in c.get("part_solutions", []) if p.get("alt"))
 
 
 def main():
@@ -70,8 +79,10 @@ def main():
     cq_items = [(num, c) for num in sorted(BOARD_CQ) for c in BOARD_CQ[num]]
     n_fig = sum(len(c.get("figures", [])) for c, _, _ in rows)
     n_alt = sum(alt_count(c) for c, _, _ in rows)
-    n_fast = sum(1 for c, _, _ in rows for k in ("examples", "exercises")
+    n_fast = sum(1 for c, _, _ in rows for k in ("examples", "activities", "exercises")
                  for it in c.get(k, []) if it.get("fast"))
+    n_act = sum(len(c.get("activities", [])) for c, _, _ in rows)
+    n_cq_alt = sum(cq_alt_count(c) for c, _, _ in rows)
     n_mcq = sum(len(c.get("mcqs", [])) for c, _, _ in rows)
     n_cq = sum(len(c.get("cqs", [])) for c, _, _ in rows)
     for d in ("progress_tracker", "textbook_analysis", "documentation",
@@ -125,18 +136,18 @@ def main():
     L = ["# Syllabus Progress — NCTB Class 9-10 Higher Mathematics (2026)", ""]
     L.append("Generated from the actual `.pptx` files (slide counts measured, not estimated).")
     L.append("")
-    L.append("| # | Chapter (BN) | Chapter (EN) | BN slides | EN slides | Board MCQ | Board CQ | Alt methods | Figures |")
-    L.append("|---|---|---|---|---|---|---|---|---|")
+    L.append("| # | Chapter (BN) | Chapter (EN) | BN slides | EN slides | Activities | Board MCQ | Board CQ | Alt methods | Figures |")
+    L.append("|---|---|---|---|---|---|---|---|---|---|")
     tot = 0
     for ch, bn, en in rows:
         tot += bn["total"]
         n_bm = len(BOARD.get(ch["num"], [])) + len(BOARD_2025.get(ch["num"], []))
-        L.append("| %d | %s | %s | %d (%d+%d) | %d (%d+%d) | %d | %d | %d | %d |" % (
+        L.append("| %d | %s | %s | %d (%d+%d) | %d (%d+%d) | %d | %d | %d | %d | %d |" % (
             ch["num"], ch["title"]["bn"], ch["title"]["en"],
             bn["total"], bn["visible"], bn["hidden"],
             en["total"], en["visible"], en["hidden"],
-            n_bm, len(BOARD_CQ.get(ch["num"], [])), alt_count(ch),
-            len(ch.get("figures", []))))
+            len(ch.get("activities", [])), n_bm, len(BOARD_CQ.get(ch["num"], [])),
+            alt_count(ch) + cq_alt_count(ch), len(ch.get("figures", []))))
     L.append("")
     L.append("Total slides across the 15 bilingual chapter decks: **%d** (×2 editions)." % tot)
     L.append("Master index decks: `HigherMath_Master_Bangla.pptx`, `HigherMath_Master_English.pptx`.")
@@ -156,12 +167,14 @@ def main():
     L.append("| Theorems / proofs | Included where the chapter requires (geometry, algebra) |")
     L.append("| Examples | %d worked examples, animated |"
              % sum(len(c.get("examples", [])) for c, _, _ in rows))
+    L.append("| In-text কাজ ও নিজে কর | %d tasks, animated, each with its own buttons |" % n_act)
     L.append("| Exercises | %d exercise solutions, animated |"
              % sum(len(c.get("exercises", [])) for c, _, _ in rows))
     L.append("| MCQ | %d total, of which %d are verified board MCQs |" % (n_mcq, len(mcq_items)))
     L.append("| CQ | %d total, of which %d are verified board CQs (per-part solutions) |"
              % (n_cq, len(cq_items)))
-    L.append("| Alternative methods | %d (the conventional method stays the default) |" % n_alt)
+    L.append("| Alternative methods | %d on examples/activities/exercises + %d on board CQ parts |"
+             % (n_alt, n_cq_alt))
     L.append("| Fastest-method shortcuts | %d |" % n_fast)
     L.append("| Diagrams | %d rendered figures embedded (Pillow, 16:9) |" % n_fig)
     L.append("| Bangla PowerPoint | Complete (%d files) |" % (len(rows) + 1))
@@ -345,19 +358,58 @@ def main():
 
     # ---- chapter_inventory.md --------------------------------------------
     L = ["# Chapter Inventory", ""]
-    L.append("| # | Bangla title | English title | BN pages | EN pages | Concepts | Formulas | Examples | Exercises | MCQ | Board MCQ | Board CQ | Alt | Figures |")
-    L.append("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
+    L.append("| # | Bangla title | English title | BN pages | EN pages | Concepts | Formulas | Examples | Activities | Exercises | MCQ | Board MCQ | Board CQ | Alt | Figures |")
+    L.append("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
     for ch, _, _ in rows:
-        L.append("| %d | %s | %s | %s | %s | %d | %d | %d | %d | %d | %d | %d | %d | %d |" % (
+        L.append("| %d | %s | %s | %s | %s | %d | %d | %d | %d | %d | %d | %d | %d | %d | %d |" % (
             ch["num"], ch["title"]["bn"], ch["title"]["en"],
             ch["pages"]["bn"], ch["pages"]["en"],
             len(ch["concepts"]), len(ch["formulas"]["bn"]),
-            len(ch.get("examples", [])), len(ch.get("exercises", [])),
-            len(ch.get("mcqs", [])),
+            len(ch.get("examples", [])), len(ch.get("activities", [])),
+            len(ch.get("exercises", [])), len(ch.get("mcqs", [])),
             len(BOARD.get(ch["num"], [])) + len(BOARD_2025.get(ch["num"], [])),
-            len(BOARD_CQ.get(ch["num"], [])), alt_count(ch),
+            len(BOARD_CQ.get(ch["num"], [])), alt_count(ch) + cq_alt_count(ch),
             len(ch.get("figures", []))))
     with open(os.path.join(ROOT, "textbook_analysis", "chapter_inventory.md"), "w") as f:
+        f.write("\n".join(L) + "\n")
+
+    # ---- textbook_analysis/coverage_checklist.md --------------------------
+    L = ["# Chapter Coverage Checklist", ""]
+    L.append("Each row is checked against the built deck, not against intent. A chapter is")
+    L.append("marked complete only when every column is ticked.")
+    L.append("")
+    L.append("| # | Concepts | Formulas | Examples | কাজ/নিজে কর | Exercises | MCQ | Board CQ | Figures | Hidden solutions | Line-by-line timing | Complete |")
+    L.append("|---|---|---|---|---|---|---|---|---|---|---|---|")
+    for ch, bn, en in rows:
+        cells = [
+            len(ch["concepts"]) > 0,
+            len(ch["formulas"]["bn"]) > 0,
+            len(ch.get("examples", [])) > 0,
+            len(ch.get("activities", [])) > 0,
+            len(ch.get("exercises", [])) > 0,
+            len(ch.get("mcqs", [])) > 0,
+            len(BOARD_CQ.get(ch["num"], [])) > 0,
+            len(ch.get("figures", [])) > 0,
+            bn["hidden"] > 0,
+            bn["timing"] > 0,
+        ]
+        # Biographies have no exercise or board question; chapter 6 had no 2025
+        # board CQ stimulus in any board paper. Mark those cells not-applicable
+        # rather than silently ticking them.
+        if ch["num"] == 15:
+            for i in (2, 3, 4, 6):
+                cells[i] = None
+        if ch["num"] == 6:
+            cells[6] = None
+        mark = {True: "yes", False: "NO", None: "n/a"}
+        L.append("| %d | %s | %s | %s | %s | %s | %s | %s | %s | %s | %s | %s |" % tuple(
+            [ch["num"]] + [mark[c] for c in cells]
+            + ["yes" if all(c is not False for c in cells) else "NO"]))
+    L.append("")
+    L.append("Notes: chapter 15 (mathematicians) is a biography chapter with no exercise or")
+    L.append("board question; chapter 6 has board MCQs but no 2025 board CQ stimulus. Both")
+    L.append("exceptions are deliberate and are not counted as missing content.")
+    with open(os.path.join(ROOT, "textbook_analysis", "coverage_checklist.md"), "w") as f:
         f.write("\n".join(L) + "\n")
 
     print("docs written; board mcq:", len(mcq_items), "board cq:", len(cq_items),

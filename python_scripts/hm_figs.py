@@ -567,10 +567,46 @@ def relation_semicircle():
     f.text((250, 386), "centre (0,0), radius 8", 32, INK, bold=False)
     return f.save("relation_semicircle.png")
 
+
+def math_timeline():
+    """Six mathematicians from the NCTB biography chapter, on one time line."""
+    f = Fig()
+    f.title("Six mathematicians of the NCTB biography chapter")
+    y = 760
+    f.line((200, y), (2200, y), HEAD, 8)
+    people = [
+        ("Pythagoras", "c. 570-495 BC", "Pythagoras theorem"),
+        ("Euclid", "c. 300 BC", "axiomatic geometry"),
+        ("Al-Khwarizmi", "c. 780-850", "algebra, al-jabr"),
+        ("Descartes", "1596-1650", "coordinates"),
+        ("Euler", "1707-1783", "e, i, graphs"),
+        ("Ramanujan", "1887-1920", "number theory"),
+    ]
+    n = len(people)
+    for i, (name, life, note) in enumerate(people):
+        x = 300 + i * ((2050 - 300) / (n - 1))
+        f.line((x, y - 22), (x, y + 22), ROYAL, 6)
+        f.dot((x, y), 13, ROYAL)
+        if i % 2 == 0:
+            f.text((x, y - 130), name, 40, HEAD)
+            f.text((x, y - 74), life, 30, ROYAL, bold=False)
+            f.text((x, y - 210), note, 28, INK, bold=False)
+        else:
+            f.text((x, y + 96), name, 40, HEAD)
+            f.text((x, y + 150), life, 30, ROYAL, bold=False)
+            f.text((x, y + 214), note, 28, INK, bold=False)
+    f.text((250, y + 350), "Each name is treated in the chapter with dates, country and",
+           32, INK, anchor="lm", bold=False)
+    f.text((250, y + 400), "the contribution that still appears in this textbook.",
+           32, INK, anchor="lm", bold=False)
+    return f.save("math_timeline.png")
+
+
 if __name__ == "__main__":
     for fn in (right_triangle, exterior_angle, triangle_construction, angle_bisector,
                coordinate_line, unit_circle, sine_graph, solids, venn_sets,
                circle_theorems, quadratic_parabola, inequality_line, exp_log_graphs,
                pascal_triangle, vector_addition, probability_tree, series_convergence,
-               square_identity, relation_semicircle):
+               square_identity, relation_semicircle,
+               math_timeline):
         print(fn.__name__, "->", fn())

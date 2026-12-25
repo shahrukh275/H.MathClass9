@@ -363,6 +363,79 @@ ck("CQ2025 Ch14 three white without replacement",
 
 
 
+# ---- In-text কাজ / নিজে কর (chapter activities) ---------------------------
+_A1 = set(range(1, 11))
+_B1 = {x for x in _A1 if x % 2 == 0}
+ck("ACT Ch1 |A∩B|", len(_A1 & _B1), 5)
+ck("ACT Ch1 |A\\B|", len(_A1 - _B1), 5)
+ck("ACT Ch1 |P(A)|", 2 ** len(_A1), 1024)
+ck("ACT Ch1 f(-2) of x²-2x+3", (-2) ** 2 - 2 * (-2) + 3, 11)
+ck("ACT Ch1 range of x²-2x+3 on [0,3]",
+   [min((x - 1) ** 2 + 2 for x in (0, 1, 3)), max((x - 1) ** 2 + 2 for x in (0, 1, 3))], [2, 6])
+ck("ACT Ch1 25+18-7", 25 + 18 - 7, 36)
+ck("ACT Ch1 40-36", 40 - 36, 4)
+def _synth(coeffs, zero):
+    out = [coeffs[0]]
+    for c in coeffs[1:]:
+        out.append(c + out[-1] * zero)
+    return out[:-1], out[-1]
+ck("ACT Ch2 synthetic quotient/remainder", _synth([1, 2, -5, -6], 2), ([1, 4, 3], 0))
+ck("ACT Ch2 roots of x³-7x+6",
+   sorted(r for r in (-3, -2, -1, 0, 1, 2, 3) if r ** 3 - 7 * r + 6 == 0), [-3, 1, 2])
+ck("ACT Ch2 a³+b³+c³=3abc for (2,-5,3)", 2 ** 3 + (-5) ** 3 + 3 ** 3, 3 * 2 * (-5) * 3)
+ck("ACT Ch3 third angle", 180 - 50 - 60, 70)
+ck("ACT Ch3 exterior at C", 50 + 60, 110)
+ck("ACT Ch3 9-12-15 right triangle", 9 ** 2 + 12 ** 2 == 15 ** 2, True)
+ck("ACT Ch3 perimeter of larger", Fraction(45 * 6, 5), 54)
+ck("ACT Ch4 parts of 6 in 2:3", (Fraction(6 * 2, 5), Fraction(6 * 3, 5)), (Fraction(12, 5), Fraction(18, 5)))
+ck("ACT Ch4 4-5-6 satisfies triangle inequality", 4 + 5 > 6 and 4 + 6 > 5 and 5 + 6 > 4, True)
+ck("ACT Ch5 roots of 3x²-2x-1", quad_roots(3, -2, -1), sorted([Fraction(1), Fraction(-1, 3)]))
+ck("ACT Ch5 1/α+1/β", Fraction(7, 2) / Fraction(3, 2), Fraction(7, 3))
+_x1, _x2 = 2 - math.sqrt(3), 2 + math.sqrt(3)
+ck("ACT Ch5 sum/product of 2±√3", (round(_x1 + _x2, 9), round(_x1 * _x2, 9)), (4.0, 1.0))
+ck("ACT Ch6 3x-5<2x+1 -> x<6", (3 * 5.99 - 5 < 2 * 5.99 + 1) and not (3 * 6.01 - 5 < 2 * 6.01 + 1), True)
+ck("ACT Ch6 x²-x-6≥0 outside [-2,3]",
+   [(x * x - x - 6 >= 0) for x in (-3, -2, 0, 3, 4)], [True, True, False, True, True])
+ck("ACT Ch6 |2x-3|<=5 -> [-1,4]",
+   [(abs(2 * x - 3) <= 5) for x in (-1.5, -1, 4, 4.5)], [False, True, True, False])
+_x1, _x2 = 2 - math.sqrt(3), 2 + math.sqrt(3)
+ck("ACT Ch7 S6", 3 * (2 ** 6 - 1) // (2 - 1), 189)
+ck("ACT Ch7 1/3+1/9+...", Fraction(1, 3) / (1 - Fraction(1, 3)), Fraction(1, 2))
+ck("ACT Ch7 0.4545... = 5/11", Fraction(45, 99), Fraction(5, 11))
+ck("ACT Ch8 135° in radians", round(135 * math.pi / 180, 9), round(3 * math.pi / 4, 9))
+ck("ACT Ch8 5π/6 in degrees", round((5 * math.pi / 6) * 180 / math.pi, 9), 150.0)
+ck("ACT Ch8 5-12-13 triangle", (round(math.sqrt(1 - (5 / 13) ** 2), 9), round((5 / 13) / (12 / 13), 9)), (round(12 / 13, 9), round(5 / 12, 9)))
+_th = 0.7
+ck("ACT Ch8 sin2θ/(1+cos2θ)=tanθ",
+   round(math.sin(2 * _th) / (1 + math.cos(2 * _th)), 9), round(math.tan(_th), 9))
+ck("ACT Ch9 log3(81), log2(1/8), log5(1)",
+   (round(math.log(81, 3), 9), round(math.log(1 / 8, 2), 9), round(math.log(1, 5), 9)), (4.0, -3.0, 0.0))
+ck("ACT Ch9 5^(x+1)=125 -> x", round(math.log(125, 5) - 1, 9), 2.0)
+ck("ACT Ch9 log2 16 + log2 4 - log2 8", 4 + 2 - 3, 3)
+ck("ACT Ch10 (x-2)^5 coefficients",
+   [comb(5, r) * (-2) ** r for r in range(6)], [1, -10, 40, -80, 80, -32])
+ck("ACT Ch10 x-free term of (x+2/x²)^6", comb(6, 2) * 2 ** 2, 60)
+ck("ACT Ch10 coeff x^4 of (1+2x)^7", comb(7, 4) * 2 ** 4, 560)
+ck("ACT Ch11 distance A(2,-3) B(-1,1)", round(math.hypot(3, 4), 9), 5.0)
+ck("ACT Ch11 line through (3,-2) slope 4", (-2) - 4 * 3, -14)
+ck("ACT Ch11 intercepts", (Fraction(14, 4), -14), (Fraction(7, 2), -14))
+ck("ACT Ch11 area of O(0,0) A(5,0) B(0,4)", Fraction(1, 2) * 5 * 4, 10)
+ck("ACT Ch12 |3i-4j|", round(math.hypot(3, 4), 9), 5.0)
+ck("ACT Ch12 (2,3)·(3,-2)", 2 * 3 + 3 * (-2), 0)
+ck("ACT Ch12 parallel (1,2),(2,k) -> k", Fraction(2 * 2, 1), 4)
+ck("ACT Ch13 cuboid V and surface", (5 * 4 * 3, 2 * (20 + 12 + 15)), (60, 94))
+ck("ACT Ch13 cylinder V and CSA r=7 h=10",
+   (round(math.pi * 49 * 10, 6), round(2 * math.pi * 7 * 10, 6)),
+   (round(490 * math.pi, 6), round(140 * math.pi, 6)))
+ck("ACT Ch13 sphere r=6 V and surface",
+   (round(4 / 3 * math.pi * 216, 6), round(4 * math.pi * 36, 6)),
+   (round(288 * math.pi, 6), round(144 * math.pi, 6)))
+ck("ACT Ch14 P(prime) and P(>4)", (Fraction(3, 6), Fraction(2, 6)), (Fraction(1, 2), Fraction(1, 3)))
+ck("ACT Ch14 P(exactly one head)", Fraction(2, 4), Fraction(1, 2))
+ck("ACT Ch14 P(red or king)", Fraction(26 + 4 - 2, 52), Fraction(7, 13))
+
+
+
 def main():
     passed = sum(1 for c in checks if c["ok"])
     summary = {"checks": len(checks), "passed": passed, "failed": len(checks) - passed}

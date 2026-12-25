@@ -10,7 +10,7 @@ python hm_run.py all      # 30 chapter decks
 python hm_index.py        # 2 master index decks
 python qa_validate.py     # -> quality_assurance/structural_qa.json
 python qa_math.py         # -> quality_assurance/math_qa.json
-python qa_content.py      # -> quality_assurance/content_qa.json
+python qa_content.py      # -> quality_assurance/content_qa.json (provenance, duplicates, coverage)
 python hm_figs.py         # renders diagrams -> ../diagrams (Pillow)
 python hm_docs.py         # regenerates the *.md reports
 python fetch_board.py     # re-scrapes the board bank -> verified_board_questions/raw.json
@@ -18,7 +18,7 @@ python hm_run.py 5        # single chapter
 ```
 
 Order matters: `hm_figs.py` → `hm_run.py` → `hm_index.py` → the three QA scripts →
-`hm_docs.py` (the docs read the QA JSON files and the built decks).
+`hm_docs.py` (the docs read the QA JSON files and the built decks). `hm_docs.py` also writes `textbook_analysis/coverage_checklist.md` from measured deck contents.
 
 ## Critical conventions (learned the hard way)
 - **Mixed-script text must be split into script-pure runs.** `Deck._add_runs` splits Bengali vs Latin/math and assigns the Bengali font to Bengali runs and Arial to Latin runs, setting `a:latin/a:ea/a:cs` in that schema order plus `lang`/`altLang`. Without this, inline math adjacent to Bengali is reordered/garbled in renderers.
@@ -32,7 +32,7 @@ Order matters: `hm_figs.py` → `hm_run.py` → `hm_index.py` → the three QA s
 - **SymPy and matplotlib both segfault on import** in this container. Math QA is pure Python (`fractions`, `math`) and diagrams are drawn with Pillow (`hm_figs.py`). Do not reintroduce either library.
 - Board MCQs live in `content/board.py` (Dhaka 2025) and `content/board_2025.py` (2025 papers of nine boards + four triangle-centre items); board CQs live in `content/board_cq.py`. All three are merged into chapters by `content/__init__.py`. Keep the source string and never add a board badge to an AI-authored question.
 - Board CQs are stored per sub-question (`parts` + `part_solutions`); the build gives each part its own hidden, animated solution slide and button.
-- Alternative methods live in `content/alt_methods.py` keyed by (chapter, kind, index); the conventional method must stay the default `std` solution.
+- Alternative methods live in `content/alt_methods.py` keyed by (chapter, kind, index); the conventional method must stay the default `std` solution. In-text কাজ / নিজে কর tasks live in `content/activities.py` and per-part board-CQ alternatives in `content/cq_part_alts.py` keyed by (chapter, cq index, part label).
 - Every hidden solution slide gets an explicit Hide Solution button from `Deck.finalize`. `qa_validate.py` asserts it, plus shape bounds, hidden-slide reachability and a solution link on every question slide. Do not weaken those assertions to make a build pass.
 - Concept, formula and callout slides reveal paragraph by paragraph via `animate_paragraph_sequence`; keep new slide types animated if they contain a line-by-line body.
 - Noto Sans Bengali is installed via `fonts-beng`.

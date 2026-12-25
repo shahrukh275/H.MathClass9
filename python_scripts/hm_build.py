@@ -22,6 +22,7 @@ T = {
         "formulas": "সূত্র সংকলন",
         "figures": "চিত্র ও গ্রাফ",
         "examples": "উদাহরণ ও সমাধান",
+        "activities": "কাজ ও নিজে কর",
         "exercises": "অনুশীলনীর সমাধান",
         "mcq": "বহুনির্বাচনি (MCQ) — বোর্ড-ধাঁচ",
         "cq": "সৃজনশীল প্রশ্ন (CQ) — বোর্ড-ধাঁচ",
@@ -44,6 +45,7 @@ T = {
         "formulas": "Formula Summary",
         "figures": "Diagrams & Graphs",
         "examples": "Worked Examples",
+        "activities": "Activities & Self-Practice",
         "exercises": "Exercise Solutions",
         "mcq": "Multiple Choice (MCQ) — Board style",
         "cq": "Creative Questions (CQ) — Board style",
@@ -101,45 +103,30 @@ def emit(deck, ch, lang, sibling):
                         L(fg.get("caption"), lang) if fg.get("caption") else None,
                         kicker=t["figures"])
 
-    # Examples
-    if ch.get("examples"):
-        sec = deck.section_header(t["examples"], section="examples")
-        sections.append((t["examples"], sec))
-        for ex in ch["examples"]:
+    # Examples, in-text activities and exercises share one layout
+    def problem_block(key):
+        if not ch.get(key):
+            return
+        sec = deck.section_header(t[key], section=key)
+        sections.append((t[key], sec))
+        for ex in ch[key]:
             h = deck.question(L(ex["title"], lang), L(ex["statement"], lang),
                               L(ex.get("given"), lang) if ex.get("given") else None,
                               L(ex.get("ask"), lang) if ex.get("ask") else None,
                               kicker=L(ex["title"], lang))
             specs = []
-            for key, lab, fill in (("std", t["show_std"], "2563EB"),
-                                   ("alt", t["show_alt"], "0F172A"),
-                                   ("fast", t["show_fast"], "F59E0B")):
-                if ex.get(key):
-                    d = L(ex[key], lang)
+            for vkey, lab, fill in (("std", t["show_std"], "2563EB"),
+                                    ("alt", t["show_alt"], "0F172A"),
+                                    ("fast", t["show_fast"], "F59E0B")):
+                if ex.get(vkey):
+                    d = L(ex[vkey], lang)
                     deck.solution(h, L(ex["title"], lang) + " — " + lab,
-                                  d["steps"], d["answer"], kind=key)
-                    specs.append((lab, key, fill))
+                                  d["steps"], d["answer"], kind=vkey)
+                    specs.append((lab, vkey, fill))
             deck.add_reveal_buttons(h, specs)
 
-    # Exercises
-    if ch.get("exercises"):
-        sec = deck.section_header(t["exercises"], section="exercises")
-        sections.append((t["exercises"], sec))
-        for ex in ch["exercises"]:
-            h = deck.question(L(ex["title"], lang), L(ex["statement"], lang),
-                              L(ex.get("given"), lang) if ex.get("given") else None,
-                              L(ex.get("ask"), lang) if ex.get("ask") else None,
-                              kicker=L(ex["title"], lang))
-            specs = []
-            for key, lab, fill in (("std", t["show_std"], "2563EB"),
-                                   ("alt", t["show_alt"], "0F172A"),
-                                   ("fast", t["show_fast"], "F59E0B")):
-                if ex.get(key):
-                    d = L(ex[key], lang)
-                    deck.solution(h, L(ex["title"], lang) + " — " + lab,
-                                  d["steps"], d["answer"], kind=key)
-                    specs.append((lab, key, fill))
-            deck.add_reveal_buttons(h, specs)
+    for block in ("examples", "activities", "exercises"):
+        problem_block(block)
 
     # MCQs
     if ch.get("mcqs"):
@@ -172,6 +159,14 @@ def emit(deck, ch, lang, sibling):
                                   d["steps"], d["answer"], kind=ps["kind"],
                                   source=src)
                     specs.append((label, ps["kind"], "2563EB"))
+                    if ps.get("alt"):
+                        ad = L(ps["alt"], lang)
+                        akey = ps["kind"] + "_alt"
+                        deck.solution(h, "%s — (%s) %s" % (
+                            L(c["title"], lang), ps["kind"], t["alt"]),
+                            ad["steps"], ad["answer"], kind=akey, source=src)
+                        specs.append(("(%s) %s" % (ps["kind"], t["show_alt"]),
+                                      akey, "0F172A"))
             else:
                 for key, lab, fill in (("std", t["show_std"], "2563EB"),
                                        ("alt", t["show_alt"], "0F172A"),

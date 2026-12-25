@@ -132,5 +132,13 @@ _MORE = {
                      "en": "Four equally likely outcomes HH, HT, TH, TT, each with probability 1/4."}},
     ],
 }
+_MORE[15] = [
+    {"title": {"bn": "ছয় গণিতবিদের সময়রেখা",
+               "en": "Time Line of Six Mathematicians"},
+     "img": "math_timeline.png",
+     "caption": {"bn": "পিথাগোরাস, ইউক্লিড, আল-খোয়ারিজমি, দেকার্ত, অয়লার ও রামানুজন — অধ্যায়ে প্রত্যেকের অবদান আলোচিত।",
+                 "en": "Pythagoras, Euclid, Al-Khwarizmi, Descartes, Euler and Ramanujan — each is discussed in the chapter."}},
+]
+
 for _k, _v in _MORE.items():
     FIGURES.setdefault(_k, []).extend(_v)

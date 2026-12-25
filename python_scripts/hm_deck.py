@@ -450,18 +450,34 @@ class Deck:
         return s
 
     def add_reveal_buttons(self, handle, specs):
-        """specs = list of (label, kind, fill). Link to already-built solutions."""
+        """specs = list of (label, kind, fill); one button per hidden solution.
+
+        One to three buttons sit in a single row; four or more wrap onto a
+        second row with narrower buttons so nothing runs off the slide.
+        """
+        if not specs:
+            return
         q = handle["question"]
         y = handle.get("buttons_y", Inches(5.45))
         n = len(specs)
-        total_w = Inches(3.7)
-        gap = Inches(0.2)
-        x = (SLIDE_W - (total_w * n + gap * (n - 1))) / 2
-        for label, kind, fill in specs:
+        gap = Inches(0.16)
+        per_row = n if n <= 3 else (n + 1) // 2
+        rows = 1 if n <= 3 else 2
+        avail = SLIDE_W - Inches(1.0)
+        total_w = min(Inches(3.7), (avail - gap * (per_row - 1)) / per_row)
+        size = 13 if n <= 3 else 11
+        h = Inches(0.62) if rows == 1 else Inches(0.5)
+        if rows == 2:
+            # lift the block so the second row clears the page number / nav bar
+            y = min(y, Inches(4.95))
+        for i, (label, kind, fill) in enumerate(specs):
+            row, col = i // per_row, i % per_row
+            in_row = min(per_row, n - row * per_row)
+            row_w = total_w * in_row + gap * (in_row - 1)
+            x = (SLIDE_W - row_w) / 2 + col * (total_w + gap)
             tgt = handle.get("solutions", {}).get(kind)
-            self._button(q, x, y, total_w, Inches(0.62), label, fill, WHITE,
-                         target=tgt, size=13)
-            x += total_w + gap
+            self._button(q, x, y + row * (h + Inches(0.08)), total_w, h,
+                         label, fill, WHITE, target=tgt, size=size)
 
     def mcq(self, title, question, options, answer, solution_steps, kicker=None,
             source=None):

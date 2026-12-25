@@ -1,7 +1,7 @@
 {
   "summary": {
-    "checks": 171,
-    "passed": 171,
+    "checks": 219,
+    "passed": 219,
     "failed": 0
   },
   "checks": [
@@ -1200,6 +1200,342 @@
       "ok": true,
       "got": "3/287",
       "want": "3/287",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch1 |A∩B|",
+      "ok": true,
+      "got": "5",
+      "want": "5",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch1 |A\\B|",
+      "ok": true,
+      "got": "5",
+      "want": "5",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch1 |P(A)|",
+      "ok": true,
+      "got": "1024",
+      "want": "1024",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch1 f(-2) of x²-2x+3",
+      "ok": true,
+      "got": "11",
+      "want": "11",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch1 range of x²-2x+3 on [0,3]",
+      "ok": true,
+      "got": "[2, 6]",
+      "want": "[2, 6]",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch1 25+18-7",
+      "ok": true,
+      "got": "36",
+      "want": "36",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch1 40-36",
+      "ok": true,
+      "got": "4",
+      "want": "4",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch2 synthetic quotient/remainder",
+      "ok": true,
+      "got": "([1, 4, 3], 0)",
+      "want": "([1, 4, 3], 0)",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch2 roots of x³-7x+6",
+      "ok": true,
+      "got": "[-3, 1, 2]",
+      "want": "[-3, 1, 2]",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch2 a³+b³+c³=3abc for (2,-5,3)",
+      "ok": true,
+      "got": "-90",
+      "want": "-90",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch3 third angle",
+      "ok": true,
+      "got": "70",
+      "want": "70",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch3 exterior at C",
+      "ok": true,
+      "got": "110",
+      "want": "110",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch3 9-12-15 right triangle",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch3 perimeter of larger",
+      "ok": true,
+      "got": "54",
+      "want": "54",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch4 parts of 6 in 2:3",
+      "ok": true,
+      "got": "(Fraction(12, 5), Fraction(18, 5))",
+      "want": "(Fraction(12, 5), Fraction(18, 5))",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch4 4-5-6 satisfies triangle inequality",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch5 roots of 3x²-2x-1",
+      "ok": true,
+      "got": "[Fraction(-1, 3), Fraction(1, 1)]",
+      "want": "[Fraction(-1, 3), Fraction(1, 1)]",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch5 1/α+1/β",
+      "ok": true,
+      "got": "7/3",
+      "want": "7/3",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch5 sum/product of 2±√3",
+      "ok": true,
+      "got": "(4.0, 1.0)",
+      "want": "(4.0, 1.0)",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch6 3x-5<2x+1 -> x<6",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch6 x²-x-6≥0 outside [-2,3]",
+      "ok": true,
+      "got": "[True, True, False, True, True]",
+      "want": "[True, True, False, True, True]",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch6 |2x-3|<=5 -> [-1,4]",
+      "ok": true,
+      "got": "[False, True, True, False]",
+      "want": "[False, True, True, False]",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch7 S6",
+      "ok": true,
+      "got": "189",
+      "want": "189",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch7 1/3+1/9+...",
+      "ok": true,
+      "got": "1/2",
+      "want": "1/2",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch7 0.4545... = 5/11",
+      "ok": true,
+      "got": "5/11",
+      "want": "5/11",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch8 135° in radians",
+      "ok": true,
+      "got": "2.35619449",
+      "want": "2.35619449",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch8 5π/6 in degrees",
+      "ok": true,
+      "got": "150.0",
+      "want": "150.0",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch8 5-12-13 triangle",
+      "ok": true,
+      "got": "(0.923076923, 0.416666667)",
+      "want": "(0.923076923, 0.416666667)",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch8 sin2θ/(1+cos2θ)=tanθ",
+      "ok": true,
+      "got": "0.84228838",
+      "want": "0.84228838",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch9 log3(81), log2(1/8), log5(1)",
+      "ok": true,
+      "got": "(4.0, -3.0, 0.0)",
+      "want": "(4.0, -3.0, 0.0)",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch9 5^(x+1)=125 -> x",
+      "ok": true,
+      "got": "2.0",
+      "want": "2.0",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch9 log2 16 + log2 4 - log2 8",
+      "ok": true,
+      "got": "3",
+      "want": "3",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch10 (x-2)^5 coefficients",
+      "ok": true,
+      "got": "[1, -10, 40, -80, 80, -32]",
+      "want": "[1, -10, 40, -80, 80, -32]",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch10 x-free term of (x+2/x²)^6",
+      "ok": true,
+      "got": "60",
+      "want": "60",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch10 coeff x^4 of (1+2x)^7",
+      "ok": true,
+      "got": "560",
+      "want": "560",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch11 distance A(2,-3) B(-1,1)",
+      "ok": true,
+      "got": "5.0",
+      "want": "5.0",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch11 line through (3,-2) slope 4",
+      "ok": true,
+      "got": "-14",
+      "want": "-14",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch11 intercepts",
+      "ok": true,
+      "got": "(Fraction(7, 2), -14)",
+      "want": "(Fraction(7, 2), -14)",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch11 area of O(0,0) A(5,0) B(0,4)",
+      "ok": true,
+      "got": "10",
+      "want": "10",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch12 |3i-4j|",
+      "ok": true,
+      "got": "5.0",
+      "want": "5.0",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch12 (2,3)·(3,-2)",
+      "ok": true,
+      "got": "0",
+      "want": "0",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch12 parallel (1,2),(2,k) -> k",
+      "ok": true,
+      "got": "4",
+      "want": "4",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch13 cuboid V and surface",
+      "ok": true,
+      "got": "(60, 94)",
+      "want": "(60, 94)",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch13 cylinder V and CSA r=7 h=10",
+      "ok": true,
+      "got": "(1539.3804, 439.822972)",
+      "want": "(1539.3804, 439.822972)",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch13 sphere r=6 V and surface",
+      "ok": true,
+      "got": "(904.778684, 452.389342)",
+      "want": "(904.778684, 452.389342)",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch14 P(prime) and P(>4)",
+      "ok": true,
+      "got": "(Fraction(1, 2), Fraction(1, 3))",
+      "want": "(Fraction(1, 2), Fraction(1, 3))",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch14 P(exactly one head)",
+      "ok": true,
+      "got": "1/2",
+      "want": "1/2",
+      "note": ""
+    },
+    {
+      "name": "ACT Ch14 P(red or king)",
+      "ok": true,
+      "got": "7/13",
+      "want": "7/13",
       "note": ""
     }
   ]

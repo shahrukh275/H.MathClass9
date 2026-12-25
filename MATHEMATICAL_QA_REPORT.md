@@ -2,7 +2,7 @@
 
 Independent recomputation with pure-Python exact arithmetic (`python_scripts/qa_math.py`).
 
-**Result: 171/171 checks passed, 0 failed.**
+**Result: 219/219 checks passed, 0 failed.**
 
 ## Verification findings
 
@@ -188,3 +188,51 @@ Independent recomputation with pure-Python exact arithmetic (`python_scripts/qa_
 | CQ2025 Ch14 die odd or prime | PASS |
 | CQ2025 Ch14 P(yellow)-P(not black) | PASS |
 | CQ2025 Ch14 three white without replacement | PASS |
+| ACT Ch1 |A∩B| | PASS |
+| ACT Ch1 |A\B| | PASS |
+| ACT Ch1 |P(A)| | PASS |
+| ACT Ch1 f(-2) of x²-2x+3 | PASS |
+| ACT Ch1 range of x²-2x+3 on [0,3] | PASS |
+| ACT Ch1 25+18-7 | PASS |
+| ACT Ch1 40-36 | PASS |
+| ACT Ch2 synthetic quotient/remainder | PASS |
+| ACT Ch2 roots of x³-7x+6 | PASS |
+| ACT Ch2 a³+b³+c³=3abc for (2,-5,3) | PASS |
+| ACT Ch3 third angle | PASS |
+| ACT Ch3 exterior at C | PASS |
+| ACT Ch3 9-12-15 right triangle | PASS |
+| ACT Ch3 perimeter of larger | PASS |
+| ACT Ch4 parts of 6 in 2:3 | PASS |
+| ACT Ch4 4-5-6 satisfies triangle inequality | PASS |
+| ACT Ch5 roots of 3x²-2x-1 | PASS |
+| ACT Ch5 1/α+1/β | PASS |
+| ACT Ch5 sum/product of 2±√3 | PASS |
+| ACT Ch6 3x-5<2x+1 -> x<6 | PASS |
+| ACT Ch6 x²-x-6≥0 outside [-2,3] | PASS |
+| ACT Ch6 |2x-3|<=5 -> [-1,4] | PASS |
+| ACT Ch7 S6 | PASS |
+| ACT Ch7 1/3+1/9+... | PASS |
+| ACT Ch7 0.4545... = 5/11 | PASS |
+| ACT Ch8 135° in radians | PASS |
+| ACT Ch8 5π/6 in degrees | PASS |
+| ACT Ch8 5-12-13 triangle | PASS |
+| ACT Ch8 sin2θ/(1+cos2θ)=tanθ | PASS |
+| ACT Ch9 log3(81), log2(1/8), log5(1) | PASS |
+| ACT Ch9 5^(x+1)=125 -> x | PASS |
+| ACT Ch9 log2 16 + log2 4 - log2 8 | PASS |
+| ACT Ch10 (x-2)^5 coefficients | PASS |
+| ACT Ch10 x-free term of (x+2/x²)^6 | PASS |
+| ACT Ch10 coeff x^4 of (1+2x)^7 | PASS |
+| ACT Ch11 distance A(2,-3) B(-1,1) | PASS |
+| ACT Ch11 line through (3,-2) slope 4 | PASS |
+| ACT Ch11 intercepts | PASS |
+| ACT Ch11 area of O(0,0) A(5,0) B(0,4) | PASS |
+| ACT Ch12 |3i-4j| | PASS |
+| ACT Ch12 (2,3)·(3,-2) | PASS |
+| ACT Ch12 parallel (1,2),(2,k) -> k | PASS |
+| ACT Ch13 cuboid V and surface | PASS |
+| ACT Ch13 cylinder V and CSA r=7 h=10 | PASS |
+| ACT Ch13 sphere r=6 V and surface | PASS |
+| ACT Ch14 P(prime) and P(>4) | PASS |
+| ACT Ch14 P(exactly one head) | PASS |
+| ACT Ch14 P(red or king) | PASS |
