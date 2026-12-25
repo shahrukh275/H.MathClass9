@@ -18,7 +18,7 @@
 - Retrieved by `python_scripts/fetch_board.py`; the untouched scrape is
   `verified_board_questions/raw.json` (720 MCQs and 72 CQs across 9 boards,
   2022–2025).
-- Ingested and re-solved: **71 MCQs** and **22 CQs** (62 sub-questions).
+- Ingested and re-solved: **109 MCQs** and **22 CQs** (62 sub-questions).
   Items depending on a printed figure, or whose options are images, were left
   out rather than guessed.
 

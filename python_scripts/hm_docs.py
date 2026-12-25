@@ -76,6 +76,9 @@ def main():
         rows.append((ch, bn, en))
 
     mcq_items = board_mcq_items()
+    from content.board_mcq_old import BOARD_MCQ_OLD
+    mcq_items = mcq_items + [(num, m, "board_2022_23")
+                             for num in sorted(BOARD_MCQ_OLD) for m in BOARD_MCQ_OLD[num]]
     from content.board_cq_more import BOARD_CQ_MORE
     cq_items = ([(num, c) for num in sorted(BOARD_CQ) for c in BOARD_CQ[num]]
                 + [(num, c) for num in sorted(BOARD_CQ_MORE) for c in BOARD_CQ_MORE[num]])
@@ -348,6 +351,8 @@ def main():
     L.append("| RKP IT question bank | 9 boards 2025 | CQ (ক/খ/গ) | %d CQs / %d sub-questions | every part re-solved |"
              % (len(cq_items),
                 sum(len(c.get("part_solutions", [])) for _, c in cq_items)))
+    L.append("| RKP IT question bank | 2022 and 2023 boards (7 boards) | MCQ | %d | every answer recomputed |"
+             % len([1 for _n, _m, b in mcq_items if b == "board_2022_23"]))
     L.append("| Udvash 2026 bank (secondary) | ch7 p.48, ch8 p.88 | MCQ | %d | answers recomputed; printed board tags kept |"
              % n_udv)
     L.append("")

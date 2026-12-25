@@ -41,7 +41,7 @@ Order matters: `hm_figs.py` → `hm_run.py` → `hm_index.py` → the three QA s
 
 ## Known gaps
 - Chapter 6 (অসমতা) has no verified board CQ: the 2025 papers in `raw.json` contain none. Do not invent one.
-- Board coverage is 2025 only (plus 2023/24 items inside the RKP pages) and 19 Udvash bank MCQs from 2019-2025. 2015-2022 board papers are not in the repo yet.
+- Board coverage is 2022, 2023 and 2025 papers (2024 is still unread even though `raw.json` holds 180 items for it), plus 19 Udvash bank MCQs from 2019-2025. 2015-2021 board papers are not in the repo yet.
 
 ## Non-negotiables
 - Never claim a question is a verified SSC board question unless it was actually fetched and checked. Practice MCQs/CQs are AI-authored and must stay unbadged.

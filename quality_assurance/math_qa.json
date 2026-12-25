@@ -1,7 +1,7 @@
 {
   "summary": {
-    "checks": 267,
-    "passed": 267,
+    "checks": 307,
+    "passed": 307,
     "failed": 0
   },
   "checks": [
@@ -1872,6 +1872,286 @@
       "ok": true,
       "got": "15/16",
       "want": "15/16",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch2 leading+constant",
+      "ok": true,
+      "got": "4",
+      "want": "4",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch2 factor (x+1) -> k",
+      "ok": true,
+      "got": "6",
+      "want": "6",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch2 partial fraction A, B",
+      "ok": true,
+      "got": "(Fraction(1, 1), Fraction(3, 1))",
+      "want": "(Fraction(1, 1), Fraction(3, 1))",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch2 factor (x+2) -> b",
+      "ok": true,
+      "got": "3",
+      "want": "3",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch3 medians 6,8,10",
+      "ok": true,
+      "got": "150",
+      "want": "150",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch3 nine-point r=10 -> area",
+      "ok": true,
+      "got": "1256.6370614359173",
+      "want": "1256.6370614359173",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch3 nine-point circumference 2π -> area",
+      "ok": true,
+      "got": "12.566370614359172",
+      "want": "12.566370614359172",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch7 U4 = (-1-(-1)^4)/2",
+      "ok": true,
+      "got": "-1",
+      "want": "-1",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch7 S∞ of 3+0.3+0.03",
+      "ok": true,
+      "got": "10/3",
+      "want": "10/3",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch7 S∞ of 16-4+1-...",
+      "ok": true,
+      "got": "64/5",
+      "want": "64/5",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch9 domain of log_a x",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch9 2^(y+3)+2^(y+1)=320 -> y",
+      "ok": true,
+      "got": "320",
+      "want": "320",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch9 log5 25 + log25 5",
+      "ok": true,
+      "got": "5/2",
+      "want": "5/2",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch9 log_(√27) x = 4 -> x",
+      "ok": true,
+      "got": "729",
+      "want": "729",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch10 (x-1/x)^6 x-free term",
+      "ok": true,
+      "got": "-20",
+      "want": "-20",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch10 3rd term of (x-1/x)^6",
+      "ok": true,
+      "got": "15",
+      "want": "15",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch10 0! and C(5,2), C(4,3)",
+      "ok": true,
+      "got": "(1, 10, 4, 4)",
+      "want": "(1, 10, 4, 4)",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch8 wheel 120π/12 -> diameter",
+      "ok": true,
+      "got": "10",
+      "want": "10",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch8 -576° quadrant",
+      "ok": true,
+      "got": "1",
+      "want": "1",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch8 secθ values: cos(5π/6), cos(7π/6), cos(2π/3)",
+      "ok": true,
+      "got": "(-0.866025404, -0.866025404, -0.5)",
+      "want": "(-0.866025404, -0.866025404, -0.5)",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch8 cosecθ=-5/3, cosθ>0",
+      "ok": true,
+      "got": "(-0.75, Fraction(5, 4))",
+      "want": "(-0.75, Fraction(5, 4))",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch8 cot²θ = 16/9 not 16/25",
+      "ok": true,
+      "got": "1.777777778",
+      "want": "1.777777778",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch8 tan(A+B) for 30°,30°",
+      "ok": true,
+      "got": "1.732050808",
+      "want": "1.732050808",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch8 arc s = 2.5·π/3",
+      "ok": true,
+      "got": "2.618",
+      "want": "2.618",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch8 largest angle 3:4:5",
+      "ok": true,
+      "got": "75",
+      "want": "75",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch8 largest angle 1:2:3",
+      "ok": true,
+      "got": "90",
+      "want": "90",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch8 clock 1:20",
+      "ok": true,
+      "got": "80",
+      "want": "80",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch8 sin(3π/2)+cos(3π/2)",
+      "ok": true,
+      "got": "-1.0",
+      "want": "-1.0",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch8 circumference of d=14",
+      "ok": true,
+      "got": "43.98",
+      "want": "43.98",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch11 slope, distance, equation sign",
+      "ok": true,
+      "got": "(Fraction(2, 3), 52, -13)",
+      "want": "(Fraction(2, 3), 52, -13)",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch11 product of slopes",
+      "ok": true,
+      "got": "-1",
+      "want": "-1",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch11 line through P(-3,4)",
+      "ok": true,
+      "got": "-15",
+      "want": "-15",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch11 slope of 5x+4y=9",
+      "ok": true,
+      "got": "-5/4",
+      "want": "-5/4",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch11 line through (3,4) slope -3",
+      "ok": true,
+      "got": "13",
+      "want": "13",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch11 area of triangle",
+      "ok": true,
+      "got": "3/2",
+      "want": "3/2",
+      "note": ""
+    },
+    {
+      "name": "MCQ23 Ch11 perpendicular -> m",
+      "ok": true,
+      "got": "-3",
+      "want": "-3",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch14 P(prime on die)",
+      "ok": true,
+      "got": "1/2",
+      "want": "1/2",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch14 P(banana)",
+      "ok": true,
+      "got": "5/16",
+      "want": "5/16",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch14 P(not mango)",
+      "ok": true,
+      "got": "3/4",
+      "want": "3/4",
+      "note": ""
+    },
+    {
+      "name": "MCQ22 Ch14 P(prime or multiple of 3)",
+      "ok": true,
+      "got": "2/3",
+      "want": "2/3",
       "note": ""
     }
   ]

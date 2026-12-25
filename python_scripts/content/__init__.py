@@ -11,6 +11,7 @@ from .alt_methods import ALT
 from .activities import ACTIVITIES
 from .cq_part_alts import PART_ALT
 from .udvash import UDVASH
+from .board_mcq_old import BOARD_MCQ_OLD
 from .figures import FIGURES
 
 CHAPTERS = [
@@ -60,3 +61,11 @@ for _ch in CHAPTERS:
             _n += 1
             _cq["title"] = {"bn": "বোর্ড সৃজনশীল %d" % _n,
                             "en": "Board CQ %d" % _n}
+
+# 2022-2023 board MCQs, appended after the 2025 sets so the newest papers lead.
+for _num, _items in BOARD_MCQ_OLD.items():
+    _ch = next(c for c in CHAPTERS if c["num"] == _num)
+    for _i, _m in enumerate(_items, 1):
+        _m["title"] = {"bn": "বোর্ড MCQ (২০২২-২৩) %d" % _i,
+                       "en": "Board MCQ (2022-23) %d" % _i}
+    _ch["mcqs"] = _ch["mcqs"] + _items

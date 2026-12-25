@@ -2261,5 +2261,1205 @@
       "P(at most 2 heads) = 1 − P(3 heads) = 1 − 1/8 = 7/8."
     ],
     "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 2,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "4x³ − 5x⁴ + 7x⁶ − 3 রাশিটির ধ্রুবপদ ও মুখ্য সহগের সমষ্টি কত?",
+    "question_en": "What is the sum of the constant term and the leading coefficient of 4x³ − 5x⁴ + 7x⁶ − 3?",
+    "options_bn": [
+      "ক) 10",
+      "খ) 4",
+      "গ) 3",
+      "ঘ) 1"
+    ],
+    "options_en": [
+      "A) 10",
+      "B) 4",
+      "C) 3",
+      "D) 1"
+    ],
+    "answer_bn": "খ) 4",
+    "answer_en": "B) 4",
+    "solution_bn": [
+      "সর্বোচ্চ ঘাতের পদ 7x⁶ ⟹ মুখ্য সহগ 7; ধ্রুবপদ −3।",
+      "∴ সমষ্টি = 7 + (−3) = 4।"
+    ],
+    "solution_en": [
+      "The highest-degree term is 7x⁶ ⟹ leading coefficient 7; constant term −3.",
+      "∴ sum = 7 + (−3) = 4."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 2,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "4x³ + 3x² + 5x + k বহুপদীর একটি উৎপাদক (x + 1) হলে, k এর মান কত?",
+    "question_en": "If (x + 1) is a factor of 4x³ + 3x² + 5x + k, what is k?",
+    "options_bn": [
+      "ক) −12",
+      "খ) −6",
+      "গ) 6",
+      "ঘ) 12"
+    ],
+    "options_en": [
+      "A) −12",
+      "B) −6",
+      "C) 6",
+      "D) 12"
+    ],
+    "answer_bn": "গ) 6",
+    "answer_en": "C) 6",
+    "solution_bn": [
+      "উৎপাদক উপপাদ্য: f(−1) = 0।",
+      "4(−1)³ + 3(−1)² + 5(−1) + k = −4 + 3 − 5 + k = k − 6 = 0।",
+      "∴ k = 6।"
+    ],
+    "solution_en": [
+      "Factor theorem: f(−1) = 0.",
+      "4(−1)³ + 3(−1)² + 5(−1) + k = −4 + 3 − 5 + k = k − 6 = 0.",
+      "∴ k = 6."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 2,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2023 · Higher Mathematics",
+    "question_bn": "(4x − 3)/((x − 2)(x + 3)) = A/(x − 2) + B/(x + 3) হলে, (A, B) এর মান কত?",
+    "question_en": "If (4x − 3)/((x − 2)(x + 3)) = A/(x − 2) + B/(x + 3), what is (A, B)?",
+    "options_bn": [
+      "ক) (1, 3)",
+      "খ) (3, 1)",
+      "গ) (1, −3)",
+      "ঘ) (−1, 3)"
+    ],
+    "options_en": [
+      "A) (1, 3)",
+      "B) (3, 1)",
+      "C) (1, −3)",
+      "D) (−1, 3)"
+    ],
+    "answer_bn": "ক) (1, 3)",
+    "answer_en": "A) (1, 3)",
+    "solution_bn": [
+      "উভয় পক্ষকে (x − 2)(x + 3) দিয়ে গুণ: 4x − 3 = A(x + 3) + B(x − 2)।",
+      "x = 2 ⟹ 5 = 5A ⟹ A = 1; x = −3 ⟹ −15 = −5B ⟹ B = 3।",
+      "∴ (A, B) = (1, 3)।"
+    ],
+    "solution_en": [
+      "Multiply both sides by (x − 2)(x + 3): 4x − 3 = A(x + 3) + B(x − 2).",
+      "x = 2 ⟹ 5 = 5A ⟹ A = 1; x = −3 ⟹ −15 = −5B ⟹ B = 3.",
+      "∴ (A, B) = (1, 3)."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 2,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2023 · Higher Mathematics",
+    "question_bn": "2x³ + x² + bx + 18 বহুপদীর একটি উৎপাদক x + 2 হলে, b এর মান কত?",
+    "question_en": "If x + 2 is a factor of 2x³ + x² + bx + 18, what is b?",
+    "options_bn": [
+      "ক) −19",
+      "খ) −3",
+      "গ) 3",
+      "ঘ) 19"
+    ],
+    "options_en": [
+      "A) −19",
+      "B) −3",
+      "C) 3",
+      "D) 19"
+    ],
+    "answer_bn": "গ) 3",
+    "answer_en": "C) 3",
+    "solution_bn": [
+      "f(−2) = 0 বসিয়ে: 2(−8) + 4 − 2b + 18 = 0।",
+      "−16 + 4 + 18 = 2b ⟹ 6 = 2b ⟹ b = 3।"
+    ],
+    "solution_en": [
+      "Put f(−2) = 0: 2(−8) + 4 − 2b + 18 = 0.",
+      "−16 + 4 + 18 = 2b ⟹ 6 = 2b ⟹ b = 3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 3,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "কোনো ত্রিভুজের বাহুগুলোর দৈর্ঘ্য 6 সে.মি., 8 সে.মি. এবং 10 সে.মি. হলে, এর মধ্যমাগুলোর বর্গের সমষ্টি কত?",
+    "question_en": "A triangle has sides 6 cm, 8 cm and 10 cm. What is the sum of the squares of its medians?",
+    "options_bn": [
+      "ক) 66.67 বর্গ সে.মি. (প্রায়)",
+      "খ) 150 বর্গ সে.মি.",
+      "গ) 200 বর্গ সে.মি.",
+      "ঘ) 266.67 বর্গ সে.মি. (প্রায়)"
+    ],
+    "options_en": [
+      "A) 66.67 cm² (approx)",
+      "B) 150 cm²",
+      "C) 200 cm²",
+      "D) 266.67 cm² (approx)"
+    ],
+    "answer_bn": "খ) 150 বর্গ সে.মি.",
+    "answer_en": "B) 150 cm²",
+    "solution_bn": [
+      "মধ্যমার উপপাদ্য: তিন মধ্যমার বর্গের সমষ্টি = (3/4)(বাহুর বর্গের সমষ্টি)।",
+      "= (3/4)(36 + 64 + 100) = (3/4)(200) = 150 বর্গ সে.মি.।"
+    ],
+    "solution_en": [
+      "Median theorem: sum of squares of the medians = (3/4)(sum of squares of the sides).",
+      "= (3/4)(36 + 64 + 100) = (3/4)(200) = 150 cm²."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 3,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2023 · Higher Mathematics",
+    "question_bn": "নববিন্দু বৃত্তের ব্যাসার্ধ 10 একক হলে ঐ ত্রিভুজের পরিবৃত্তের ক্ষেত্রফল কত বর্গএকক?",
+    "question_en": "The nine-point circle of a triangle has radius 10 units. Find the area of its circumcircle.",
+    "options_bn": [
+      "ক) 25π",
+      "খ) 100π",
+      "গ) 200π",
+      "ঘ) 400π"
+    ],
+    "options_en": [
+      "A) 25π",
+      "B) 100π",
+      "C) 200π",
+      "D) 400π"
+    ],
+    "answer_bn": "ঘ) 400π",
+    "answer_en": "D) 400π",
+    "solution_bn": [
+      "নববিন্দু বৃত্তের ব্যাসার্ধ = R/2 ⟹ 10 = R/2 ⟹ R = 20।",
+      "পরিবৃত্তের ক্ষেত্রফল = πR² = 400π বর্গএকক।"
+    ],
+    "solution_en": [
+      "Nine-point radius = R/2 ⟹ 10 = R/2 ⟹ R = 20.",
+      "Circumcircle area = πR² = 400π square units."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 3,
+    "bank": "board_2022_23",
+    "source_bn": "ময়মনসিংহ বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Mymensingh Board 2023 · Higher Mathematics",
+    "question_bn": "একটি ত্রিভুজের নববিন্দু বৃত্তের পরিধি 2π সে.মি. হলে ঐ ত্রিভুজের পরিবৃত্তের ক্ষেত্রফল কত?",
+    "question_en": "The nine-point circle of a triangle has circumference 2π cm. Find the area of its circumcircle.",
+    "options_bn": [
+      "ক) 2π বর্গ সে.মি.",
+      "খ) 4π বর্গ সে.মি.",
+      "গ) 8π বর্গ সে.মি.",
+      "ঘ) 16π বর্গ সে.মি."
+    ],
+    "options_en": [
+      "A) 2π cm²",
+      "B) 4π cm²",
+      "C) 8π cm²",
+      "D) 16π cm²"
+    ],
+    "answer_bn": "খ) 4π বর্গ সে.মি.",
+    "answer_en": "B) 4π cm²",
+    "solution_bn": [
+      "নববিন্দু বৃত্তের পরিধি 2πr = 2π ⟹ r = 1 সে.মি.।",
+      "R = 2r = 2 ⟹ পরিবৃত্তের ক্ষেত্রফল = πR² = 4π বর্গ সে.মি.।"
+    ],
+    "solution_en": [
+      "Nine-point circumference 2πr = 2π ⟹ r = 1 cm.",
+      "R = 2r = 2 ⟹ circumcircle area = πR² = 4π cm²."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 7,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "কোনো একটি অনুক্রমের n তম পদ Uₙ = (−1 − (−1)ⁿ)/2 হলে, 4 তম পদ কোনটি?",
+    "question_en": "A sequence has Uₙ = (−1 − (−1)ⁿ)/2. What is its 4th term?",
+    "options_bn": [
+      "ক) 1",
+      "খ) 0",
+      "গ) −1",
+      "ঘ) −2"
+    ],
+    "options_en": [
+      "A) 1",
+      "B) 0",
+      "C) −1",
+      "D) −2"
+    ],
+    "answer_bn": "গ) −1",
+    "answer_en": "C) −1",
+    "solution_bn": [
+      "n = 4 জোড় ⟹ (−1)⁴ = 1।",
+      "U₄ = (−1 − 1)/2 = −1।"
+    ],
+    "solution_en": [
+      "n = 4 is even ⟹ (−1)⁴ = 1.",
+      "U₄ = (−1 − 1)/2 = −1."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 7,
+    "bank": "board_2022_23",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Chattogram Board 2022 · Higher Mathematics",
+    "question_bn": "3 + 0.3 + 0.03 + … ধারাটির অসীমতক সমষ্টি কত?",
+    "question_en": "What is the sum to infinity of 3 + 0.3 + 0.03 + …?",
+    "options_bn": [
+      "ক) 9/10",
+      "খ) 3/10",
+      "গ) 10/9",
+      "ঘ) 10/3"
+    ],
+    "options_en": [
+      "A) 9/10",
+      "B) 3/10",
+      "C) 10/9",
+      "D) 10/3"
+    ],
+    "answer_bn": "ঘ) 10/3",
+    "answer_en": "D) 10/3",
+    "solution_bn": [
+      "a = 3, r = 0.3/3 = 1/10, |r| < 1।",
+      "S∞ = a/(1 − r) = 3/(1 − 1/10) = 3/(9/10) = 10/3।"
+    ],
+    "solution_en": [
+      "a = 3, r = 0.3/3 = 1/10 and |r| < 1.",
+      "S∞ = a/(1 − r) = 3/(1 − 1/10) = 3/(9/10) = 10/3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 7,
+    "bank": "board_2022_23",
+    "source_bn": "ময়মনসিংহ বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Mymensingh Board 2023 · Higher Mathematics",
+    "question_bn": "16 − 4 + 1 − 1/4 + … গুণোত্তর ধারাটির অসীমতক সমষ্টি কত?",
+    "question_en": "What is the sum to infinity of the geometric series 16 − 4 + 1 − 1/4 + …?",
+    "options_bn": [
+      "ক) 12",
+      "খ) 64/5",
+      "গ) 20",
+      "ঘ) 64/3"
+    ],
+    "options_en": [
+      "A) 12",
+      "B) 64/5",
+      "C) 20",
+      "D) 64/3"
+    ],
+    "answer_bn": "খ) 64/5",
+    "answer_en": "B) 64/5",
+    "solution_bn": [
+      "a = 16, r = −4/16 = −1/4, |r| < 1।",
+      "S∞ = 16/(1 + 1/4) = 16/(5/4) = 64/5।"
+    ],
+    "solution_en": [
+      "a = 16, r = −4/16 = −1/4 and |r| < 1.",
+      "S∞ = 16/(1 + 1/4) = 16/(5/4) = 64/5."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "একটি চাকা 120π সে.মি. পথ যেতে 12 বার ঘোরে। চাকাটির ব্যাস কত?",
+    "question_en": "A wheel makes 12 revolutions in travelling 120π cm. Find its diameter.",
+    "options_bn": [
+      "ক) 3.16 সে.মি. (প্রায়)",
+      "খ) 5 সে.মি.",
+      "গ) 6.32 সে.মি. (প্রায়)",
+      "ঘ) 10 সে.মি."
+    ],
+    "options_en": [
+      "A) 3.16 cm (approx)",
+      "B) 5 cm",
+      "C) 6.32 cm (approx)",
+      "D) 10 cm"
+    ],
+    "answer_bn": "ঘ) 10 সে.মি.",
+    "answer_en": "D) 10 cm",
+    "solution_bn": [
+      "এক ঘোরে অতিক্রান্ত পথ = পরিধি = 120π/12 = 10π সে.মি.।",
+      "πd = 10π ⟹ d = 10 সে.মি.।"
+    ],
+    "solution_en": [
+      "Distance per revolution = circumference = 120π/12 = 10π cm.",
+      "πd = 10π ⟹ d = 10 cm."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "−576° কোণের অবস্থান কোন চতুর্ভাগে অবস্থিত?",
+    "question_en": "In which quadrant does the angle −576° lie?",
+    "options_bn": [
+      "ক) প্রথম",
+      "খ) দ্বিতীয়",
+      "গ) তৃতীয়",
+      "ঘ) চতুর্থ"
+    ],
+    "options_en": [
+      "A) first",
+      "B) second",
+      "C) third",
+      "D) fourth"
+    ],
+    "answer_bn": "খ) দ্বিতীয়",
+    "answer_en": "B) second",
+    "solution_bn": [
+      "−576° + 2(360°) = 144°, যা 90° ও 180° এর মধ্যে।",
+      "∴ কোণটি দ্বিতীয় চতুর্ভাগে।"
+    ],
+    "solution_en": [
+      "−576° + 2(360°) = 144°, which lies between 90° and 180°.",
+      "∴ the angle is in the second quadrant."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "secθ = −2/√3 এবং π/2 < θ < 3π/2 হলে— i. θ = 2π/3 ii. θ = 5π/6 iii. θ = 7π/6 — কোনটি সঠিক?",
+    "question_en": "If secθ = −2/√3 and π/2 < θ < 3π/2 — i. θ = 2π/3 ii. θ = 5π/6 iii. θ = 7π/6 — which are correct?",
+    "options_bn": [
+      "ক) i ও ii",
+      "খ) i ও iii",
+      "গ) ii ও iii",
+      "ঘ) i, ii ও iii"
+    ],
+    "options_en": [
+      "A) i and ii",
+      "B) i and iii",
+      "C) ii and iii",
+      "D) i, ii and iii"
+    ],
+    "answer_bn": "গ) ii ও iii",
+    "answer_en": "C) ii and iii",
+    "solution_bn": [
+      "cosθ = −√3/2 ⟹ θ = π ± π/6 = 5π/6, 7π/6।",
+      "দুটি মানই (π/2, 3π/2) ব্যবধিতে ⟹ ii ও iii সঠিক।",
+      "cos(2π/3) = −1/2 ≠ −√3/2 ⟹ i সঠিক নয়।"
+    ],
+    "solution_en": [
+      "cosθ = −√3/2 ⟹ θ = π ± π/6 = 5π/6, 7π/6.",
+      "Both lie inside (π/2, 3π/2) ⟹ ii and iii are correct.",
+      "cos(2π/3) = −1/2 ≠ −√3/2 ⟹ i is false."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2023 · Higher Mathematics",
+    "question_bn": "cosecθ = −5/3 এবং cosθ > 0 হলে— i. tanθ = −3/4 ii. secθ = 5/4 iii. cot²θ = 16/25 — কোনটি সঠিক?",
+    "question_en": "If cosecθ = −5/3 and cosθ > 0 — i. tanθ = −3/4 ii. secθ = 5/4 iii. cot²θ = 16/25 — which are correct?",
+    "options_bn": [
+      "ক) i ও ii",
+      "খ) i ও iii",
+      "গ) ii ও iii",
+      "ঘ) i, ii ও iii"
+    ],
+    "options_en": [
+      "A) i and ii",
+      "B) i and iii",
+      "C) ii and iii",
+      "D) i, ii and iii"
+    ],
+    "answer_bn": "ক) i ও ii",
+    "answer_en": "A) i and ii",
+    "solution_bn": [
+      "sinθ = −3/5 এবং cosθ > 0 ⟹ চতুর্থ চতুর্ভাগ, cosθ = 4/5।",
+      "tanθ = −3/4 ⟹ (i) সঠিক; secθ = 5/4 ⟹ (ii) সঠিক।",
+      "cot²θ = (4/3)² = 16/9 ≠ 16/25 ⟹ (iii) সঠিক নয়।"
+    ],
+    "solution_en": [
+      "sinθ = −3/5 with cosθ > 0 ⟹ fourth quadrant, cosθ = 4/5.",
+      "tanθ = −3/4 ⟹ (i) true; secθ = 5/4 ⟹ (ii) true.",
+      "cot²θ = (4/3)² = 16/9 ≠ 16/25 ⟹ (iii) false."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2023 · Higher Mathematics",
+    "question_bn": "sinA = 1/2 এবং cosB = √3/2 হলে tan(A + B) = কত?",
+    "question_en": "If sinA = 1/2 and cosB = √3/2, what is tan(A + B)?",
+    "options_bn": [
+      "ক) 1/2",
+      "খ) 1",
+      "গ) √2",
+      "ঘ) √3"
+    ],
+    "options_en": [
+      "A) 1/2",
+      "B) 1",
+      "C) √2",
+      "D) √3"
+    ],
+    "answer_bn": "ঘ) √3",
+    "answer_en": "D) √3",
+    "solution_bn": [
+      "সূক্ষ্মকোণ ধরে A = 30°, B = 30°।",
+      "tan(A + B) = tan60° = √3।"
+    ],
+    "solution_en": [
+      "Taking the acute angles, A = 30° and B = 30°.",
+      "tan(A + B) = tan60° = √3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "board_2022_23",
+    "source_bn": "সিলেট বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Sylhet Board 2022 · Higher Mathematics",
+    "question_bn": "5 সে.মি. ব্যাসবিশিষ্ট বৃত্তে কোনো চাপ কেন্দ্রে 60° কোণ উৎপন্ন করলে চাপের দৈর্ঘ্য কত?",
+    "question_en": "An arc of a circle of diameter 5 cm subtends 60° at the centre. Find the arc length.",
+    "options_bn": [
+      "ক) 2.6 সে.মি. (প্রায়)",
+      "খ) 3.2 সে.মি. (প্রায়)",
+      "গ) 150 সে.মি.",
+      "ঘ) 300 সে.মি."
+    ],
+    "options_en": [
+      "A) 2.6 cm (approx)",
+      "B) 3.2 cm (approx)",
+      "C) 150 cm",
+      "D) 300 cm"
+    ],
+    "answer_bn": "ক) 2.6 সে.মি. (প্রায়)",
+    "answer_en": "A) 2.6 cm (approx)",
+    "solution_bn": [
+      "ব্যাসার্ধ r = 2.5 সে.মি., θ = 60° = π/3 রেডিয়ান।",
+      "চাপ s = rθ = 2.5 × π/3 = 5π/6 ≈ 2.618 ≈ 2.6 সে.মি.।"
+    ],
+    "solution_en": [
+      "Radius r = 2.5 cm, θ = 60° = π/3 radians.",
+      "Arc s = rθ = 2.5 × π/3 = 5π/6 ≈ 2.618 ≈ 2.6 cm."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "board_2022_23",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Chattogram Board 2023 · Higher Mathematics",
+    "question_bn": "কোনো ত্রিভুজের কোণ তিনটির অনুপাত 3 : 4 : 5 হলে, বৃহত্তম কোণটির বৃত্তীয়মান কত?",
+    "question_en": "The angles of a triangle are in the ratio 3 : 4 : 5. Find the largest angle in radians.",
+    "options_bn": [
+      "ক) π/12",
+      "খ) π/4",
+      "গ) π/3",
+      "ঘ) 5π/12"
+    ],
+    "options_en": [
+      "A) π/12",
+      "B) π/4",
+      "C) π/3",
+      "D) 5π/12"
+    ],
+    "answer_bn": "ঘ) 5π/12",
+    "answer_en": "D) 5π/12",
+    "solution_bn": [
+      "3k + 4k + 5k = 180° ⟹ k = 15°।",
+      "বৃহত্তম কোণ = 5k = 75° = 75π/180 = 5π/12।"
+    ],
+    "solution_en": [
+      "3k + 4k + 5k = 180° ⟹ k = 15°.",
+      "Largest angle = 5k = 75° = 75π/180 = 5π/12."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "board_2022_23",
+    "source_bn": "দিনাজপুর বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dinajpur Board 2023 · Higher Mathematics",
+    "question_bn": "একটি ত্রিভুজের তিনটি কোণের অনুপাত 1 : 2 : 3, বৃহত্তম কোণের বৃত্তীয়মান কত?",
+    "question_en": "The angles of a triangle are in the ratio 1 : 2 : 3. Find the largest angle in radians.",
+    "options_bn": [
+      "ক) π/6",
+      "খ) π/4",
+      "গ) π/3",
+      "ঘ) π/2"
+    ],
+    "options_en": [
+      "A) π/6",
+      "B) π/4",
+      "C) π/3",
+      "D) π/2"
+    ],
+    "answer_bn": "ঘ) π/2",
+    "answer_en": "D) π/2",
+    "solution_bn": [
+      "k + 2k + 3k = 180° ⟹ k = 30°।",
+      "বৃহত্তম কোণ = 3k = 90° = π/2।"
+    ],
+    "solution_en": [
+      "k + 2k + 3k = 180° ⟹ k = 30°.",
+      "Largest angle = 3k = 90° = π/2."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "board_2022_23",
+    "source_bn": "কুমিল্লা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Cumilla Board 2023 · Higher Mathematics",
+    "question_bn": "দুপুর 1:20 টায় ঘড়ির ঘণ্টা ও মিনিটের কাঁটার মধ্যবর্তী কোণ কত ডিগ্রি?",
+    "question_en": "What is the angle between the hour and minute hands at 1:20 pm?",
+    "options_bn": [
+      "ক) 80°",
+      "খ) 90°",
+      "গ) 110°",
+      "ঘ) 120°"
+    ],
+    "options_en": [
+      "A) 80°",
+      "B) 90°",
+      "C) 110°",
+      "D) 120°"
+    ],
+    "answer_bn": "ক) 80°",
+    "answer_en": "A) 80°",
+    "solution_bn": [
+      "মিনিটের কাঁটা 20 × 6° = 120°।",
+      "ঘণ্টার কাঁটা 1 × 30° + 20 × 0.5° = 40°।",
+      "∴ কোণ = 120° − 40° = 80°।"
+    ],
+    "solution_en": [
+      "Minute hand: 20 × 6° = 120°.",
+      "Hour hand: 1 × 30° + 20 × 0.5° = 40°.",
+      "∴ angle = 120° − 40° = 80°."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "board_2022_23",
+    "source_bn": "রাজশাহী বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Rajshahi Board 2022 · Higher Mathematics",
+    "question_bn": "θ = 3π/2 হলে sinθ + cosθ এর মান কত?",
+    "question_en": "If θ = 3π/2, what is sinθ + cosθ?",
+    "options_bn": [
+      "ক) −1",
+      "খ) 0",
+      "গ) 1",
+      "ঘ) 2"
+    ],
+    "options_en": [
+      "A) −1",
+      "B) 0",
+      "C) 1",
+      "D) 2"
+    ],
+    "answer_bn": "ক) −1",
+    "answer_en": "A) −1",
+    "solution_bn": [
+      "sin(3π/2) = −1, cos(3π/2) = 0।",
+      "∴ sinθ + cosθ = −1 + 0 = −1।"
+    ],
+    "solution_en": [
+      "sin(3π/2) = −1 and cos(3π/2) = 0.",
+      "∴ sinθ + cosθ = −1 + 0 = −1."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "board_2022_23",
+    "source_bn": "কুমিল্লা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Cumilla Board 2022 · Higher Mathematics",
+    "question_bn": "একটি চাকার ব্যাস 14 সে.মি. হলে, এর পরিধির আসন্ন মান কত সে.মি.?",
+    "question_en": "A wheel has diameter 14 cm. Find its circumference (approximate).",
+    "options_bn": [
+      "ক) 307.88",
+      "খ) 175.93",
+      "গ) 153.94",
+      "ঘ) 43.98"
+    ],
+    "options_en": [
+      "A) 307.88",
+      "B) 175.93",
+      "C) 153.94",
+      "D) 43.98"
+    ],
+    "answer_bn": "ঘ) 43.98",
+    "answer_en": "D) 43.98",
+    "solution_bn": [
+      "পরিধি = πd = 14π।",
+      "= 14 × 3.1416 ≈ 43.98 সে.মি.।"
+    ],
+    "solution_en": [
+      "Circumference = πd = 14π.",
+      "= 14 × 3.1416 ≈ 43.98 cm."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2023 · Higher Mathematics",
+    "question_bn": "f(x) = logₐx যেখানে 0 < a < 1, ডোমেন কত?",
+    "question_en": "For f(x) = logₐx with 0 < a < 1, what is the domain?",
+    "options_bn": [
+      "ক) (0, ∞)",
+      "খ) (−∞, 0)",
+      "গ) (∞, 0)",
+      "ঘ) (−∞, ∞)"
+    ],
+    "options_en": [
+      "A) (0, ∞)",
+      "B) (−∞, 0)",
+      "C) (∞, 0)",
+      "D) (−∞, ∞)"
+    ],
+    "answer_bn": "ক) (0, ∞)",
+    "answer_en": "A) (0, ∞)",
+    "solution_bn": [
+      "লগারিদম কেবল ধনাত্মক সংখ্যার জন্য সংজ্ঞায়িত, নিধানের মান যাই হোক।",
+      "∴ ডোমেন = (0, ∞)।"
+    ],
+    "solution_en": [
+      "A logarithm is defined only for positive numbers, whatever the base.",
+      "∴ domain = (0, ∞)."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2023 · Higher Mathematics",
+    "question_bn": "2^(y+3) + 2^(y+1) = 320 হলে y = ?",
+    "question_en": "If 2^(y+3) + 2^(y+1) = 320, then y = ?",
+    "options_bn": [
+      "ক) 0",
+      "খ) 1",
+      "গ) 4",
+      "ঘ) 5"
+    ],
+    "options_en": [
+      "A) 0",
+      "B) 1",
+      "C) 4",
+      "D) 5"
+    ],
+    "answer_bn": "ঘ) 5",
+    "answer_en": "D) 5",
+    "solution_bn": [
+      "2^(y+3) = 8·2^y এবং 2^(y+1) = 2·2^y ⟹ 10·2^y = 320।",
+      "2^y = 32 = 2⁵ ⟹ y = 5।"
+    ],
+    "solution_en": [
+      "2^(y+3) = 8·2^y and 2^(y+1) = 2·2^y ⟹ 10·2^y = 320.",
+      "2^y = 32 = 2⁵ ⟹ y = 5."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "bank": "board_2022_23",
+    "source_bn": "ময়মনসিংহ বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Mymensingh Board 2022 · Higher Mathematics",
+    "question_bn": "log₅25 + log₂₅5 = কত?",
+    "question_en": "log₅25 + log₂₅5 = ?",
+    "options_bn": [
+      "ক) 1",
+      "খ) 2",
+      "গ) 5",
+      "ঘ) 5/2"
+    ],
+    "options_en": [
+      "A) 1",
+      "B) 2",
+      "C) 5",
+      "D) 5/2"
+    ],
+    "answer_bn": "ঘ) 5/2",
+    "answer_en": "D) 5/2",
+    "solution_bn": [
+      "log₅25 = log₅5² = 2।",
+      "log₂₅5 = log_(5²)5 = 1/2।",
+      "∴ যোগফল = 2 + 1/2 = 5/2।"
+    ],
+    "solution_en": [
+      "log₅25 = log₅5² = 2.",
+      "log₂₅5 = log_(5²)5 = 1/2.",
+      "∴ sum = 2 + 1/2 = 5/2."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "bank": "board_2022_23",
+    "source_bn": "রাজশাহী বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Rajshahi Board 2023 · Higher Mathematics",
+    "question_bn": "log_(√27) x = 4 হলে, x এর মান কত?",
+    "question_en": "If log_(√27) x = 4, what is x?",
+    "options_bn": [
+      "ক) √188",
+      "খ) 4√27",
+      "গ) 27",
+      "ঘ) 729"
+    ],
+    "options_en": [
+      "A) √188",
+      "B) 4√27",
+      "C) 27",
+      "D) 729"
+    ],
+    "answer_bn": "ঘ) 729",
+    "answer_en": "D) 729",
+    "solution_bn": [
+      "সংজ্ঞা থেকে x = (√27)⁴ = (27^(1/2))⁴ = 27²।",
+      "∴ x = 729।"
+    ],
+    "solution_en": [
+      "By definition x = (√27)⁴ = (27^(1/2))⁴ = 27².",
+      "∴ x = 729."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 10,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "(x − 1/x)⁶ এর বিস্তৃতিতে— i. পদসংখ্যা 7 ii. ৩য় পদ 15x² iii. x মুক্ত পদ 20 — কোনটি সঠিক?",
+    "question_en": "In the expansion of (x − 1/x)⁶ — i. 7 terms ii. 3rd term 15x² iii. x-free term 20 — which are correct?",
+    "options_bn": [
+      "ক) i ও ii",
+      "খ) i ও iii",
+      "গ) ii ও iii",
+      "ঘ) i, ii ও iii"
+    ],
+    "options_en": [
+      "A) i and ii",
+      "B) i and iii",
+      "C) ii and iii",
+      "D) i, ii and iii"
+    ],
+    "answer_bn": "ক) i ও ii",
+    "answer_en": "A) i and ii",
+    "solution_bn": [
+      "n = 6 ⟹ পদসংখ্যা 6 + 1 = 7 ⟹ (i) সঠিক।",
+      "৩য় পদ = C(6,2)x⁴(−1/x)² = 15x² ⟹ (ii) সঠিক।",
+      "x মুক্ত পদ = C(6,3)(x)³(−1/x)³ = 20(−1) = −20 ≠ 20 ⟹ (iii) সঠিক নয়।"
+    ],
+    "solution_en": [
+      "n = 6 ⟹ 6 + 1 = 7 terms ⟹ (i) true.",
+      "3rd term = C(6,2)x⁴(−1/x)² = 15x² ⟹ (ii) true.",
+      "x-free term = C(6,3)(x)³(−1/x)³ = 20(−1) = −20 ≠ 20 ⟹ (iii) false."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 10,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2023 · Higher Mathematics",
+    "question_bn": "C(n, r) = n!/((n − r)! r!) হলে— i. 0! = 0 ii. C(5, 2) = 10 iii. C(4, 3) = C(4, 1) — কোনটি সঠিক?",
+    "question_en": "Given C(n, r) = n!/((n − r)! r!) — i. 0! = 0 ii. C(5, 2) = 10 iii. C(4, 3) = C(4, 1) — which are correct?",
+    "options_bn": [
+      "ক) i ও ii",
+      "খ) i ও iii",
+      "গ) ii ও iii",
+      "ঘ) i, ii ও iii"
+    ],
+    "options_en": [
+      "A) i and ii",
+      "B) i and iii",
+      "C) ii and iii",
+      "D) i, ii and iii"
+    ],
+    "answer_bn": "গ) ii ও iii",
+    "answer_en": "C) ii and iii",
+    "solution_bn": [
+      "0! = 1 (শূন্য নয়) ⟹ (i) সঠিক নয়।",
+      "C(5,2) = 5!/(3!2!) = 10 ⟹ (ii) সঠিক; C(4,3) = C(4,1) = 4 ⟹ (iii) সঠিক।"
+    ],
+    "solution_en": [
+      "0! = 1, not 0 ⟹ (i) is false.",
+      "C(5,2) = 5!/(3!2!) = 10 ⟹ (ii) true; C(4,3) = C(4,1) = 4 ⟹ (iii) true."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "C(4, 7) এবং D(−2, 3) হলে, CD এর— i. ঢাল 2/3 ii. দূরত্ব √52 একক iii. সমীকরণ 2x − 3y = 13 — কোনটি সঠিক?",
+    "question_en": "For C(4, 7) and D(−2, 3) — i. slope 2/3 ii. distance √52 units iii. equation 2x − 3y = 13 — which are correct?",
+    "options_bn": [
+      "ক) i ও ii",
+      "খ) i ও iii",
+      "গ) ii ও iii",
+      "ঘ) i, ii ও iii"
+    ],
+    "options_en": [
+      "A) i and ii",
+      "B) i and iii",
+      "C) ii and iii",
+      "D) i, ii and iii"
+    ],
+    "answer_bn": "ক) i ও ii",
+    "answer_en": "A) i and ii",
+    "solution_bn": [
+      "ঢাল = (7 − 3)/(4 + 2) = 2/3 ⟹ (i) সঠিক।",
+      "দূরত্ব = √(6² + 4²) = √52 ⟹ (ii) সঠিক।",
+      "সমীকরণ: y − 7 = (2/3)(x − 4) ⟹ 2x − 3y = −13 ⟹ (iii) সঠিক নয়।"
+    ],
+    "solution_en": [
+      "Slope = (7 − 3)/(4 + 2) = 2/3 ⟹ (i) true.",
+      "Distance = √(6² + 4²) = √52 ⟹ (ii) true.",
+      "Equation: y − 7 = (2/3)(x − 4) ⟹ 2x − 3y = −13 ⟹ (iii) false."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "x − 3y = 15 এবং 3x + y = 3 রেখাদ্বয়ের ঢালদ্বয়ের গুণফল কত?",
+    "question_en": "Find the product of the slopes of x − 3y = 15 and 3x + y = 3.",
+    "options_bn": [
+      "ক) −3",
+      "খ) −1",
+      "গ) 1",
+      "ঘ) 3"
+    ],
+    "options_en": [
+      "A) −3",
+      "B) −1",
+      "C) 1",
+      "D) 3"
+    ],
+    "answer_bn": "খ) −1",
+    "answer_en": "B) −1",
+    "solution_bn": [
+      "x − 3y = 15 ⟹ y = x/3 − 5 ⟹ ঢাল 1/3।",
+      "3x + y = 3 ⟹ y = −3x + 3 ⟹ ঢাল −3।",
+      "∴ গুণফল = (1/3)(−3) = −1, অর্থাৎ রেখাদ্বয় লম্ব।"
+    ],
+    "solution_en": [
+      "x − 3y = 15 ⟹ y = x/3 − 5 ⟹ slope 1/3.",
+      "3x + y = 3 ⟹ y = −3x + 3 ⟹ slope −3.",
+      "∴ product = (1/3)(−3) = −1, so the lines are perpendicular."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "P(−3, 4) বিন্দুগামী এবং 1/3 ঢালবিশিষ্ট রেখার সমীকরণ কোনটি?",
+    "question_en": "Which is the equation of the line through P(−3, 4) with slope 1/3?",
+    "options_bn": [
+      "ক) x − 3y = −9",
+      "খ) x − 3y = 9",
+      "গ) x − 3y = 15",
+      "ঘ) x − 3y = −15"
+    ],
+    "options_en": [
+      "A) x − 3y = −9",
+      "B) x − 3y = 9",
+      "C) x − 3y = 15",
+      "D) x − 3y = −15"
+    ],
+    "answer_bn": "ঘ) x − 3y = −15",
+    "answer_en": "D) x − 3y = −15",
+    "solution_bn": [
+      "y − 4 = (1/3)(x + 3)।",
+      "3y − 12 = x + 3 ⟹ x − 3y = −15।"
+    ],
+    "solution_en": [
+      "y − 4 = (1/3)(x + 3).",
+      "3y − 12 = x + 3 ⟹ x − 3y = −15."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2023 · Higher Mathematics",
+    "question_bn": "5x + 4y = 9 সমীকরণের ঢাল নির্ণয় কর।",
+    "question_en": "Find the slope of 5x + 4y = 9.",
+    "options_bn": [
+      "ক) 9/4",
+      "খ) 5/4",
+      "গ) −5/4",
+      "ঘ) −9/4"
+    ],
+    "options_en": [
+      "A) 9/4",
+      "B) 5/4",
+      "C) −5/4",
+      "D) −9/4"
+    ],
+    "answer_bn": "গ) −5/4",
+    "answer_en": "C) −5/4",
+    "solution_bn": [
+      "y = (−5/4)x + 9/4 আকারে লেখা যায়।",
+      "∴ ঢাল = x এর সহগ = −5/4।"
+    ],
+    "solution_en": [
+      "Rewrite as y = (−5/4)x + 9/4.",
+      "∴ slope = coefficient of x = −5/4."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2023 · Higher Mathematics",
+    "question_bn": "(3, 4) বিন্দুগামী ও −3 ঢালবিশিষ্ট রেখার সমীকরণ কোনটি?",
+    "question_en": "Which is the line through (3, 4) with slope −3?",
+    "options_bn": [
+      "ক) y + 3x = 5",
+      "খ) y − 3x − 5 = 0",
+      "গ) y + 3x − 13 = 0",
+      "ঘ) y − 3x + 13 = 0"
+    ],
+    "options_en": [
+      "A) y + 3x = 5",
+      "B) y − 3x − 5 = 0",
+      "C) y + 3x − 13 = 0",
+      "D) y − 3x + 13 = 0"
+    ],
+    "answer_bn": "গ) y + 3x − 13 = 0",
+    "answer_en": "C) y + 3x − 13 = 0",
+    "solution_bn": [
+      "y − 4 = −3(x − 3)।",
+      "y − 4 = −3x + 9 ⟹ y + 3x − 13 = 0।"
+    ],
+    "solution_en": [
+      "y − 4 = −3(x − 3).",
+      "y − 4 = −3x + 9 ⟹ y + 3x − 13 = 0."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2023 · Higher Mathematics",
+    "question_bn": "A(−1, 2), B(2, 5) এবং C(1, 3) শীর্ষবিশিষ্ট ABC ত্রিভুজের ক্ষেত্রফল কত?",
+    "question_en": "Find the area of △ABC with A(−1, 2), B(2, 5), C(1, 3).",
+    "options_bn": [
+      "ক) 25",
+      "খ) 25/2",
+      "গ) 3",
+      "ঘ) 3/2"
+    ],
+    "options_en": [
+      "A) 25",
+      "B) 25/2",
+      "C) 3",
+      "D) 3/2"
+    ],
+    "answer_bn": "ঘ) 3/2",
+    "answer_en": "D) 3/2",
+    "solution_bn": [
+      "ক্ষেত্রফল = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|।",
+      "= ½|(−1)(5 − 3) + 2(3 − 2) + 1(2 − 5)| = ½|−2 + 2 − 3|।",
+      "= 3/2 বর্গএকক।"
+    ],
+    "solution_en": [
+      "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|.",
+      "= ½|(−1)(5 − 3) + 2(3 − 2) + 1(2 − 5)| = ½|−2 + 2 − 3|.",
+      "= 3/2 square units."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২৩ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2023 · Higher Mathematics",
+    "question_bn": "x + 3y + 5 = 0 এবং mx + y + 6 = 0 রেখাদ্বয় পরস্পর লম্ব হলে m এর মান কত?",
+    "question_en": "If x + 3y + 5 = 0 and mx + y + 6 = 0 are perpendicular, find m.",
+    "options_bn": [
+      "ক) −3",
+      "খ) −1/3",
+      "গ) 1/3",
+      "ঘ) 3"
+    ],
+    "options_en": [
+      "A) −3",
+      "B) −1/3",
+      "C) 1/3",
+      "D) 3"
+    ],
+    "answer_bn": "ক) −3",
+    "answer_en": "A) −3",
+    "solution_bn": [
+      "ঢালদ্বয় −1/3 এবং −m; লম্ব হতে হলে গুণফল −1।",
+      "(−1/3)(−m) = −1 ⟹ m/3 = −1 ⟹ m = −3।"
+    ],
+    "solution_en": [
+      "The slopes are −1/3 and −m; perpendicular means the product is −1.",
+      "(−1/3)(−m) = −1 ⟹ m/3 = −1 ⟹ m = −3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 14,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "একটি নিরপেক্ষ ছক্কা নিক্ষেপে মৌলিক সংখ্যা আসার সম্ভাবনা কত?",
+    "question_en": "A fair die is thrown once. What is the probability of a prime number?",
+    "options_bn": [
+      "ক) 1",
+      "খ) 2/3",
+      "গ) 1/2",
+      "ঘ) 1/3"
+    ],
+    "options_en": [
+      "A) 1",
+      "B) 2/3",
+      "C) 1/2",
+      "D) 1/3"
+    ],
+    "answer_bn": "গ) 1/2",
+    "answer_en": "C) 1/2",
+    "solution_bn": [
+      "মৌলিক ফল {2, 3, 5} ⟹ 3টি অনুকূল, মোট 6টি।",
+      "∴ P = 3/6 = 1/2।"
+    ],
+    "solution_en": [
+      "Prime outcomes {2, 3, 5} ⟹ 3 favourable of 6.",
+      "∴ P = 3/6 = 1/2."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 14,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "একটি থলেতে 16টি আম, 20টি কলা এবং 28টি কমলা আছে। একটি ফল দৈবভাবে নেওয়া হলো। ফলটি কলা হওয়ার সম্ভাবনা কত?",
+    "question_en": "A bag has 16 mangoes, 20 bananas and 28 oranges. One fruit is taken at random. What is the probability that it is a banana?",
+    "options_bn": [
+      "ক) 1/4",
+      "খ) 5/16",
+      "গ) 7/16",
+      "ঘ) 1"
+    ],
+    "options_en": [
+      "A) 1/4",
+      "B) 5/16",
+      "C) 7/16",
+      "D) 1"
+    ],
+    "answer_bn": "খ) 5/16",
+    "answer_en": "B) 5/16",
+    "solution_bn": [
+      "মোট ফল = 16 + 20 + 28 = 64।",
+      "P(কলা) = 20/64 = 5/16।"
+    ],
+    "solution_en": [
+      "Total fruit = 16 + 20 + 28 = 64.",
+      "P(banana) = 20/64 = 5/16."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 14,
+    "bank": "board_2022_23",
+    "source_bn": "ঢাকা বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Dhaka Board 2022 · Higher Mathematics",
+    "question_bn": "একই থলেতে (16টি আম, 20টি কলা, 28টি কমলা) ফলটি আম না হওয়ার সম্ভাবনা কত?",
+    "question_en": "In the same bag (16 mangoes, 20 bananas, 28 oranges), what is the probability that the fruit is not a mango?",
+    "options_bn": [
+      "ক) 1/4",
+      "খ) 9/16",
+      "গ) 11/16",
+      "ঘ) 3/4"
+    ],
+    "options_en": [
+      "A) 1/4",
+      "B) 9/16",
+      "C) 11/16",
+      "D) 3/4"
+    ],
+    "answer_bn": "ঘ) 3/4",
+    "answer_en": "D) 3/4",
+    "solution_bn": [
+      "P(আম) = 16/64 = 1/4।",
+      "∴ P(আম নয়) = 1 − 1/4 = 3/4।"
+    ],
+    "solution_en": [
+      "P(mango) = 16/64 = 1/4.",
+      "∴ P(not mango) = 1 − 1/4 = 3/4."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 14,
+    "bank": "board_2022_23",
+    "source_bn": "সিলেট বোর্ড ২০২২ · উচ্চতর গণিত",
+    "source_en": "Sylhet Board 2022 · Higher Mathematics",
+    "question_bn": "একটি ছক্কা একবার নিক্ষেপ করা হলে মৌলিক সংখ্যা অথবা তিন দ্বারা বিভাজ্য সংখ্যা ওঠার সম্ভাবনা কত?",
+    "question_en": "A die is thrown once. Find the probability of a prime number or a multiple of three.",
+    "options_bn": [
+      "ক) 1/3",
+      "খ) 1/2",
+      "গ) 2/3",
+      "ঘ) 5/6"
+    ],
+    "options_en": [
+      "A) 1/3",
+      "B) 1/2",
+      "C) 2/3",
+      "D) 5/6"
+    ],
+    "answer_bn": "গ) 2/3",
+    "answer_en": "C) 2/3",
+    "solution_bn": [
+      "মৌলিক: {2, 3, 5}; তিন দ্বারা বিভাজ্য: {3, 6}।",
+      "সংযোগ = {2, 3, 5, 6} ⟹ 4টি অনুকূল।",
+      "∴ P = 4/6 = 2/3।"
+    ],
+    "solution_en": [
+      "Primes: {2, 3, 5}; multiples of three: {3, 6}.",
+      "Union = {2, 3, 5, 6} ⟹ 4 outcomes.",
+      "∴ P = 4/6 = 2/3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
   }
 ]

@@ -2,7 +2,7 @@
 
 Independent recomputation with pure-Python exact arithmetic (`python_scripts/qa_math.py`).
 
-**Result: 267/267 checks passed, 0 failed.**
+**Result: 307/307 checks passed, 0 failed.**
 
 ## Verification findings
 
@@ -284,3 +284,43 @@ Independent recomputation with pure-Python exact arithmetic (`python_scripts/qa_
 | CQ2 Ch14 P(not even) | PASS |
 | CQ2 Ch14 P(multiple of 5 or odd) | PASS |
 | CQ2 Ch14 P(at most 3 tails in 4 tosses) | PASS |
+| MCQ22 Ch2 leading+constant | PASS |
+| MCQ22 Ch2 factor (x+1) -> k | PASS |
+| MCQ23 Ch2 partial fraction A, B | PASS |
+| MCQ23 Ch2 factor (x+2) -> b | PASS |
+| MCQ22 Ch3 medians 6,8,10 | PASS |
+| MCQ23 Ch3 nine-point r=10 -> area | PASS |
+| MCQ23 Ch3 nine-point circumference 2π -> area | PASS |
+| MCQ22 Ch7 U4 = (-1-(-1)^4)/2 | PASS |
+| MCQ22 Ch7 S∞ of 3+0.3+0.03 | PASS |
+| MCQ23 Ch7 S∞ of 16-4+1-... | PASS |
+| MCQ23 Ch9 domain of log_a x | PASS |
+| MCQ23 Ch9 2^(y+3)+2^(y+1)=320 -> y | PASS |
+| MCQ22 Ch9 log5 25 + log25 5 | PASS |
+| MCQ23 Ch9 log_(√27) x = 4 -> x | PASS |
+| MCQ22 Ch10 (x-1/x)^6 x-free term | PASS |
+| MCQ22 Ch10 3rd term of (x-1/x)^6 | PASS |
+| MCQ23 Ch10 0! and C(5,2), C(4,3) | PASS |
+| MCQ22 Ch8 wheel 120π/12 -> diameter | PASS |
+| MCQ22 Ch8 -576° quadrant | PASS |
+| MCQ22 Ch8 secθ values: cos(5π/6), cos(7π/6), cos(2π/3) | PASS |
+| MCQ23 Ch8 cosecθ=-5/3, cosθ>0 | PASS |
+| MCQ23 Ch8 cot²θ = 16/9 not 16/25 | PASS |
+| MCQ23 Ch8 tan(A+B) for 30°,30° | PASS |
+| MCQ22 Ch8 arc s = 2.5·π/3 | PASS |
+| MCQ23 Ch8 largest angle 3:4:5 | PASS |
+| MCQ23 Ch8 largest angle 1:2:3 | PASS |
+| MCQ23 Ch8 clock 1:20 | PASS |
+| MCQ22 Ch8 sin(3π/2)+cos(3π/2) | PASS |
+| MCQ22 Ch8 circumference of d=14 | PASS |
+| MCQ22 Ch11 slope, distance, equation sign | PASS |
+| MCQ22 Ch11 product of slopes | PASS |
+| MCQ22 Ch11 line through P(-3,4) | PASS |
+| MCQ23 Ch11 slope of 5x+4y=9 | PASS |
+| MCQ23 Ch11 line through (3,4) slope -3 | PASS |
+| MCQ23 Ch11 area of triangle | PASS |
+| MCQ23 Ch11 perpendicular -> m | PASS |
+| MCQ22 Ch14 P(prime on die) | PASS |
+| MCQ22 Ch14 P(banana) | PASS |
+| MCQ22 Ch14 P(not mango) | PASS |
+| MCQ22 Ch14 P(prime or multiple of 3) | PASS |

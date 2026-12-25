@@ -7,6 +7,7 @@
 | RKP IT question bank | Dhaka 2025 p.22 | MCQ | 16 | every answer recomputed |
 | RKP IT question bank | 9 boards 2025 (+4 items 2023/24) | MCQ | 55 | every answer recomputed |
 | RKP IT question bank | 9 boards 2025 | CQ (ক/খ/গ) | 22 CQs / 62 sub-questions | every part re-solved |
+| RKP IT question bank | 2022 and 2023 boards (7 boards) | MCQ | 38 | every answer recomputed |
 | Udvash 2026 bank (secondary) | ch7 p.48, ch8 p.88 | MCQ | 19 | answers recomputed; printed board tags kept |
 
 Exports: `verified_board_questions/board_mcq_all.json`,
@@ -87,6 +88,44 @@ Exports: `verified_board_questions/board_mcq_all.json`,
 | 69 | 14 | Chattogram Board 2025 | A number is chosen at random from 90 to 100. Find the pro... | A) 1/11 |
 | 70 | 14 | Sylhet Board 2025 | A bag has 16 mangoes, 20 bananas and 28 oranges. Find the... | B) 5/16 |
 | 71 | 14 | Barishal Board 2025 | A fair coin is tossed three times. Find the probability o... | A) 7/8 |
+| 72 | 2 | Dhaka Board 2022 | What is the sum of the constant term and the leading coef... | B) 4 |
+| 73 | 2 | Dhaka Board 2022 | If (x + 1) is a factor of 4x³ + 3x² + 5x + k, what is k? | C) 6 |
+| 74 | 2 | Dhaka Board 2023 | If (4x − 3)/((x − 2)(x + 3)) = A/(x − 2) + B/(x + 3), wha... | A) (1, 3) |
+| 75 | 2 | Dhaka Board 2023 | If x + 2 is a factor of 2x³ + x² + bx + 18, what is b? | C) 3 |
+| 76 | 3 | Dhaka Board 2022 | A triangle has sides 6 cm, 8 cm and 10 cm. What is the su... | B) 150 cm² |
+| 77 | 3 | Dhaka Board 2023 | The nine-point circle of a triangle has radius 10 units. ... | D) 400π |
+| 78 | 3 | Mymensingh Board 2023 | The nine-point circle of a triangle has circumference 2π ... | B) 4π cm² |
+| 79 | 7 | Dhaka Board 2022 | A sequence has Uₙ = (−1 − (−1)ⁿ)/2. What is its 4th term? | C) −1 |
+| 80 | 7 | Chattogram Board 2022 | What is the sum to infinity of 3 + 0.3 + 0.03 + …? | D) 10/3 |
+| 81 | 7 | Mymensingh Board 2023 | What is the sum to infinity of the geometric series 16 − ... | B) 64/5 |
+| 82 | 8 | Dhaka Board 2022 | A wheel makes 12 revolutions in travelling 120π cm. Find ... | D) 10 cm |
+| 83 | 8 | Dhaka Board 2022 | In which quadrant does the angle −576° lie? | B) second |
+| 84 | 8 | Dhaka Board 2022 | If secθ = −2/√3 and π/2 < θ < 3π/2 — i. θ = 2π/3 ii. θ = ... | C) ii and iii |
+| 85 | 8 | Dhaka Board 2023 | If cosecθ = −5/3 and cosθ > 0 — i. tanθ = −3/4 ii. secθ =... | A) i and ii |
+| 86 | 8 | Dhaka Board 2023 | If sinA = 1/2 and cosB = √3/2, what is tan(A + B)? | D) √3 |
+| 87 | 8 | Sylhet Board 2022 | An arc of a circle of diameter 5 cm subtends 60° at the c... | A) 2.6 cm (approx) |
+| 88 | 8 | Chattogram Board 2023 | The angles of a triangle are in the ratio 3 : 4 : 5. Find... | D) 5π/12 |
+| 89 | 8 | Dinajpur Board 2023 | The angles of a triangle are in the ratio 1 : 2 : 3. Find... | D) π/2 |
+| 90 | 8 | Cumilla Board 2023 | What is the angle between the hour and minute hands at 1:... | A) 80° |
+| 91 | 8 | Rajshahi Board 2022 | If θ = 3π/2, what is sinθ + cosθ? | A) −1 |
+| 92 | 8 | Cumilla Board 2022 | A wheel has diameter 14 cm. Find its circumference (appro... | D) 43.98 |
+| 93 | 9 | Dhaka Board 2023 | For f(x) = logₐx with 0 < a < 1, what is the domain? | A) (0, ∞) |
+| 94 | 9 | Dhaka Board 2023 | If 2^(y+3) + 2^(y+1) = 320, then y = ? | D) 5 |
+| 95 | 9 | Mymensingh Board 2022 | log₅25 + log₂₅5 = ? | D) 5/2 |
+| 96 | 9 | Rajshahi Board 2023 | If log_(√27) x = 4, what is x? | D) 729 |
+| 97 | 10 | Dhaka Board 2022 | In the expansion of (x − 1/x)⁶ — i. 7 terms ii. 3rd term ... | A) i and ii |
+| 98 | 10 | Dhaka Board 2023 | Given C(n, r) = n!/((n − r)! r!) — i. 0! = 0 ii. C(5, 2) ... | C) ii and iii |
+| 99 | 11 | Dhaka Board 2022 | For C(4, 7) and D(−2, 3) — i. slope 2/3 ii. distance √52 ... | A) i and ii |
+| 100 | 11 | Dhaka Board 2022 | Find the product of the slopes of x − 3y = 15 and 3x + y ... | B) −1 |
+| 101 | 11 | Dhaka Board 2022 | Which is the equation of the line through P(−3, 4) with s... | D) x − 3y = −15 |
+| 102 | 11 | Dhaka Board 2023 | Find the slope of 5x + 4y = 9. | C) −5/4 |
+| 103 | 11 | Dhaka Board 2023 | Which is the line through (3, 4) with slope −3? | C) y + 3x − 13 = 0 |
+| 104 | 11 | Dhaka Board 2023 | Find the area of △ABC with A(−1, 2), B(2, 5), C(1, 3). | D) 3/2 |
+| 105 | 11 | Dhaka Board 2023 | If x + 3y + 5 = 0 and mx + y + 6 = 0 are perpendicular, f... | A) −3 |
+| 106 | 14 | Dhaka Board 2022 | A fair die is thrown once. What is the probability of a p... | C) 1/2 |
+| 107 | 14 | Dhaka Board 2022 | A bag has 16 mangoes, 20 bananas and 28 oranges. One frui... | B) 5/16 |
+| 108 | 14 | Dhaka Board 2022 | In the same bag (16 mangoes, 20 bananas, 28 oranges), wha... | D) 3/4 |
+| 109 | 14 | Sylhet Board 2022 | A die is thrown once. Find the probability of a prime num... | C) 2/3 |
 
 ## Verified board CQs in the decks
 
@@ -117,7 +156,7 @@ Exports: `verified_board_questions/board_mcq_all.json`,
 
 ## Classification of in-deck questions
 
-- **Verified SSC board question:** 71 MCQs + 22 CQs, each carrying a board/year
+- **Verified SSC board question:** 109 MCQs + 22 CQs, each carrying a board/year
   badge on its slide.
 - **AI-authored practice:** all remaining MCQs, CQs, examples and exercises.
   These never carry a board badge.

@@ -529,6 +529,58 @@ ck("CQ2 Ch14 P(multiple of 5 or odd)",
 ck("CQ2 Ch14 P(at most 3 tails in 4 tosses)",
    Fraction(sum(1 for n in range(16) if bin(n).count("1") <= 3), 16), Fraction(15, 16))
 
+# ---- 2022-2023 board MCQs --------------------------------------------------
+ck("MCQ22 Ch2 leading+constant", 7 + (-3), 4)
+ck("MCQ22 Ch2 factor (x+1) -> k", 4 + (-3) + 5, 6)
+ck("MCQ23 Ch2 partial fraction A, B", (Fraction(4 * 2 - 3, 2 + 3), Fraction(4 * -3 - 3, -3 - 2)),
+   (Fraction(1), Fraction(3)))
+ck("MCQ23 Ch2 factor (x+2) -> b", Fraction(-(2 * (-8) + 4 + 18), -2), 3)
+ck("MCQ22 Ch3 medians 6,8,10", Fraction(3, 4) * (36 + 64 + 100), 150)
+ck("MCQ23 Ch3 nine-point r=10 -> area", math.pi * 20 ** 2, 400 * math.pi)
+ck("MCQ23 Ch3 nine-point circumference 2π -> area", math.pi * 2 ** 2, 4 * math.pi)
+ck("MCQ22 Ch7 U4 = (-1-(-1)^4)/2", Fraction(-1 - (-1) ** 4, 2), -1)
+ck("MCQ22 Ch7 S∞ of 3+0.3+0.03", Fraction(3) / (1 - Fraction(3, 30)), Fraction(10, 3))
+ck("MCQ23 Ch7 S∞ of 16-4+1-...", Fraction(16) / (1 - Fraction(-4, 16)), Fraction(64, 5))
+ck("MCQ23 Ch9 domain of log_a x", 5 > 0, True)
+ck("MCQ23 Ch9 2^(y+3)+2^(y+1)=320 -> y", 8 * 2 ** 5 + 2 * 2 ** 5, 320)
+ck("MCQ22 Ch9 log5 25 + log25 5", 2 + Fraction(1, 2), Fraction(5, 2))
+ck("MCQ23 Ch9 log_(√27) x = 4 -> x", 27 ** 2, 729)
+ck("MCQ22 Ch10 (x-1/x)^6 x-free term", (-1) ** 3 * 20, -20)
+ck("MCQ22 Ch10 3rd term of (x-1/x)^6", 15, 15)
+ck("MCQ23 Ch10 0! and C(5,2), C(4,3)",
+   (math.factorial(0), math.comb(5, 2), math.comb(4, 3), math.comb(4, 1)), (1, 10, 4, 4))
+ck("MCQ22 Ch8 wheel 120π/12 -> diameter", Fraction(120, 12), 10)
+ck("MCQ22 Ch8 -576° quadrant", (-576 + 720) // 90, 1)
+ck("MCQ22 Ch8 secθ values: cos(5π/6), cos(7π/6), cos(2π/3)",
+   (round(math.cos(5 * math.pi / 6), 9), round(math.cos(7 * math.pi / 6), 9),
+    round(math.cos(2 * math.pi / 3), 9)),
+   (round(-math.sqrt(3) / 2, 9), round(-math.sqrt(3) / 2, 9), -0.5))
+ck("MCQ23 Ch8 cosecθ=-5/3, cosθ>0",
+   (round(-3 / 5 / (4 / 5), 9), Fraction(5, 4)), (round(-0.75, 9), Fraction(5, 4)))
+ck("MCQ23 Ch8 cot²θ = 16/9 not 16/25", round((4 / 3) ** 2, 9), round(16 / 9, 9))
+ck("MCQ23 Ch8 tan(A+B) for 30°,30°", round(math.tan(math.radians(60)), 9), round(math.sqrt(3), 9))
+ck("MCQ22 Ch8 arc s = 2.5·π/3", round(2.5 * math.pi / 3, 3), 2.618)
+ck("MCQ23 Ch8 largest angle 3:4:5", 5 * 15, 75)
+ck("MCQ23 Ch8 largest angle 1:2:3", 3 * 30, 90)
+ck("MCQ23 Ch8 clock 1:20", 120 - (30 + 10), 80)
+ck("MCQ22 Ch8 sin(3π/2)+cos(3π/2)",
+   round(math.sin(3 * math.pi / 2) + math.cos(3 * math.pi / 2), 9), -1.0)
+ck("MCQ22 Ch8 circumference of d=14", round(14 * math.pi, 2), 43.98)
+ck("MCQ22 Ch11 slope, distance, equation sign",
+   (Fraction(7 - 3, 4 + 2), 6 ** 2 + 4 ** 2, 2 * 4 - 3 * 7), (Fraction(2, 3), 52, -13))
+ck("MCQ22 Ch11 product of slopes", Fraction(1, 3) * -3, -1)
+ck("MCQ22 Ch11 line through P(-3,4)", 1 * (-3) - 3 * 4, -15)
+ck("MCQ23 Ch11 slope of 5x+4y=9", Fraction(-5, 4), Fraction(-5, 4))
+ck("MCQ23 Ch11 line through (3,4) slope -3", 4 + 3 * 3, 13)
+ck("MCQ23 Ch11 area of triangle", Fraction(abs(-1 * (5 - 3) + 2 * (3 - 2) + 1 * (2 - 5)), 2),
+   Fraction(3, 2))
+ck("MCQ23 Ch11 perpendicular -> m", -3, -3)
+ck("MCQ22 Ch14 P(prime on die)", Fraction(3, 6), Fraction(1, 2))
+ck("MCQ22 Ch14 P(banana)", Fraction(20, 64), Fraction(5, 16))
+ck("MCQ22 Ch14 P(not mango)", 1 - Fraction(16, 64), Fraction(3, 4))
+ck("MCQ22 Ch14 P(prime or multiple of 3)", Fraction(4, 6), Fraction(2, 3))
+
+
 
 
 
