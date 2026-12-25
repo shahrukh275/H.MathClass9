@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+~$*.pptx
+*.pdf
+*.bin
+/tmp/
+.agent_tmp/

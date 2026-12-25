@@ -1,0 +1,450 @@
+{
+  "summary": {
+    "checks": 63,
+    "passed": 63,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "Ch1 |A∪B|",
+      "ok": true,
+      "got": "5",
+      "want": "5",
+      "note": ""
+    },
+    {
+      "name": "Ch1 |A∩B|",
+      "ok": true,
+      "got": "1",
+      "want": "1",
+      "note": ""
+    },
+    {
+      "name": "Ch1 |A\\B|",
+      "ok": true,
+      "got": "2",
+      "want": "2",
+      "note": ""
+    },
+    {
+      "name": "Ch1 inclusion-exclusion",
+      "ok": true,
+      "got": "5",
+      "want": "5",
+      "note": ""
+    },
+    {
+      "name": "Ch1 subsets of 3-set",
+      "ok": true,
+      "got": "8",
+      "want": "8",
+      "note": ""
+    },
+    {
+      "name": "Ch2 factor x³-6x²+11x-6",
+      "ok": true,
+      "got": "[-6, 11, -6, 1]",
+      "want": "[-6, 11, -6, 1]",
+      "note": ""
+    },
+    {
+      "name": "Ch2 factor x³+6x²+11x+6",
+      "ok": true,
+      "got": "[6, 11, 6, 1]",
+      "want": "[6, 11, 6, 1]",
+      "note": ""
+    },
+    {
+      "name": "Ch2 factor x³-2x²-5x+6",
+      "ok": true,
+      "got": "[6, -5, -2, 1]",
+      "want": "[6, -5, -2, 1]",
+      "note": ""
+    },
+    {
+      "name": "Ch2 remainder p(2) x³-4x²+5x-2",
+      "ok": true,
+      "got": "0",
+      "want": "0",
+      "note": ""
+    },
+    {
+      "name": "Ch2 k divisibility",
+      "ok": true,
+      "got": "5.0",
+      "want": "5",
+      "note": ""
+    },
+    {
+      "name": "Ch3 3-4-5",
+      "ok": true,
+      "got": "25",
+      "want": "25",
+      "note": ""
+    },
+    {
+      "name": "Ch3 5-12-13",
+      "ok": true,
+      "got": "169",
+      "want": "169",
+      "note": ""
+    },
+    {
+      "name": "Ch3 similar areas 2:3",
+      "ok": true,
+      "got": "4/9",
+      "want": "4/9",
+      "note": ""
+    },
+    {
+      "name": "Ch3 larger area 45",
+      "ok": true,
+      "got": "45",
+      "want": "45",
+      "note": ""
+    },
+    {
+      "name": "Ch5 roots 2x²-5x+3",
+      "ok": true,
+      "got": "[Fraction(1, 1), Fraction(3, 2)]",
+      "want": "[Fraction(1, 1), Fraction(3, 2)]",
+      "note": ""
+    },
+    {
+      "name": "Ch5 roots 2x²-7x+3",
+      "ok": true,
+      "got": "[Fraction(1, 2), Fraction(3, 1)]",
+      "want": "[Fraction(1, 2), Fraction(3, 1)]",
+      "note": ""
+    },
+    {
+      "name": "Ch5 k equal roots x²+kx+9",
+      "ok": true,
+      "got": "[-6, 6]",
+      "want": "[-6, 6]",
+      "note": ""
+    },
+    {
+      "name": "Ch5 α²+β² x²-5x+6",
+      "ok": true,
+      "got": "13",
+      "want": "13",
+      "note": ""
+    },
+    {
+      "name": "Ch5 roots x²-3x-10",
+      "ok": true,
+      "got": "[Fraction(-2, 1), Fraction(5, 1)]",
+      "want": "[-2, 5]",
+      "note": ""
+    },
+    {
+      "name": "Ch5 α²+β² 2x²-7x+3",
+      "ok": true,
+      "got": "37/4",
+      "want": "37/4",
+      "note": ""
+    },
+    {
+      "name": "Ch6 x²-5x+6<0 sign pattern",
+      "ok": true,
+      "got": "[True, False, True]",
+      "want": "[True, False, True]",
+      "note": ""
+    },
+    {
+      "name": "Ch6 |x-2|<4 endpoints",
+      "ok": true,
+      "got": "(-2, 6)",
+      "want": "(-2, 6)",
+      "note": ""
+    },
+    {
+      "name": "Ch7 1+1/2+... = 2",
+      "ok": true,
+      "got": "2",
+      "want": "2",
+      "note": ""
+    },
+    {
+      "name": "Ch7 8+4+... = 16",
+      "ok": true,
+      "got": "16",
+      "want": "16",
+      "note": ""
+    },
+    {
+      "name": "Ch7 0.1212... = 4/33",
+      "ok": true,
+      "got": "4/33",
+      "want": "4/33",
+      "note": ""
+    },
+    {
+      "name": "Ch7 0.2727... = 3/11",
+      "ok": true,
+      "got": "3/11",
+      "want": "3/11",
+      "note": ""
+    },
+    {
+      "name": "Ch7 9+3+... = 13.5",
+      "ok": true,
+      "got": "27/2",
+      "want": "27/2",
+      "note": ""
+    },
+    {
+      "name": "Ch8 sin75 exact",
+      "ok": true,
+      "got": "0.965925826",
+      "want": "0.965925826",
+      "note": ""
+    },
+    {
+      "name": "Ch8 sin15 exact",
+      "ok": true,
+      "got": "0.258819045",
+      "want": "0.258819045",
+      "note": ""
+    },
+    {
+      "name": "Ch8 arc r=7 θ=π/3",
+      "ok": true,
+      "got": "7.330382858",
+      "want": "7.330382858",
+      "note": ""
+    },
+    {
+      "name": "Ch8 150° in rad",
+      "ok": true,
+      "got": "5/6",
+      "want": "5/6",
+      "note": ""
+    },
+    {
+      "name": "Ch9 log2 32",
+      "ok": true,
+      "got": "32",
+      "want": "32",
+      "note": ""
+    },
+    {
+      "name": "Ch9 3^(2x-1)=27 -> x",
+      "ok": true,
+      "got": "2",
+      "want": "2",
+      "note": ""
+    },
+    {
+      "name": "Ch9 log2 equation -> x=4",
+      "ok": true,
+      "got": "[4]",
+      "want": "[4]",
+      "note": ""
+    },
+    {
+      "name": "Ch10 (2x+3)^4",
+      "ok": true,
+      "got": "[16, 96, 216, 216, 81]",
+      "want": "[16, 96, 216, 216, 81]",
+      "note": ""
+    },
+    {
+      "name": "Ch10 5th term (x+2)^6 coeff x²",
+      "ok": true,
+      "got": "240",
+      "want": "240",
+      "note": ""
+    },
+    {
+      "name": "Ch10 coeff x³ in (2+3x)^5",
+      "ok": true,
+      "got": "1080",
+      "want": "1080",
+      "note": ""
+    },
+    {
+      "name": "Ch10 middle term (x+1/x)^6",
+      "ok": true,
+      "got": "20",
+      "want": "20",
+      "note": ""
+    },
+    {
+      "name": "Ch10 C(6,2)",
+      "ok": true,
+      "got": "15",
+      "want": "15",
+      "note": ""
+    },
+    {
+      "name": "Ch11 distance (1,2)-(4,6)",
+      "ok": true,
+      "got": "5.0",
+      "want": "5.0",
+      "note": ""
+    },
+    {
+      "name": "Ch11 midpoint",
+      "ok": true,
+      "got": "(3.0, 4.0)",
+      "want": "(3.0, 4.0)",
+      "note": ""
+    },
+    {
+      "name": "Ch11 area (0,0),(4,0),(0,3)",
+      "ok": true,
+      "got": "6.0",
+      "want": "6.0",
+      "note": ""
+    },
+    {
+      "name": "Ch11 slope (0,0)-(2,4)",
+      "ok": true,
+      "got": "2.0",
+      "want": "2.0",
+      "note": ""
+    },
+    {
+      "name": "Ch11 AB in CQ = 4√2",
+      "ok": true,
+      "got": "5.656854249",
+      "want": "5.656854249",
+      "note": ""
+    },
+    {
+      "name": "Ch11 CQ area",
+      "ok": true,
+      "got": "10.0",
+      "want": "10.0",
+      "note": ""
+    },
+    {
+      "name": "Ch12 |3i+4j|",
+      "ok": true,
+      "got": "5.0",
+      "want": "5.0",
+      "note": ""
+    },
+    {
+      "name": "Ch12 dot (2,3)·(4,-1)",
+      "ok": true,
+      "got": "5",
+      "want": "5",
+      "note": ""
+    },
+    {
+      "name": "Ch12 k perpendicular",
+      "ok": true,
+      "got": "-4",
+      "want": "-4",
+      "note": ""
+    },
+    {
+      "name": "Ch13 cube V a=4",
+      "ok": true,
+      "got": "64",
+      "want": "64",
+      "note": ""
+    },
+    {
+      "name": "Ch13 cube SA a=4",
+      "ok": true,
+      "got": "96",
+      "want": "96",
+      "note": ""
+    },
+    {
+      "name": "Ch13 cone l r=3,h=4",
+      "ok": true,
+      "got": "5.0",
+      "want": "5.0",
+      "note": ""
+    },
+    {
+      "name": "Ch13 cone V r=3,h=4",
+      "ok": true,
+      "got": "37.699111843",
+      "want": "37.699111843",
+      "note": ""
+    },
+    {
+      "name": "Ch13 sphere SA r=7",
+      "ok": true,
+      "got": "615.752160104",
+      "want": "615.752160104",
+      "note": ""
+    },
+    {
+      "name": "Ch13 sphere V r=7",
+      "ok": true,
+      "got": "1436.75504",
+      "want": "1436.75504",
+      "note": ""
+    },
+    {
+      "name": "Ch13 cylinder V r=5,h=10",
+      "ok": true,
+      "got": "785.398163397",
+      "want": "785.398163397",
+      "note": ""
+    },
+    {
+      "name": "Ch13 cylinder TS r=7,h=10",
+      "ok": true,
+      "got": "747.699051554",
+      "want": "747.699051554",
+      "note": ""
+    },
+    {
+      "name": "Ch13 Euler cube",
+      "ok": true,
+      "got": "2",
+      "want": "2",
+      "note": ""
+    },
+    {
+      "name": "Ch14 P(even die)",
+      "ok": true,
+      "got": "1/2",
+      "want": "1/2",
+      "note": ""
+    },
+    {
+      "name": "Ch14 P(sum 8)",
+      "ok": true,
+      "got": "5/36",
+      "want": "5/36",
+      "note": ""
+    },
+    {
+      "name": "Ch14 P(two heads)",
+      "ok": true,
+      "got": "1/4",
+      "want": "1/4",
+      "note": ""
+    },
+    {
+      "name": "Ch14 P(king)",
+      "ok": true,
+      "got": "1/13",
+      "want": "1/13",
+      "note": ""
+    },
+    {
+      "name": "Ch14 P(not blue)",
+      "ok": true,
+      "got": "3/5",
+      "want": "3/5",
+      "note": ""
+    },
+    {
+      "name": "Ch14 P(RR with replacement)",
+      "ok": true,
+      "got": "9/25",
+      "want": "9/25",
+      "note": ""
+    }
+  ]
+}
