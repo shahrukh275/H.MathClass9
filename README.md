@@ -5,7 +5,7 @@ A complete, exam-oriented PowerPoint course for **NCTB Class 9–10 Higher Mathe
 ## What you get
 
 - **15 chapters × 2 editions = 30 chapter decks**, plus a **Master Index** per edition.
-- **1,550 slides**; **554 hidden solution slides** that only appear when a solution button is clicked.
+- **1,550 chapter-deck slides** (1,552 with the two Master Index decks); **554 hidden solution slides** that only appear when a solution button is clicked.
 - **752 animation timelines**: every hidden solution reveals step by step, and concept, formula and examiner-alert slides are revealed line by line too.
 - **Verified SSC board bank**
   - **71 board MCQs** — Dhaka 2025 (p.22) plus the 2025 papers of all nine general boards, and four 2023/2024 triangle-centre items. Every answer was recomputed.
@@ -101,6 +101,11 @@ Build a single chapter: `python hm_run.py 8`. Refresh the board scrape: `python 
 | Alternative methods | ✅ 39 (per question, behind its own button) |
 | 2026 board papers | ⛔ Not published at build time — no 2026 board questions exist to verify |
 | Full page-by-page NCTB transcription | ⚠️ Textbook PDFs are scanned images; content is authored to the syllabus, not OCR'd |
+
+Two chapters carry no board CQ because the 2025 papers set no creative question on them as a
+stimulus: Chapter 6 (inequality — covered by 4 board MCQs) and Chapter 15 (mathematicians,
+which has no exercise). Chapter 5 uses the two real board *part (a)* items on quadratic
+equations instead of a full CQ.
 
 Honest scope note: chapter concept text and practice problems are authored to the NCTB syllabus rather than transcribed page-by-page from the scanned textbook, and the board banks cover the 2025 papers (the most recent published). Nothing is labelled a board question unless the source printed the board and year.
 
