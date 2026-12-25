@@ -1,0 +1,338 @@
+[
+  {
+    "chapter": 1,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "কিছু সংখ্যক লোকের মধ্যে ৬০ জন বাংলা, ৩৫ জন ইংরেজি এবং ১৫ জন বাংলা ও ইংরেজি—দুইটি ভাষাই বলতে পারে। অন্তত একটি ভাষা বলতে পারে এমন লোক কতজন?",
+    "question_en": "Among some people, 60 can speak Bangla, 35 English and 15 both. How many can speak at least one of the two languages?",
+    "options_bn": [
+      "ক) 10",
+      "খ) 40",
+      "গ) 60",
+      "ঘ) 80"
+    ],
+    "options_en": [
+      "A) 10",
+      "B) 40",
+      "C) 60",
+      "D) 80"
+    ],
+    "answer_bn": "ঘ) 80",
+    "answer_en": "D) 80",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 1,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "F(x) = √(2x − 3) ফাংশনটির ডোমেন কোনটি?",
+    "question_en": "What is the domain of F(x) = √(2x − 3)?",
+    "options_bn": [
+      "ক) x ≠ 3/2",
+      "খ) x > 3/2",
+      "গ) x ≥ 3/2",
+      "ঘ) x ≤ 3/2"
+    ],
+    "options_en": [
+      "A) x ≠ 3/2",
+      "B) x > 3/2",
+      "C) x ≥ 3/2",
+      "D) x ≤ 3/2"
+    ],
+    "answer_bn": "গ) x ≥ 3/2",
+    "answer_en": "C) x ≥ 3/2",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 1,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "S = {(x, y) : x² + y² = 36 এবং y ≥ 0} হলে— i. অন্বয়টি ফাংশন ii. লেখচিত্র একটি অর্ধবৃত্ত iii. লেখচিত্র x-অক্ষের উপরি অর্ধতলে। কোনটি সঠিক?",
+    "question_en": "S = {(x, y) : x² + y² = 36 and y ≥ 0}. Which are true? i. the relation is a function ii. its graph is a semicircle iii. the graph lies in the upper half-plane.",
+    "options_bn": [
+      "ক) i ও ii",
+      "খ) i ও iii",
+      "গ) ii ও iii",
+      "ঘ) i, ii ও iii"
+    ],
+    "options_en": [
+      "A) i and ii",
+      "B) i and iii",
+      "C) ii and iii",
+      "D) i, ii and iii"
+    ],
+    "answer_bn": "ঘ) i, ii ও iii",
+    "answer_en": "D) i, ii and iii",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 2,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "P(x, y, z) = x²y + y²z + z²x হলে— i. সমমাত্রিক বহুপদী ii. প্রতিসম রাশি iii. চক্র-ক্রমিক রাশি। কোনটি সঠিক?",
+    "question_en": "P(x, y, z) = x²y + y²z + z²x. Which are true? i. homogeneous polynomial ii. symmetric expression iii. cyclic expression.",
+    "options_bn": [
+      "ক) i ও ii",
+      "খ) i ও iii",
+      "গ) ii ও iii",
+      "ঘ) i, ii ও iii"
+    ],
+    "options_en": [
+      "A) i and ii",
+      "B) i and iii",
+      "C) ii and iii",
+      "D) i, ii and iii"
+    ],
+    "answer_bn": "খ) i ও iii",
+    "answer_en": "B) i and iii",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 5,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "x² − 3x − 2 = 0 সমীকরণের নিশ্চায়ক কত?",
+    "question_en": "What is the discriminant of x² − 3x − 2 = 0?",
+    "options_bn": [
+      "ক) ½(3 − √17)",
+      "খ) ½(3 + √17)",
+      "গ) √17",
+      "ঘ) 17"
+    ],
+    "options_en": [
+      "A) ½(3 − √17)",
+      "B) ½(3 + √17)",
+      "C) √17",
+      "D) 17"
+    ],
+    "answer_bn": "ঘ) 17",
+    "answer_en": "D) 17",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "12:30 টায় ঘড়ির ঘণ্টা ও মিনিটের কাঁটার অন্তর্গত কোণ কত ডিগ্রি?",
+    "question_en": "At 12:30, what is the angle between the hour and minute hands of a clock?",
+    "options_bn": [
+      "ক) 150°",
+      "খ) 165°",
+      "গ) 180°",
+      "ঘ) 195°"
+    ],
+    "options_en": [
+      "A) 150°",
+      "B) 165°",
+      "C) 180°",
+      "D) 195°"
+    ],
+    "answer_bn": "খ) 165°",
+    "answer_en": "B) 165°",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "25³ˣ = 125⁵ʸ হলে x/y = কত?",
+    "question_en": "If 25³ˣ = 125⁵ʸ, then x/y = ?",
+    "options_bn": [
+      "ক) 2/5",
+      "খ) 3/5",
+      "গ) 5/3",
+      "ঘ) 5/2"
+    ],
+    "options_en": [
+      "A) 2/5",
+      "B) 3/5",
+      "C) 5/3",
+      "D) 5/2"
+    ],
+    "answer_bn": "ঘ) 5/2",
+    "answer_en": "D) 5/2",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "f(x) = 1 − 3ˣ হলে f-এর রেঞ্জ কত?",
+    "question_en": "If f(x) = 1 − 3ˣ, what is the range of f?",
+    "options_bn": [
+      "ক) (−∞, 1)",
+      "খ) (−∞, 1]",
+      "গ) (1, ∞)",
+      "ঘ) (−∞, 0)"
+    ],
+    "options_en": [
+      "A) (−∞, 1)",
+      "B) (−∞, 1]",
+      "C) (1, ∞)",
+      "D) (−∞, 0)"
+    ],
+    "answer_bn": "ক) (−∞, 1)",
+    "answer_en": "A) (−∞, 1)",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "7²ˣ⁻³ = 6²ˣ⁻³ সমীকরণের সমাধান কোনটি?",
+    "question_en": "Solve 7²ˣ⁻³ = 6²ˣ⁻³.",
+    "options_bn": [
+      "ক) 2/3",
+      "খ) 6/7",
+      "গ) 7/6",
+      "ঘ) 3/2"
+    ],
+    "options_en": [
+      "A) 2/3",
+      "B) 6/7",
+      "C) 7/6",
+      "D) 3/2"
+    ],
+    "answer_bn": "ঘ) 3/2",
+    "answer_en": "D) 3/2",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 10,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "(x² − 4x + 4)²-এর বিস্তৃতিতে পদসংখ্যা কত?",
+    "question_en": "How many terms are in the expansion of (x² − 4x + 4)²?",
+    "options_bn": [
+      "ক) 2",
+      "খ) 3",
+      "গ) 4",
+      "ঘ) 5"
+    ],
+    "options_en": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5"
+    ],
+    "answer_bn": "ঘ) 5",
+    "answer_en": "D) 5",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 10,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "(x − k/3)⁴-এর বিস্তৃতিতে x³-এর সহগ −12 হলে k = কত?",
+    "question_en": "If the coefficient of x³ in (x − k/3)⁴ is −12, find k.",
+    "options_bn": [
+      "ক) −36",
+      "খ) −9",
+      "গ) 9",
+      "ঘ) 36"
+    ],
+    "options_en": [
+      "A) −36",
+      "B) −9",
+      "C) 9",
+      "D) 36"
+    ],
+    "answer_bn": "গ) 9",
+    "answer_en": "C) 9",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "A(5, −3), B(−3, 2) হলে AB-এর— i. দৈর্ঘ্য √89 ii. ঢাল 5/8 iii. সমীকরণ 5x + 8y = 1। কোনটি সঠিক?",
+    "question_en": "For A(5, −3), B(−3, 2): i. length √89 ii. slope 5/8 iii. equation 5x + 8y = 1. Which are true?",
+    "options_bn": [
+      "ক) i ও ii",
+      "খ) i ও iii",
+      "গ) ii ও iii",
+      "ঘ) i, ii ও iii"
+    ],
+    "options_en": [
+      "A) i and ii",
+      "B) i and iii",
+      "C) ii and iii",
+      "D) i, ii and iii"
+    ],
+    "answer_bn": "খ) i ও iii",
+    "answer_en": "B) i and iii",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "3x = 5y + 15 রেখার y-ছেদক কত?",
+    "question_en": "What is the y-intercept of the line 3x = 5y + 15?",
+    "options_bn": [
+      "ক) −15",
+      "খ) −3",
+      "গ) 3",
+      "ঘ) 15"
+    ],
+    "options_en": [
+      "A) −15",
+      "B) −3",
+      "C) 3",
+      "D) 15"
+    ],
+    "answer_bn": "খ) −3",
+    "answer_en": "B) −3",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 13,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "22 সে.মি. ধারের ঘনক আকৃতির বাক্সে একটি গোলক ঠিকভাবে এঁটে যায়। গোলকের পৃষ্ঠতলের ক্ষেত্রফল কত?",
+    "question_en": "A sphere fits exactly in a cubical box of edge 22 cm. Find the sphere's surface area.",
+    "options_bn": [
+      "ক) 484π বর্গ সে.মি.",
+      "খ) 1936π বর্গ সে.মি.",
+      "গ) 2904 বর্গ সে.মি.",
+      "ঘ) 7744π বর্গ সে.মি."
+    ],
+    "options_en": [
+      "A) 484π cm²",
+      "B) 1936π cm²",
+      "C) 2904 cm²",
+      "D) 7744π cm²"
+    ],
+    "answer_bn": "ক) 484π বর্গ সে.মি.",
+    "answer_en": "A) 484π cm²",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 13,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "22 সে.মি. ধারের ঘনকে ঠিকভাবে বসানো গোলক। বাক্সের অনধিকৃত অংশের আয়তন কত?",
+    "question_en": "A sphere fits exactly in a cube of edge 22 cm. Find the unoccupied volume of the box.",
+    "options_bn": [
+      "ক) 506.84 ঘন সে.মি.",
+      "খ) 5072.71 ঘন সে.মি.",
+      "গ) 9127.47 ঘন সে.মি.",
+      "ঘ) 33954.34 ঘন সে.মি."
+    ],
+    "options_en": [
+      "A) 506.84 cm³",
+      "B) 5072.71 cm³",
+      "C) 9127.47 cm³",
+      "D) 33954.34 cm³"
+    ],
+    "answer_bn": "খ) 5072.71 ঘন সে.মি.",
+    "answer_en": "B) 5072.71 cm³",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  },
+  {
+    "chapter": 14,
+    "source": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "একটি ছক্কা একবার নিক্ষেপে 4 উঠার সম্ভাবনা কত?",
+    "question_en": "A die is thrown once. What is the probability of getting 4?",
+    "options_bn": [
+      "ক) 1/6",
+      "খ) 1/4",
+      "গ) 2/3",
+      "ঘ) 5/6"
+    ],
+    "options_en": [
+      "A) 1/6",
+      "B) 1/4",
+      "C) 2/3",
+      "D) 5/6"
+    ],
+    "answer_bn": "ক) 1/6",
+    "answer_en": "A) 1/6",
+    "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)"
+  }
+]

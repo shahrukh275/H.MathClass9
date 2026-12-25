@@ -10,6 +10,7 @@ python hm_run.py all      # 30 chapter decks
 python hm_index.py        # 2 master index decks
 python qa_validate.py     # -> quality_assurance/structural_qa.json
 python qa_math.py         # -> quality_assurance/math_qa.json
+python hm_figs.py         # renders diagrams -> ../diagrams (Pillow)
 python hm_docs.py         # regenerates the *.md reports
 python hm_run.py 5        # single chapter
 ```
@@ -23,7 +24,8 @@ python hm_run.py 5        # single chapter
 
 ## Environment gotchas
 - LibreOffice headless needs `LD_LIBRARY_PATH=/usr/lib/libreoffice/program` and a fresh `-env:UserInstallation=file:///tmp/lo_profile` to avoid stale/cached conversions. Kill lingering `soffice` with its PID first.
-- **SymPy is broken in this container** (segfault on import). Math QA is pure Python (`fractions`, `math`) for that reason — keep it that way.
+- **SymPy and matplotlib both segfault on import** in this container. Math QA is pure Python (`fractions`, `math`) and diagrams are drawn with Pillow (`hm_figs.py`). Do not reintroduce either library.
+- Board MCQs live in `content/board.py`, merged into chapters by `content/__init__.py`; keep the source string and never add a board badge to an AI-authored question.
 - Noto Sans Bengali is installed via `fonts-beng`.
 
 ## Non-negotiables

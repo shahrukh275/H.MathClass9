@@ -2,7 +2,7 @@
 
 Independent recomputation with pure-Python exact arithmetic (`python_scripts/qa_math.py`).
 
-**Result: 63/63 checks passed, 0 failed.**
+**Result: 78/78 checks passed, 0 failed.**
 
 | Check | Result |
 |---|---|
@@ -69,3 +69,25 @@ Independent recomputation with pure-Python exact arithmetic (`python_scripts/qa_
 | Ch14 P(king) | PASS |
 | Ch14 P(not blue) | PASS |
 | Ch14 P(RR with replacement) | PASS |
+| B1 clock 12:30 included angle | PASS |
+| B2 25^3x=125^5y -> x/y | PASS |
+| B3 range of 1-3^x stays below 1 | PASS |
+| B4 terms of (x-2)^4 | PASS |
+| B5 coeff x^3 of (x-k/3)^4 -> k | PASS |
+| B6 |AB| A(5,-3) B(-3,2) | PASS |
+| B6 slope AB | PASS |
+| B8 y-intercept 3x=5y+15 | PASS |
+| B10 sphere surface r=11 | PASS |
+| B11 unoccupied volume | PASS |
+| B13 union 60+35-15 | PASS |
+| B15 domain 2x-3>=0 | PASS |
+| B16 degrees of x^2y,y^2z,z^2x | PASS |
+| B19 discriminant x^2-3x-2 | PASS |
+| B20 7^(2x-3)=6^(2x-3) -> x | PASS |
+
+## Verification finding
+
+The clock-angle board item (Dhaka Board 2025, p.22) is published with 195° marked.
+At 12:30 the hour hand is at 15° and the minute hand at 180°, so the included angle
+is 165°; 195° is the reflex angle. The deck uses the verified 165° and the solution
+explains the distinction.

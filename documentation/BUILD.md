@@ -8,13 +8,15 @@ pip install python-pptx lxml
 apt-get install -y libreoffice fonts-beng
 ```
 
-Python 3.11+ is sufficient. `sympy` is NOT used (its native build segfaults in this
-container); all maths verification uses `fractions` and `math`.
+Python 3.11+ is sufficient. `sympy` and `matplotlib` are NOT used (both native builds
+segfault in this container); maths verification uses `fractions`/`math` and diagrams
+are drawn with Pillow (`hm_figs.py`).
 
 ## 2. Generate decks
 
 ```bash
 cd python_scripts
+python hm_figs.py        # render diagrams -> ../diagrams
 python hm_run.py all      # 15 chapters x 2 editions = 30 files
 python hm_index.py        # 2 master index files
 ```
@@ -74,6 +76,9 @@ CHAPTER = {
   "stats": {"bn": [...], "en": [...]},
 }
 ```
+
+Optional `figures` (list of `{title, img, caption}`) and `mcqs` entries with a `source`
+dict (see `content/board.py`) are merged in by `content/__init__.py`.
 
 `hm_build.emit()` turns the dict into slides for one language. Add a chapter by
 creating `content/chNN.py`, importing it in `content/__init__.py`, and adding it

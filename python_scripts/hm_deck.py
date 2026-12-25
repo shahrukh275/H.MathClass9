@@ -418,7 +418,8 @@ class Deck:
                          target=tgt, size=13)
             x += total_w + gap
 
-    def mcq(self, title, question, options, answer, solution_steps, kicker=None):
+    def mcq(self, title, question, options, answer, solution_steps, kicker=None,
+            source=None):
         s, rec = self._new(section=title)
         self._bg(s)
         self._header(s, title, kicker)
@@ -426,7 +427,12 @@ class Deck:
                    Inches(1.05), WHITE, line=BORDER, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.05)
         self._text(s, Inches(0.8), Inches(1.4), SLIDE_W - Inches(1.6), Inches(0.9),
                    [{"text": question, "size": 18, "bold": True, "color": TEXT}])
-        self._text(s, Inches(0.95), Inches(2.55), SLIDE_W - Inches(1.9), Inches(2.4),
+        x_opts = Inches(2.55)
+        if source:
+            self._text(s, Inches(0.55), Inches(2.44), SLIDE_W - Inches(1.1), Inches(0.3),
+                       [{"text": "— " + source, "size": 11, "bold": True, "color": GOLD}])
+            x_opts = Inches(2.82)
+        self._text(s, Inches(0.95), x_opts, SLIDE_W - Inches(1.9), Inches(2.3),
                    [{"text": opt, "size": 16, "space_after": 8} for opt in options])
         q = {"question": s, "solutions": {}, "rec": rec}
         self.solution(q, "উত্তর ও সমাধান" if self.lang == "bn" else "Answer & Solution",
@@ -435,6 +441,24 @@ class Deck:
             ("উত্তর ও সমাধান দেখুন" if self.lang == "bn" else "Show Answer & Solution",
              "std", ROYAL)])
         return q
+
+    def figure(self, title, img_path, caption=None, kicker=None):
+        """Full-width diagram slide with caption."""
+        from PIL import Image as _Img
+        from pptx.util import Emu
+        s, rec = self._new(section=title)
+        self._bg(s)
+        self._header(s, title, kicker)
+        iw, ih = _Img.open(img_path).size
+        maxw, maxh = Inches(9.6), Inches(4.45)
+        ratio = min(maxw / iw, maxh / ih)
+        w, h = int(iw * ratio), int(ih * ratio)
+        x = int((SLIDE_W - w) / 2)
+        s.shapes.add_picture(img_path, Emu(x), Inches(1.45), width=Emu(w), height=Emu(h))
+        if caption:
+            self._text(s, Inches(0.8), Inches(6.15), SLIDE_W - Inches(1.6), Inches(0.6),
+                       [{"text": caption, "size": 13, "color": MUTED}], align=PP_ALIGN.CENTER)
+        return s
 
     def completion(self, stats):
         s, _ = self._new(section="completion")

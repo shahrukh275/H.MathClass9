@@ -1,0 +1,55 @@
+# -*- coding: utf-8 -*-
+"""Chapter diagram registry (images rendered by hm_figs.py into ../diagrams)."""
+
+FIGURES = {
+    3: [
+        {"title": {"bn": "সমকোণী ত্রিভুজ ও পিথাগোরাসের উপপাদ্য",
+                   "en": "Right Triangle and Pythagoras' Theorem"},
+         "img": "right_triangle.png",
+         "caption": {"bn": "অতিভুজ² = ভূমি² + লম্ব²; ৩-৪-৫ ত্রিভুজে ৯ + ১৬ = ২৫।",
+                     "en": "hypotenuse² = base² + height²; for 3-4-5: 9 + 16 = 25."}},
+        {"title": {"bn": "ত্রিভুজের বহিঃস্থ কোণ",
+                   "en": "Exterior Angle of a Triangle"},
+         "img": "exterior_angle.png",
+         "caption": {"bn": "বহিঃস্থ কোণ = অন্তঃস্থ বিপরীত দুই কোণের সমষ্টি।",
+                     "en": "Exterior angle = sum of the two opposite interior angles."}},
+    ],
+    4: [
+        {"title": {"bn": "৫-৬-৭ ত্রিভুজ ও পরিবৃত্ত অঙ্কন",
+                   "en": "Constructing a 5-6-7 Triangle and its Circumcircle"},
+         "img": "triangle_construction.png",
+         "caption": {"bn": "B থেকে ৫ সেমি ও C থেকে ৬ সেমি চাপ পরস্পরকে A-তে ছেদ করে; O পরিবৃত্তের কেন্দ্র।",
+                     "en": "Arcs of 5 cm from B and 6 cm from C meet at A; O is the circumcentre."}},
+        {"title": {"bn": "৬০° কোণ অঙ্কন ও সমদ্বিখণ্ডন",
+                   "en": "Constructing and Bisecting a 60° Angle"},
+         "img": "angle_bisector.png",
+         "caption": {"bn": "একই ব্যাসার্ধের চাপ দিয়ে ৬০° কোণকে ৩০° ও ৩০°-এ বিভক্ত করা হয়।",
+                     "en": "Equal-radius arcs split the 60° angle into 30° and 30°."}},
+    ],
+    8: [
+        {"title": {"bn": "একক বৃত্তে sin θ ও cos θ",
+                   "en": "sin θ and cos θ on the Unit Circle"},
+         "img": "unit_circle.png",
+         "caption": {"bn": "P(cos θ, sin θ) এবং sin²θ + cos²θ = ১।",
+                     "en": "P(cos θ, sin θ) and sin²θ + cos²θ = 1."}},
+        {"title": {"bn": "y = sin x-এর লেখচিত্র",
+                   "en": "Graph of y = sin x"},
+         "img": "sine_graph.png",
+         "caption": {"bn": "পরিসর [−১, ১], পর্যায় 2π; প্রতি π/2 পর পর চিহ্ন পরিবর্তন।",
+                     "en": "Range [−1, 1], period 2π, with sign change every π/2."}},
+    ],
+    11: [
+        {"title": {"bn": "স্থানাঙ্কে সরলরেখা ও ত্রিভুজ",
+                   "en": "Line and Triangle in Coordinates"},
+         "img": "coordinate_line.png",
+         "caption": {"bn": "A(1,2), B(5,6), C(2,8); AB-এর সমীকরণ y = x + 1, ক্ষেত্রফল ১০ বর্গ একক।",
+                     "en": "A(1,2), B(5,6), C(2,8); AB is y = x + 1 and the area is 10 square units."}},
+    ],
+    13: [
+        {"title": {"bn": "ঘনক, সিলিন্ডার, কোণক ও গোলক",
+                   "en": "Cube, Cylinder, Cone and Sphere"},
+         "img": "solids.png",
+         "caption": {"bn": "আয়তন: a³, πr²h, ⅓πr²h, 4/3πr³।",
+                     "en": "Volumes: a³, πr²h, ⅓πr²h, 4/3πr³."}},
+    ],
+}

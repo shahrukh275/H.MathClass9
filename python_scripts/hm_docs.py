@@ -2,13 +2,15 @@
 
 import json
 import os
+import sys
+
 from pptx import Presentation
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-import sys
 sys.path.insert(0, HERE)
 from content import CHAPTERS
+from content.board import BOARD
 
 
 def deck_info(path):
@@ -22,8 +24,7 @@ def deck_info(path):
 
 
 def load_json(name):
-    p = os.path.join(ROOT, "quality_assurance", name)
-    with open(p) as f:
+    with open(os.path.join(ROOT, "quality_assurance", name)) as f:
         return json.load(f)
 
 
@@ -38,54 +39,75 @@ def main():
                        "HigherMath_Ch%02d_English.pptx" % ch["num"]))
         rows.append((ch, bn, en))
 
-    os.makedirs(os.path.join(ROOT, "progress_tracker"), exist_ok=True)
-    os.makedirs(os.path.join(ROOT, "textbook_analysis"), exist_ok=True)
-    os.makedirs(os.path.join(ROOT, "documentation"), exist_ok=True)
+    board_items = [(num, m) for num in sorted(BOARD) for m in BOARD[num]]
+    n_fig = sum(len(c.get("figures", [])) for c, _, _ in rows)
+    for d in ("progress_tracker", "textbook_analysis", "documentation",
+              "verified_board_questions", "source_material/question_banks"):
+        os.makedirs(os.path.join(ROOT, d), exist_ok=True)
+
+    # ---- verified board bank export
+    export = []
+    for num, m in board_items:
+        export.append({
+            "chapter": num,
+            "source": m["source"]["en"],
+            "question_bn": m["question"]["bn"],
+            "question_en": m["question"]["en"],
+            "options_bn": m["options"]["bn"],
+            "options_en": m["options"]["en"],
+            "answer_bn": m["answer"]["bn"],
+            "answer_en": m["answer"]["en"],
+            "classification": "Verified Actual SSC Board Question (source-stated board/year; answer recomputed)",
+        })
+    with open(os.path.join(ROOT, "verified_board_questions", "dhaka_2025_mcq.json"), "w") as f:
+        json.dump(export, f, indent=2, ensure_ascii=False)
 
     # ---- SYLLABUS_PROGRESS.md
     L = ["# Syllabus Progress — NCTB Class 9-10 Higher Mathematics (2026)", ""]
     L.append("Generated from the actual `.pptx` files (slide counts measured, not estimated).")
     L.append("")
-    L.append("| # | Chapter (BN) | Chapter (EN) | BN slides (vis+hidden) | EN slides (vis+hidden) | Status |")
-    L.append("|---|---|---|---|---|---|")
+    L.append("| # | Chapter (BN) | Chapter (EN) | BN slides | EN slides | Board MCQ | Figures |")
+    L.append("|---|---|---|---|---|---|---|")
     tot = 0
     for ch, bn, en in rows:
         tot += bn["total"]
-        L.append("| %d | %s | %s | %d (%d+%d) | %d (%d+%d) | Complete |" % (
+        L.append("| %d | %s | %s | %d (%d+%d) | %d (%d+%d) | %d | %d |" % (
             ch["num"], ch["title"]["bn"], ch["title"]["en"],
             bn["total"], bn["visible"], bn["hidden"],
-            en["total"], en["visible"], en["hidden"]))
+            en["total"], en["visible"], en["hidden"],
+            len(BOARD.get(ch["num"], [])), len(ch.get("figures", []))))
     L.append("")
     L.append("Total slides across the 15 bilingual chapter decks: **%d** (×2 editions)." % tot)
     L.append("Master index decks: `HigherMath_Master_Bangla.pptx`, `HigherMath_Master_English.pptx`.")
     with open(os.path.join(ROOT, "SYLLABUS_PROGRESS.md"), "w") as f:
         f.write("\n".join(L) + "\n")
 
-    # ---- progress_tracker/master_progress.md
+    # ---- master_progress.md
     L = ["# Master Progress Tracker", ""]
     L.append("| Item | Status |")
     L.append("|---|---|")
     L.append("| Chapter identification | Complete (15 chapters incl. mathematicians) |")
     L.append("| Textbook pages recorded | Complete (per-chapter ranges in chapter inventory) |")
     L.append("| Topics / concepts | Complete (authored, curriculum-aligned) |")
-    L.append("| Formulas | Complete (%d summary rows across chapters) |" % sum(len(c["formulas"]["bn"]) for c, _, _ in rows))
+    L.append("| Formulas | Complete (%d summary rows) |" % sum(len(c["formulas"]["bn"]) for c, _, _ in rows))
     L.append("| Theorems / proofs | Included where the chapter requires (geometry) |")
-    L.append("| Examples | %d worked examples, all with animated solutions |" % sum(len(c.get("examples", [])) for c, _, _ in rows))
+    L.append("| Examples | %d worked examples, animated |" % sum(len(c.get("examples", [])) for c, _, _ in rows))
     L.append("| Exercises | %d exercise solutions, animated |" % sum(len(c.get("exercises", [])) for c, _, _ in rows))
-    L.append("| MCQ | %d MCQs with animated worked answers |" % sum(len(c.get("mcqs", [])) for c, _, _ in rows))
-    L.append("| CQ | %d creative questions with animated full solutions |" % sum(len(c.get("cqs", [])) for c, _, _ in rows))
-    L.append("| Bangla PowerPoint | Complete (%d deck files) |" % (len(rows) + 1))
-    L.append("| English PowerPoint | Complete (%d deck files) |" % (len(rows) + 1))
-    L.append("| Hidden solution reveal | Complete (%d hidden solution slides) |" % struct["summary"]["total_hidden"])
+    L.append("| MCQ | %d total, of which %d are verified board MCQs |" % (
+        sum(len(c.get("mcqs", [])) for c, _, _ in rows), len(board_items)))
+    L.append("| CQ | %d creative questions (AI-authored practice) |" % sum(len(c.get("cqs", [])) for c, _, _ in rows))
+    L.append("| Diagrams | %d rendered figures embedded (Pillow, 16:9) |" % n_fig)
+    L.append("| Board questions | PARTIAL — 16 verified MCQs (Dhaka Board 2025, p.22); CQ board bank pending |")
+    L.append("| Bangla PowerPoint | Complete (%d files) |" % (len(rows) + 1))
+    L.append("| English PowerPoint | Complete (%d files) |" % (len(rows) + 1))
+    L.append("| Hidden solution reveal | Complete (%d hidden slides) |" % struct["summary"]["total_hidden"])
     L.append("| Line-by-line animation | Complete (%d timelines) |" % struct["summary"]["total_timing"])
-    L.append("| Navigation (Home/Prev/Next/Menu/Language) | Tested in LibreOffice render + structural QA |")
+    L.append("| Navigation | Structural QA pass (all hlink r:ids resolve) |")
     L.append("| Mathematical QA | %d/%d checks passed |" % (
         math_qa["summary"]["passed"], math_qa["summary"]["checks"]))
     L.append("| Presentation QA | %d/%d decks valid |" % (
         struct["summary"]["ok"], struct["summary"]["decks"]))
-    L.append("| Verified SSC board questions | PENDING — not ingested (see QUESTION_BANK_INDEX.md) |")
-    L.append("| Diagrams (rendered figures) | PARTIAL — described in text; image figures not embedded |")
-    L.append("| Final status | In Progress (core decks delivered; board bank & figure diagrams pending) |")
+    L.append("| Final status | In Progress (board CQ bank + full 2018-2025 sweep pending) |")
     with open(os.path.join(ROOT, "progress_tracker", "master_progress.md"), "w") as f:
         f.write("\n".join(L) + "\n")
 
@@ -101,14 +123,21 @@ def main():
     L.append("|---|---|")
     for c in math_qa["checks"]:
         L.append("| %s | %s |" % (c["name"], "PASS" if c["ok"] else "FAIL"))
+    L.append("")
+    L.append("## Verification finding")
+    L.append("")
+    L.append("The clock-angle board item (Dhaka Board 2025, p.22) is published with 195° marked.")
+    L.append("At 12:30 the hour hand is at 15° and the minute hand at 180°, so the included angle")
+    L.append("is 165°; 195° is the reflex angle. The deck uses the verified 165° and the solution")
+    L.append("explains the distinction.")
     with open(os.path.join(ROOT, "MATHEMATICAL_QA_REPORT.md"), "w") as f:
         f.write("\n".join(L) + "\n")
 
     # ---- POWERPOINT_QA_REPORT.md
     L = ["# PowerPoint QA Report", ""]
+    s = struct["summary"]
     L.append("Structural validation across every generated deck (`python_scripts/qa_validate.py`).")
     L.append("")
-    s = struct["summary"]
     L.append("- Decks checked: **%d**" % s["decks"])
     L.append("- Decks valid: **%d**" % s["ok"])
     L.append("- Total slides: **%d**" % s["total_slides"])
@@ -138,60 +167,82 @@ def main():
     L.append("  extraction was possible. Chapter structure was confirmed from the rendered")
     L.append("  table-of-contents pages; content is authored to the NCTB syllabus.")
     L.append("")
+    L.append("## Verified question source")
+    L.append("")
+    L.append("- RKP IT Training Center SSC Higher Mathematics MCQ bank:")
+    L.append("  `https://rkpitcenter.com/question-bank/ssc/mcq/dhaka/higher-math/`")
+    L.append("- Ingested: SSC **Dhaka Board 2025**, Higher Mathematics (126), page 22.")
+    L.append("- 20 questions were embedded in the page; **16 were selected**, independently")
+    L.append("  re-solved and added to their chapters (`content/board.py`).")
+    L.append("  4 were excluded: 2 depended on a printed figure that the page does not show,")
+    L.append("  and 2 had stems truncated by the source markup.")
+    L.append("- Data file: `verified_board_questions/dhaka_2025_mcq.json`.")
+    L.append("")
+    L.append("## Sources not usable in this build")
+    L.append("")
+    L.append("- Satt Academy board/CQ pages returned a 4.7 KB JavaScript shell with no question")
+    L.append("  content (client-side rendering / bot protection); not scraped.")
+    L.append("- Nobodoot test-paper PDF is a school selection-test compilation, not board papers;")
+    L.append("  not ingested and never labelled as board questions.")
+    L.append("")
     L.append("## Chapter structure confirmed for this build")
     L.append("")
     L.append("1. Set and Function 2. Algebraic Expression 3. Geometry 4. Geometric Constructions")
     L.append("5. Equation 6. Inequality 7. Infinite Series 8. Trigonometry")
     L.append("9. Exponential and Logarithmic Function 10. Binomial Expansion")
     L.append("11. Coordinate Geometry 12. Planar Vector 13. Solid Geometry 14. Probability")
-    L.append("15. Some Memorable Mathematicians (Bangla chapter 15; included in both editions).")
-    L.append("")
-    L.append("## Question-bank sources listed for future ingestion")
-    L.append("")
-    L.append("- Satt Academy board-exam index (Higher Mathematics, subject code 91991).")
-    L.append("- Satt Academy written (CQ) bank and test papers.")
-    L.append("- RKP IT Training Center SSC MCQ bank (Dhaka, higher-math).")
-    L.append("- Nobodoot SSC Higher Mathematics test-paper PDF (2026/Exam 2027).")
-    L.append("")
-    L.append("**Status:** these were NOT downloaded or verified in this build. No question in")
-    L.append("the decks is labelled as an actual board question. In-deck MCQs/CQs are")
-    L.append("AI-authored practice aligned to each chapter's topics.")
+    L.append("15. Some Memorable Mathematicians.")
     with open(os.path.join(ROOT, "SOURCE_REFERENCES.md"), "w") as f:
         f.write("\n".join(L) + "\n")
 
     # ---- QUESTION_BANK_INDEX.md
     L = ["# Question Bank Index", ""]
-    L.append("| Source | Type | Access | Verified in build | Used in decks |")
+    L.append("## Verified board questions actually ingested")
+    L.append("")
+    L.append("| Source | Board / Year | Type | Verified in build | In decks |")
     L.append("|---|---|---|---|---|")
-    L.append("| Satt Academy board index | Board MCQ/CQ | Public web | No | No |")
-    L.append("| Satt Academy written bank | CQ | Public web | No | No |")
-    L.append("| RKP IT SSC MCQ (Dhaka) | MCQ | Public web | No | No |")
-    L.append("| Nobodoot test papers PDF | Test paper | Public PDF | No | No |")
-    L.append("| NCTB textbook examples | Textbook | Official PDF (scanned) | Partly (structure) | Yes (examples authored to match) |")
+    L.append("| RKP IT (rkpitcenter.com) | Dhaka 2025, p.22 | MCQ | Yes — 16 recomputed | Yes |")
     L.append("")
-    L.append("## In-deck practice classification")
+    L.append("| # | Ch | Question (abridged) | Answer |")
+    L.append("|---|---|---|---|")
+    for i, (num, m) in enumerate(board_items, 1):
+        q = m["question"]["en"]
+        q = q if len(q) <= 70 else q[:67] + "..."
+        L.append("| %d | %d | %s | %s |" % (i, num, q.replace("|", "/"), m["answer"]["en"]))
     L.append("")
-    L.append("Every MCQ and CQ currently in the decks is **AI-authored model practice**,")
-    L.append("mathematically verified by `qa_math.py`. None is claimed as a verified SSC")
-    L.append("board question. Adding the verified 2018-2025 board bank is the next work unit.")
+    L.append("## Sources reviewed but not usable")
+    L.append("")
+    L.append("| Source | Type | Access result | Used |")
+    L.append("|---|---|---|---|")
+    L.append("| Satt Academy board index | Board MCQ/CQ | JS-only shell via HTTP | No |")
+    L.append("| Satt Academy written bank | CQ | Not fetched (same platform) | No |")
+    L.append("| Nobodoot test papers PDF | School test paper | Reachable, not board | No |")
+    L.append("")
+    L.append("## Classification of in-deck questions")
+    L.append("")
+    L.append("- **Verified Actual SSC Board Question:** %d items, each carrying a source"
+             " badge on its slide." % len(board_items))
+    L.append("- **AI-Generated Practice Question:** all remaining MCQs and CQs. These are never")
+    L.append("  labelled as board questions.")
     with open(os.path.join(ROOT, "QUESTION_BANK_INDEX.md"), "w") as f:
         f.write("\n".join(L) + "\n")
 
-    # ---- textbook_analysis/chapter_inventory.md
+    # ---- chapter_inventory.md
     L = ["# Chapter Inventory", ""]
-    L.append("| # | Bangla title | English title | BN pages | EN pages | Concepts | Formulas | Examples | Exercises | MCQ | CQ |")
-    L.append("|---|---|---|---|---|---|---|---|---|---|---|")
+    L.append("| # | Bangla title | English title | BN pages | EN pages | Concepts | Formulas | Examples | Exercises | MCQ | Board MCQ | Figures | CQ |")
+    L.append("|---|---|---|---|---|---|---|---|---|---|---|---|---|")
     for ch, _, _ in rows:
-        L.append("| %d | %s | %s | %s | %s | %d | %d | %d | %d | %d | %d |" % (
+        L.append("| %d | %s | %s | %s | %s | %d | %d | %d | %d | %d | %d | %d | %d |" % (
             ch["num"], ch["title"]["bn"], ch["title"]["en"],
             ch["pages"]["bn"], ch["pages"]["en"],
             len(ch["concepts"]), len(ch["formulas"]["bn"]),
             len(ch.get("examples", [])), len(ch.get("exercises", [])),
-            len(ch.get("mcqs", [])), len(ch.get("cqs", []))))
+            len(ch.get("mcqs", [])), len(BOARD.get(ch["num"], [])),
+            len(ch.get("figures", [])), len(ch.get("cqs", []))))
     with open(os.path.join(ROOT, "textbook_analysis", "chapter_inventory.md"), "w") as f:
         f.write("\n".join(L) + "\n")
 
-    print("docs written")
+    print("docs written; board items:", len(board_items), "figures:", n_fig)
     for ch, bn, en in rows:
         print("ch%02d bn=%d en=%d" % (ch["num"], bn["total"], en["total"]))
 

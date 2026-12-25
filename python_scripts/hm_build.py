@@ -20,6 +20,7 @@ T = {
         "obj": "শিখনফল",
         "concepts": "মূল ধারণা ও সংজ্ঞা",
         "formulas": "সূত্র সংকলন",
+        "figures": "চিত্র ও গ্রাফ",
         "examples": "উদাহরণ ও সমাধান",
         "exercises": "অনুশীলনীর সমাধান",
         "mcq": "বহুনির্বাচনি (MCQ) — বোর্ড-ধাঁচ",
@@ -41,6 +42,7 @@ T = {
         "obj": "Learning Objectives",
         "concepts": "Core Concepts & Definitions",
         "formulas": "Formula Summary",
+        "figures": "Diagrams & Graphs",
         "examples": "Worked Examples",
         "exercises": "Exercise Solutions",
         "mcq": "Multiple Choice (MCQ) — Board style",
@@ -90,6 +92,15 @@ def emit(deck, ch, lang, sibling):
         sections.append((t["formulas"], sec))
         deck.formula_slide(t["formulas"], L(ch["formulas"], lang))
 
+    # Diagrams
+    if ch.get("figures"):
+        sec = deck.section_header(t["figures"], section="figures")
+        sections.append((t["figures"], sec))
+        for fg in ch["figures"]:
+            deck.figure(L(fg["title"], lang), os.path.join(ROOT, "diagrams", fg["img"]),
+                        L(fg.get("caption"), lang) if fg.get("caption") else None,
+                        kicker=t["figures"])
+
     # Examples
     if ch.get("examples"):
         sec = deck.section_header(t["examples"], section="examples")
@@ -137,7 +148,8 @@ def emit(deck, ch, lang, sibling):
         for m in ch["mcqs"]:
             deck.mcq(L(m["title"], lang), L(m["question"], lang),
                      L(m["options"], lang), L(m["answer"], lang),
-                     L(m["solve"], lang), kicker=t["mcq"])
+                     L(m["solve"], lang), kicker=t["mcq"],
+                     source=L(m["source"], lang) if m.get("source") else None)
 
     # CQs
     if ch.get("cqs"):

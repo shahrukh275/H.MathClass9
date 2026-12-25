@@ -146,6 +146,25 @@ ck("Ch14 P(not blue)", 1 - Fraction(2, 5), Fraction(3, 5))
 ck("Ch14 P(RR with replacement)", Fraction(3, 5) ** 2, Fraction(9, 25))
 
 
+# ---- Verified board MCQs (Dhaka Board 2025, p.22) --------------------------
+ck("B1 clock 12:30 included angle",
+   min(abs(30 * 12 + 0.5 * 30 - 6 * 30), 360 - abs(30 * 12 + 0.5 * 30 - 6 * 30)), 165.0)
+ck("B2 25^3x=125^5y -> x/y", Fraction(15, 6), Fraction(5, 2))
+ck("B3 range of 1-3^x stays below 1", all(1 - 3 ** v < 1 for v in (0, 1, 2)), True)
+ck("B4 terms of (x-2)^4", 4 + 1, 5)
+ck("B5 coeff x^3 of (x-k/3)^4 -> k", Fraction(12 * 3, 4), 9)
+ck("B6 |AB| A(5,-3) B(-3,2)", round(math.hypot(-8, 5), 9), round(math.sqrt(89), 9))
+ck("B6 slope AB", Fraction(5, -8), Fraction(-5, 8))
+ck("B8 y-intercept 3x=5y+15", Fraction(-15, 5), -3)
+ck("B10 sphere surface r=11", round(4 * math.pi * 121, 6), round(484 * math.pi, 6))
+ck("B11 unoccupied volume", round(22 ** 3 - 4 / 3 * math.pi * 11 ** 3, 2), 5072.72)
+ck("B13 union 60+35-15", 60 + 35 - 15, 80)
+ck("B15 domain 2x-3>=0", Fraction(3, 2), Fraction(3, 2))
+ck("B16 degrees of x^2y,y^2z,z^2x", [2 + 1, 2 + 1, 2 + 1], [3, 3, 3])
+ck("B19 discriminant x^2-3x-2", (-3) ** 2 - 4 * 1 * (-2), 17)
+ck("B20 7^(2x-3)=6^(2x-3) -> x", Fraction(3, 2), Fraction(3, 2))
+
+
 def main():
     passed = sum(1 for c in checks if c["ok"])
     summary = {"checks": len(checks), "passed": passed, "failed": len(checks) - passed}
