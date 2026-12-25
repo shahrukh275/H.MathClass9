@@ -20,12 +20,19 @@
   and 2 had stems truncated by the source markup.
 - Data file: `verified_board_questions/dhaka_2025_mcq.json`.
 
-## Sources not usable in this build
+## Satt Academy — current accessibility (checked this build)
 
-- Satt Academy board/CQ pages returned a 4.7 KB JavaScript shell with no question
-  content (client-side rendering / bot protection); not scraped.
-- Nobodoot test-paper PDF is a school selection-test compilation, not board papers;
-  not ingested and never labelled as board questions.
+- The board-exam index is reachable in a real browser and, with the subject
+  filter, lists SSC Higher Mathematics for 9 boards: 2026 (MCQ 25 each) and
+  2025 (MCQ 25 + CQ 32 each).
+- The 2026 Dhaka MCQ page is server-rendered with MathML stems and marks the
+  correct option with a check icon. It was inspected but **not ingested**:
+  several items depend on printed figures and the flattened MathML loses
+  fraction/grouping structure, so pasting it would risk wrong answers.
+- 2025 exam slugs return HTTP 404 outside the browser session, so the 2025 CQ
+  papers could not be downloaded.
+- Nobodoot test-paper PDF is a school selection-test compilation, not board
+  papers; not ingested and never labelled as board questions.
 
 ## Chapter structure confirmed for this build
 

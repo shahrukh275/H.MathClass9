@@ -53,3 +53,79 @@ FIGURES = {
                      "en": "Volumes: a³, πr²h, ⅓πr²h, 4/3πr³."}},
     ],
 }
+
+# Additional diagrams for the remaining chapters.
+_MORE = {
+    1: [
+        {"title": {"bn": "সংযোগ ও ছেদচিহ্নিত ভেন চিত্র",
+                   "en": "Venn Diagram of Union and Intersection"},
+         "img": "venn_sets.png",
+         "caption": {"bn": "n(A∪B) = n(A) + n(B) − n(A∩B) = ৬০ + ৩৫ − ১৫ = ৮০।",
+                     "en": "n(A∪B) = n(A) + n(B) − n(A∩B) = 60 + 35 − 15 = 80."}},
+    ],
+    2: [
+        {"title": {"bn": "(a + b)² অভেদের ক্ষেত্রফল মডেল",
+                   "en": "Area Model of (a + b)²"},
+         "img": "square_identity.png",
+         "caption": {"bn": "বড় বর্গের ক্ষেত্রফল = a² + ab + ab + b² = a² + 2ab + b²।",
+                     "en": "Big-square area = a² + ab + ab + b² = a² + 2ab + b²."}},
+    ],
+    3: [
+        {"title": {"bn": "কেন্দ্রস্থ কোণ ও পরিধিস্থ কোণ",
+                   "en": "Central Angle and Inscribed Angle"},
+         "img": "circle_theorems.png",
+         "caption": {"bn": "একই চাপের উপর কেন্দ্রস্থ কোণ পরিধিস্থ কোণের দ্বিগুণ: ∠AOB = ২∠APB।",
+                     "en": "On the same arc the central angle is twice the inscribed angle: ∠AOB = 2∠APB."}},
+    ],
+    5: [
+        {"title": {"bn": "y = x² − 5x + 6-এর লেখচিত্র",
+                   "en": "Graph of y = x² − 5x + 6"},
+         "img": "quadratic_parabola.png",
+         "caption": {"bn": "মূল ২ ও ৩, শীর্ষবিন্দু (২.৫, −০.২৫); a > ০ বলে মুখ উপরের দিকে।",
+                     "en": "Roots 2 and 3, vertex (2.5, −0.25); opens upward because a > 0."}},
+    ],
+    6: [
+        {"title": {"bn": "অসমতার সমাধান সংখ্যারেখায়",
+                   "en": "Inequality Solution on a Number Line"},
+         "img": "inequality_line.png",
+         "caption": {"bn": "x² − 5x + 6 < 0 ⟹ ২ < x < ৩; ২ ও ৩ খোলা বিন্দু, তাই বর্জিত।",
+                     "en": "x² − 5x + 6 < 0 ⟹ 2 < x < 3; 2 and 3 are open, hence excluded."}},
+    ],
+    7: [
+        {"title": {"bn": "অসীম গুণোত্তর ধারার সমাবেশ",
+                   "en": "Convergence of an Infinite Geometric Series"},
+         "img": "series_convergence.png",
+         "caption": {"bn": "আংশিক সমষ্টি ১, ১.৫, ১.৭৫, ১.৮৭৫, … → ২; S∞ = a/(১ − r)।",
+                     "en": "Partial sums 1, 1.5, 1.75, 1.875, … → 2; S∞ = a/(1 − r)."}},
+    ],
+    9: [
+        {"title": {"bn": "সূচকীয় ও লগারিদমীয় ফাংশনের লেখ",
+                   "en": "Exponential and Logarithmic Graphs"},
+         "img": "exp_log_graphs.png",
+         "caption": {"bn": "y = ২ˣ ও y = log₂x পরস্পরের বিপরীত; y = x রেখায় প্রতিফলিত।",
+                     "en": "y = 2ˣ and y = log₂x are inverses, reflected in y = x."}},
+    ],
+    10: [
+        {"title": {"bn": "প্যাসকেলের ত্রিভুজ",
+                   "en": "Pascal's Triangle"},
+         "img": "pascal_triangle.png",
+         "caption": {"bn": "প্রতিটি সংখ্যা উপরের দুই সংখ্যার সমষ্টি; সহগগুলো C(n, r)।",
+                     "en": "Each entry is the sum of the two above it; entries are C(n, r)."}},
+    ],
+    12: [
+        {"title": {"bn": "ভেক্টর যোগের ত্রিভুজ সূত্র",
+                   "en": "Triangle Law of Vector Addition"},
+         "img": "vector_addition.png",
+         "caption": {"bn": "a + b = OB; |৩i + ৪j| = √(৯ + ১৬) = ৫।",
+                     "en": "a + b = OB; |3i + 4j| = √(9 + 16) = 5."}},
+    ],
+    14: [
+        {"title": {"bn": "দুইবার মুদ্রা নিক্ষেপের সম্ভাব্যতা বৃক্ষ",
+                   "en": "Probability Tree for Two Coin Tosses"},
+         "img": "probability_tree.png",
+         "caption": {"bn": "চারটি সমসম্ভাব্য ফল HH, HT, TH, TT; প্রতিটির সম্ভাবনা ১/৪।",
+                     "en": "Four equally likely outcomes HH, HT, TH, TT, each with probability 1/4."}},
+    ],
+}
+for _k, _v in _MORE.items():
+    FIGURES.setdefault(_k, []).extend(_v)

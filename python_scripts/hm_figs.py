@@ -3,6 +3,7 @@ in this container). Output: ../diagrams/*.png at 2400x1350 (16:9).
 """
 
 import math
+from math import comb
 import os
 
 from PIL import Image, ImageDraw, ImageFont
@@ -304,7 +305,238 @@ def solids():
     return f.save("solids.png")
 
 
+
+def arrow(f, p, q, color=ROYAL, width=6, head=26):
+    f.line(p, q, color, width)
+    ang = math.atan2(q[1] - p[1], q[0] - p[0])
+    for s in (+1, -1):
+        a = ang + s * math.radians(24)
+        f.poly([q, (q[0] - head * math.cos(a), q[1] - head * math.sin(a)),
+                (q[0] - head * math.cos(ang) * 0.1, q[1] - head * math.sin(ang) * 0.1)],
+               color, 1, color)
+
+
+def venn_sets():
+    f = Fig()
+    f.title("Union and intersection of two sets")
+    f.circle((960, 660), 330, ROYAL, 5, (219, 234, 254))
+    f.circle((1440, 660), 330, CYAN, 5, (207, 250, 254))
+    f.text((820, 470), "A", 52, ROYAL)
+    f.text((1580, 470), "B", 52, CYAN)
+    f.text((860, 660), "60", 54, INK)
+    f.text((1200, 660), "15", 54, GREEN)
+    f.text((1540, 660), "35", 54, INK)
+    f.text((1200, 1080), "n(A∪B) = 60 + 35 − 15 = 80", 48, HEAD)
+    return f.save("venn_sets.png")
+
+
+def circle_theorems():
+    f = Fig()
+    f.title("Central angle = 2 × inscribed angle")
+    O = (1200, 700)
+    R = 400
+    f.circle(O, R, BORDER, 4)
+    A = (O[0] + R * math.cos(math.radians(205)), O[1] - R * math.sin(math.radians(205)))
+    B = (O[0] + R * math.cos(math.radians(335)), O[1] - R * math.sin(math.radians(335)))
+    P = (O[0], O[1] - R)
+    f.poly([A, O, B], ROYAL, 4)
+    f.poly([A, P, B], GREEN, 4)
+    f.arc(O, 120, 205, 335, GOLD, 5)
+    f.dot(O, 9, ROYAL); f.dot(A, 9); f.dot(B, 9); f.dot(P, 9, GREEN)
+    f.text((O[0] - 40, O[1] + 45), "O", 44)
+    f.text((A[0] - 55, A[1] + 30), "A", 44)
+    f.text((B[0] + 20, B[1] + 30), "B", 44)
+    f.text((P[0] - 15, P[1] - 55), "P", 44)
+    f.text((1180, 900), "∠AOB", 32, ROYAL)
+    f.text((1180, 560), "∠APB", 32, GREEN)
+    f.text((1200, 1200), "∠AOB = 2∠APB", 46, HEAD)
+    return f.save("circle_theorems.png")
+
+
+def quadratic_parabola():
+    f = Fig()
+    f.title("Graph of y = x² − 5x + 6")
+    ox, oy, u = 620, 900, 150.0
+    f.line((ox - 40, oy), (ox + 5.4 * u, oy), HEAD, 4)
+    f.line((ox, oy + 60), (ox, oy - 3.4 * u), HEAD, 4)
+    f.text((ox + 5.4 * u - 10, oy + 45), "x", 34)
+    f.text((ox - 40, oy - 3.4 * u - 30), "y", 34)
+    pts = []
+    N = 300
+    for i in range(N + 1):
+        x = 0.5 + (4.6 - 0.5) * i / N
+        y = x * x - 5 * x + 6
+        pts.append((ox + x * u, oy - y * u))
+    f.d.line([(p[0] * S, p[1] * S) for p in pts], fill=ROYAL, width=6 * S, joint="curve")
+    for r in (2, 3):
+        f.dot((ox + r * u, oy), 10, GREEN)
+        f.text((ox + r * u, oy + 45), str(r), 34, GREEN)
+    vx, vy = 2.5, 2.5 * 2.5 - 5 * 2.5 + 6
+    f.dot((ox + vx * u, oy - vy * u), 9, GOLD)
+
+    f.text((1500, 520), "roots: x = 2, 3", 34, GREEN)
+    f.text((1500, 580), "vertex (2.5, −0.25)", 30, GOLD)
+    f.text((1500, 640), "opens upward (a > 0)", 30, INK, bold=False)
+    return f.save("quadratic_parabola.png")
+
+
+def inequality_line():
+    f = Fig()
+    f.title("Solution set of x² − 5x + 6 < 0")
+    y = 700
+    x0, step = 480, 230
+    f.line((x0 - 80, y), (x0 + 6.2 * step, y), HEAD, 6)
+    for i in range(0, 6):
+        f.line((x0 + i * step, y - 18), (x0 + i * step, y + 18), HEAD, 5)
+        f.text((x0 + i * step, y + 60), str(i), 34)
+    f.line((x0 + 2 * step, y), (x0 + 3 * step, y), GREEN, 14)
+    f.circle((x0 + 2 * step, y), 15, GREEN, 5, WHITE)
+    f.circle((x0 + 3 * step, y), 15, GREEN, 5, WHITE)
+    f.text((x0 + 2.5 * step, y - 90), "(2, 3)", 40, GREEN)
+    f.text((1200, 1050), "open circles: 2 and 3 excluded", 34, INK, bold=False)
+    f.text((1200, 1150), "2 < x < 3", 48, HEAD)
+    return f.save("inequality_line.png")
+
+
+def exp_log_graphs():
+    f = Fig()
+    f.title("y = 2ˣ and y = log₂x are inverses")
+    # left panel: 2^x
+    ox, oy, u = 500, 950, 130.0
+    f.line((ox - 40, oy), (ox + 3.4 * u, oy), HEAD, 4)
+    f.line((ox, oy + 60), (ox, oy - 3.2 * u), HEAD, 4)
+    pts = [(ox + x * u / 2, oy - (2 ** x) * u / 2) for x in
+           [i / 40 - 3 for i in range(0, 200)]]
+    pts = [(ox + (i / 40 - 3) * u / 2, oy - (2 ** (i / 40 - 3)) * u / 2) for i in range(0, 200)]
+    pts = [(p[0], max(p[1], oy - 3.1 * u)) for p in pts]
+    f.d.line([(p[0] * S, p[1] * S) for p in pts], fill=ROYAL, width=5 * S, joint="curve")
+    f.text((ox + 1.4 * u, oy - 2.7 * u), "y = 2ˣ", 34, ROYAL)
+    # right panel: log2 x
+    ox2 = 1450
+    f.line((ox2 - 40, oy), (ox2 + 3.4 * u, oy), HEAD, 4)
+    f.line((ox2, oy + 60), (ox2, oy - 3.2 * u), HEAD, 4)
+    pts2 = []
+    for i in range(1, 400):
+        x = i * 9 / 399
+        y = math.log2(x) if x > 0 else None
+        if y is None or abs(y) > 3.1:
+            continue
+        pts2.append((ox2 + x * u / 2, oy - y * u / 2))
+    f.d.line([(p[0] * S, p[1] * S) for p in pts2], fill=CYAN, width=5 * S, joint="curve")
+    f.text((ox2 + 2.0 * u, oy - 2.0 * u), "y = log₂x", 34, CYAN)
+    f.text((1200, 1250), "swap x and y → reflection in y = x", 30, INK, bold=False)
+    return f.save("exp_log_graphs.png")
+
+
+def pascal_triangle():
+    f = Fig()
+    f.title("Pascal's triangle (binomial coefficients)")
+    rows = 6
+    for n in range(rows):
+        vals = [comb(n, r) for r in range(n + 1)]
+        y = 330 + n * 150
+        total = len(vals)
+        for k, v in enumerate(vals):
+            x = 1200 + (k - (total - 1) / 2) * 190
+            f.circle((x, y), 62, ROYAL if v % 2 else CYAN, 4, (219, 234, 254))
+            f.text((x, y), str(v), 34, INK)
+    f.text((1200, 1250), "(a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴", 36, HEAD)
+    return f.save("pascal_triangle.png")
+
+
+def vector_addition():
+    f = Fig()
+    f.title("Triangle law of vector addition")
+    O, A, B = (520, 1000), (1180, 700), (1760, 1000)
+    arrow(f, O, A, ROYAL, 7)
+    arrow(f, A, B, GREEN, 7)
+    arrow(f, O, B, GOLD, 7)
+    f.text((O[0] - 30, O[1] + 45), "O", 42)
+    f.text((A[0] - 10, A[1] - 60), "A", 42)
+    f.text((B[0] + 15, B[1] + 45), "B", 42)
+    f.text((790, 790), "a", 46, ROYAL)
+    f.text((1500, 790), "b", 46, GREEN)
+    f.text((1120, 1050), "a + b", 46, GOLD)
+    f.text((1200, 1250), "a = 3i + 4j, |a| = √(3² + 4²) = 5", 34, HEAD)
+    return f.save("vector_addition.png")
+
+
+def probability_tree():
+    f = Fig()
+    f.title("Two coin tosses: probability tree")
+    root = (420, 675)
+    L1 = [(900, 430), (900, 920)]
+    L2 = [(1420, 300), (1420, 560), (1420, 790), (1420, 1050)]
+    for i, p1 in enumerate(L1):
+        f.line(root, p1, ROYAL, 4)
+        f.text(((root[0] + p1[0]) / 2 - 20, (root[1] + p1[1]) / 2 - 40), ["1/2", "1/2"][i], 34, ROYAL)
+    for i, p1 in enumerate(L1):
+        for j in range(2):
+            p2 = L2[i * 2 + j]
+            f.line(p1, p2, GREEN, 4)
+            f.text(((p1[0] + p2[0]) / 2 - 25, (p1[1] + p2[1]) / 2 - 35), "1/2", 32, GREEN)
+    labels = ["HH  1/4", "HT  1/4", "TH  1/4", "TT  1/4"]
+    for p2, lab in zip(L2, labels):
+        f.text((p2[0] + 70, p2[1]), lab, 36, HEAD, anchor="lm")
+    f.text((root[0] - 20, root[1] + 55), "start", 30, INK)
+    f.text((1200, 1250), "P(two heads) = 1/2 × 1/2 = 1/4", 36, HEAD)
+    return f.save("probability_tree.png")
+
+
+def series_convergence():
+    f = Fig()
+    f.title("1 + 1/2 + 1/4 + … converges to 2")
+    y = 760
+    x0, u = 400, 560.0
+    f.line((x0 - 60, y), (x0 + 2.4 * u, y), HEAD, 6)
+    for v, lab in ((0, "0"), (1, "1"), (2, "2")):
+        f.line((x0 + v * u, y - 20), (x0 + v * u, y + 20), HEAD, 5)
+        f.text((x0 + v * u, y + 60), lab, 36)
+    partial = 1.0
+    term = 0.5
+    for i in range(5):
+        px = x0 + partial * u
+        f.circle((px, y), 18, ROYAL, 5, WHITE)
+        f.text((px, y - 70), "%g" % round(partial, 4), 26, ROYAL)
+        partial += term
+        term /= 2
+    arrow(f, (x0 + 1.95 * u, y + 150), (x0 + 2.0 * u, y + 40), GOLD, 5, 22)
+    f.text((1200, 1080), "partial sums: 1, 1.5, 1.75, 1.875, …", 34, INK)
+    f.text((1200, 1180), "S∞ = a/(1 − r) = 1/(1 − ½) = 2", 40, HEAD)
+    return f.save("series_convergence.png")
+
+
+
+def square_identity():
+    f = Fig()
+    f.title("(a + b)² = a² + 2ab + b²")
+    x0, y0 = 620, 1120
+    a, b = 520.0, 300.0
+    f.poly([(x0, y0), (x0 + a + b, y0), (x0 + a + b, y0 - a - b), (x0, y0 - a - b)],
+           HEAD, 5, WHITE)
+    f.poly([(x0, y0), (x0 + a, y0), (x0 + a, y0 - a), (x0, y0 - a)], ROYAL, 4, (219, 234, 254))
+    f.poly([(x0 + a, y0 - a), (x0 + a + b, y0 - a), (x0 + a + b, y0 - a - b),
+            (x0 + a, y0 - a - b)], CYAN, 4, (207, 250, 254))
+    f.poly([(x0 + a, y0), (x0 + a + b, y0), (x0 + a + b, y0 - a), (x0 + a, y0 - a)],
+           GOLD, 4, (254, 243, 199))
+    f.poly([(x0, y0 - a), (x0 + a, y0 - a), (x0 + a, y0 - a - b), (x0, y0 - a - b)],
+           GOLD, 4, (254, 243, 199))
+    f.text((x0 + a / 2, y0 - a / 2), "a²", 44, ROYAL)
+    f.text((x0 + a + b / 2, y0 - a - b / 2), "b²", 44, CYAN)
+    f.text((x0 + a + b / 2, y0 - a / 2), "ab", 40, HEAD)
+    f.text((x0 + a / 2, y0 - a - b / 2), "ab", 40, HEAD)
+    f.text((x0 + a / 2, y0 + 50), "a", 38)
+    f.text((x0 + a + b / 2, y0 + 50), "b", 38)
+    f.text((x0 - 45, y0 - a / 2), "a", 38)
+    f.text((x0 - 45, y0 - a - b / 2), "b", 38)
+    f.text((1500, 500), "big square side a + b", 32, INK, bold=False)
+    f.text((1500, 570), "area = (a + b)²", 36, HEAD)
+    return f.save("square_identity.png")
+
 if __name__ == "__main__":
     for fn in (right_triangle, exterior_angle, triangle_construction, angle_bisector,
-               coordinate_line, unit_circle, sine_graph, solids):
+               coordinate_line, unit_circle, sine_graph, solids, venn_sets,
+               circle_theorems, quadratic_parabola, inequality_line, exp_log_graphs,
+               pascal_triangle, vector_addition, probability_tree, series_convergence,
+               square_identity):
         print(fn.__name__, "->", fn())

@@ -11,7 +11,7 @@
 | Exercises | 30 exercise solutions, animated |
 | MCQ | 62 total, of which 16 are verified board MCQs |
 | CQ | 14 creative questions (AI-authored practice) |
-| Diagrams | 8 rendered figures embedded (Pillow, 16:9) |
+| Diagrams | 18 rendered figures embedded (Pillow, 16:9) |
 | Board questions | PARTIAL — 16 verified MCQs (Dhaka Board 2025, p.22); CQ board bank pending |
 | Bangla PowerPoint | Complete (16 files) |
 | English PowerPoint | Complete (16 files) |

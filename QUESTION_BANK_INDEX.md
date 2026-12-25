@@ -29,8 +29,9 @@
 
 | Source | Type | Access result | Used |
 |---|---|---|---|
-| Satt Academy board index | Board MCQ/CQ | JS-only shell via HTTP | No |
-| Satt Academy written bank | CQ | Not fetched (same platform) | No |
+| Satt Academy board index | Board MCQ/CQ | Reachable in browser; 404 via HTTP | No |
+| Satt 2026 Dhaka MCQ | Board MCQ | Server-rendered MathML; figure/MathML issues | No |
+| Satt 2025 CQ papers | Board CQ | HTTP 404 outside browser | No |
 | Nobodoot test papers PDF | School test paper | Reachable, not board | No |
 
 ## Classification of in-deck questions

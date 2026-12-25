@@ -9,10 +9,10 @@ A complete, exam-oriented PowerPoint course for **NCTB Class 9–10 Higher Mathe
 ## What you get
 
 - **15 chapters × 2 editions = 30 chapter decks**, plus a **Master Index** per edition.
-- **1,112 slides** total; **292 hidden solution slides** that only appear when a solution button is clicked.
+- **1,150 slides** total; **292 hidden solution slides** that only appear when a solution button is clicked.
 - **292 animation timelines** (`p:timing`) that reveal each solution step by step.
 - **16 verified SSC board MCQs** (Dhaka Board 2025, p.22), each with a source badge and a full solution.
-- **8 rendered diagrams** (right triangle, exterior angle, triangle + circumcircle construction, angle bisector, coordinate line, unit circle, sine graph, solids).
+- **18 rendered diagrams** (right triangle, exterior angle, triangle + circumcircle construction, angle bisector, coordinate line, unit circle, sine graph, solids).
 - Per chapter: cover, intro, objectives, topic menu, concepts, formulas table, worked examples, exercise solutions, MCQs, CQs, examiner alerts, revision, chapter report.
 - **Three solution depths** per worked problem where valid: standard exam method (default), alternative method, fastest method / MCQ shortcut.
 - **Language toggle** on every slide (opens the matching slide in the other edition).
@@ -47,7 +47,7 @@ H.MathClass9/
 │   ├── qa_math.py         # independent exact-arithmetic math checks
 │   ├── hm_figs.py         # Pillow diagram generator -> diagrams/
 │   └── content/           # ch01.py … ch15.py, board.py, figures.py
-├── diagrams/              # 8 generated 16:9 PNG figures
+├── diagrams/              # 18 generated 16:9 PNG figures
 ├── verified_board_questions/  # dhaka_2025_mcq.json (16 verified items)
 ├── quality_assurance/     # structural_qa.json, math_qa.json
 ├── progress_tracker/      # master_progress.md
@@ -78,7 +78,7 @@ Build a single chapter: `python hm_run.py 8`.
 
 ## QA snapshot (measured, not claimed)
 
-- Structural QA: **32/32 decks valid**, **1,112 slides**, **292 hidden**, **292 timelines**., all XML parts well-formed, all hyperlinks resolve, all decks 13.333″ × 7.5″.
+- Structural QA: **32/32 decks valid**, **1,150 slides**, **292 hidden**, **292 timelines**., all XML parts well-formed, all hyperlinks resolve, all decks 13.333″ × 7.5″.
 - Math QA: **78/78 independent exact-arithmetic checks pass** (including all 16 board answers).
 - Rendering: decks exported through LibreOffice Impress; Bangla + inline math render correctly after splitting text into script-pure runs (Bengali vs Latin/math fonts).
 
@@ -92,7 +92,7 @@ Build a single chapter: `python hm_run.py 8`.
 | Formulas, examples, exercises, MCQ, CQ | ✅ Complete (curriculum-aligned, math-verified) |
 | Verified SSC board MCQ bank | ✅ 16 MCQs, Dhaka Board 2025 p.22 (source-stated, answers recomputed) |
 | Verified SSC board CQ bank + 2018–2025 sweep | ⛔ Pending — Satt Academy is JS-only via HTTP; Nobodoot is school tests, not board |
-| Embedded figure diagrams | ✅ 8 rendered figures across Ch3, 4, 8, 11, 13 |
+| Embedded figure diagrams | ✅ 18 rendered figures across 14 chapters (Ch2–Ch14) |
 
 See `QUESTION_BANK_INDEX.md` and `SOURCE_REFERENCES.md` for the exact sourcing position, and `progress_tracker/master_progress.md` for the full tracker.
 
