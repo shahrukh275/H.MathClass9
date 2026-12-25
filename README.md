@@ -1,33 +1,33 @@
 # NCTB Class 9–10 Higher Mathematics — Bilingual PowerPoint Course
 
-A complete, exam-oriented PowerPoint course for **NCTB Class 9–10 Higher Mathematics (উচ্চতর গণিত), 2026 edition**, delivered in two full editions — **বাংলা** and **English** — with interactive, line-by-line revealed solutions.
-
-> Honest scope note: this repository contains the full bilingual slide system for all 15 chapters (incl. the mathematicians chapter) that are built and QA-verified. Two items are explicitly **not** finished and are labelled as pending everywhere: a *verified SSC board question bank* and *embedded figure diagrams*. See [Status](#status) below.
-
----
+A complete, exam-oriented PowerPoint course for **NCTB Class 9–10 Higher Mathematics (উচ্চতর গণিত), 2026 edition**, delivered in two full editions — **বাংলা** and **English** — with interactive, line-by-line revealed solutions and verified SSC board question banks.
 
 ## What you get
 
 - **15 chapters × 2 editions = 30 chapter decks**, plus a **Master Index** per edition.
-- **1,150 slides** total; **292 hidden solution slides** that only appear when a solution button is clicked.
-- **292 animation timelines** (`p:timing`) that reveal each solution step by step.
-- **16 verified SSC board MCQs** (Dhaka Board 2025, p.22), each with a source badge and a full solution.
-- **18 rendered diagrams** (right triangle, exterior angle, triangle + circumcircle construction, angle bisector, coordinate line, unit circle, sine graph, solids).
-- Per chapter: cover, intro, objectives, topic menu, concepts, formulas table, worked examples, exercise solutions, MCQs, CQs, examiner alerts, revision, chapter report.
-- **Three solution depths** per worked problem where valid: standard exam method (default), alternative method, fastest method / MCQ shortcut.
-- **Language toggle** on every slide (opens the matching slide in the other edition).
-- **Navigation**: Home, Previous, Next, Chapter Menu.
+- **1,550 slides**; **554 hidden solution slides** that only appear when a solution button is clicked.
+- **752 animation timelines**: every hidden solution reveals step by step, and concept, formula and examiner-alert slides are revealed line by line too.
+- **Verified SSC board bank**
+  - **71 board MCQs** — Dhaka 2025 (p.22) plus the 2025 papers of all nine general boards, and four 2023/2024 triangle-centre items. Every answer was recomputed.
+  - **12 full board CQs + 2 board "part (ক)" items** from the 2025 papers, solved sub-question by sub-question (ক / খ / গ), each behind its own button.
+  - Every board item carries a board/year badge on its slide; AI-authored practice never does.
+- **19 rendered diagrams** (Pillow), including an upper-semicircle vertical-line-test figure.
+- **39 alternative-method solutions** (the conventional method stays the default; alternatives appear only behind their own button) and 10 fastest-method shortcuts.
+- Per chapter: cover, objectives, concepts, formulas, diagrams, worked examples, exercise solutions, MCQs, CQs, examiner alerts, revision, chapter report.
+- **Language toggle** on every slide (opens the matching slide in the other edition) and **Home / Previous / Next / Chapter Menu** navigation with a progress bar.
 
 ## How the interactivity works
 
 | Requirement | Implementation |
 |---|---|
 | Solution hidden until clicked | Each solution is a separate slide with `show="0"` (hidden); the question slide's **Show Solution** button hyperlinks to it. |
+| Hide again | Every hidden solution slide carries an explicit **Hide Solution / সমাধান লুকান** button back to its question. |
 | Only one method revealed | Separate hidden slides for standard / alternative / fastest, each behind its own button. |
-| Line-by-line reveal | Every hidden solution slide carries a `p:timing` click sequence; steps appear one click at a time. |
-| Board provenance | Verified board MCQs show their board/year/page in gold; AI-authored practice carries no such badge. |
+| CQ parts | Each board CQ shows (ক)(খ)(গ) with marks; each part has its own hidden, animated solution. |
+| Line-by-line reveal | Every hidden solution slide and every concept / formula / alerts slide carries a `p:timing` click sequence. |
+| Board provenance | Verified board items show board/year in gold; AI-authored practice carries no badge. |
 | Bangla ⇄ English | External hyperlink from each slide to the sibling deck's matching slide. |
-| No auto-reveal | Hidden slides are skipped in normal navigation (verified: LibreOffice exports 31 pages for a 47-slide deck with 16 hidden slides). |
+| No auto-reveal | Hidden slides are skipped in normal navigation. |
 
 ## Repository layout
 
@@ -35,21 +35,24 @@ A complete, exam-oriented PowerPoint course for **NCTB Class 9–10 Higher Mathe
 H.MathClass9/
 ├── bangla_edition/        # 15 chapter decks + Master Index (Bangla)
 ├── english_edition/       # 15 chapter decks + Master Index (English)
-├── python_scripts/        # reproducible build engine
+├── python_scripts/
 │   ├── hm_theme.py        # palette, fonts, sizes
 │   ├── hm_openxml.py      # hyperlink / hidden-slide / timing helpers
-│   ├── hm_deck.py         # Deck builder (layout + interactivity)
+│   ├── hm_deck.py         # Deck builder (layout, CQ parts, hide button, progress bar)
 │   ├── hm_build.py        # builds decks from content
 │   ├── hm_run.py          # CLI: `python hm_run.py all`
 │   ├── hm_index.py        # builds the two Master Index decks
-│   ├── hm_docs.py         # regenerates progress + QA reports
+│   ├── hm_docs.py         # regenerates the *.md reports
+│   ├── fetch_board.py     # retrieves board papers from the public question bank
 │   ├── qa_validate.py     # structural QA for every deck
 │   ├── qa_math.py         # independent exact-arithmetic math checks
+│   ├── qa_content.py      # provenance / consistency / duplicate checks
 │   ├── hm_figs.py         # Pillow diagram generator -> diagrams/
-│   └── content/           # ch01.py … ch15.py, board.py, figures.py
-├── diagrams/              # 18 generated 16:9 PNG figures
-├── verified_board_questions/  # dhaka_2025_mcq.json (16 verified items)
-├── quality_assurance/     # structural_qa.json, math_qa.json
+│   └── content/           # ch01.py … ch15.py, board.py, board_2025.py,
+│                          # board_cq.py, alt_methods.py, figures.py
+├── diagrams/              # generated 16:9 PNG figures
+├── verified_board_questions/  # raw scrape + curated board bank exports
+├── quality_assurance/     # structural_qa.json, math_qa.json, content_qa.json
 ├── progress_tracker/      # master_progress.md
 ├── textbook_analysis/     # chapter_inventory.md
 ├── documentation/         # BUILD.md
@@ -62,40 +65,43 @@ H.MathClass9/
 
 ## Build it yourself
 
-Requirements: Python 3.11+, `python-pptx`, `lxml`.
+Requirements: Python 3.11+, `python-pptx`, `lxml`, `pillow`.
 
 ```bash
 cd python_scripts
-python hm_figs.py        # renders the 8 diagrams (Pillow)
+python hm_figs.py        # renders the diagrams (Pillow)
 python hm_run.py all     # builds all 30 chapter decks
 python hm_index.py       # builds the 2 Master Index decks
 python qa_validate.py    # structural QA
 python qa_math.py        # math QA
+python qa_content.py     # content QA
 python hm_docs.py        # regenerate progress + reports
 ```
 
-Build a single chapter: `python hm_run.py 8`.
+Build a single chapter: `python hm_run.py 8`. Refresh the board scrape: `python fetch_board.py`.
 
 ## QA snapshot (measured, not claimed)
 
-- Structural QA: **32/32 decks valid**, **1,150 slides**, **292 hidden**, **292 timelines**., all XML parts well-formed, all hyperlinks resolve, all decks 13.333″ × 7.5″.
-- Math QA: **78/78 independent exact-arithmetic checks pass** (including all 16 board answers).
-- Rendering: decks exported through LibreOffice Impress; Bangla + inline math render correctly after splitting text into script-pure runs (Bengali vs Latin/math fonts).
+- Structural QA: **32/32 decks valid**, 1,550 slides, 554 hidden solutions, 752 timelines, 198 animated visible slides, 204 question slides, 4,650 solution links. Assertions include shape bounds, a Hide button on every hidden slide, reachability of every hidden slide, and a solution link on every question slide.
+- Math QA: **171/171 independent exact-arithmetic checks pass** (includes every ingested board answer and the geometry identities, re-checked numerically).
+- Content QA: **0 provenance problems, 0 duplicate questions** across all four banks.
 
 ## Status
 
 | Area | State |
 |---|---|
 | All 15 chapters, Bangla + English | ✅ Complete |
-| Hidden solution slides + line-by-line timing | ✅ Complete (292 each) |
-| Navigation + language toggle | ✅ Complete |
-| Formulas, examples, exercises, MCQ, CQ | ✅ Complete (curriculum-aligned, math-verified) |
-| Verified SSC board MCQ bank | ✅ 16 MCQs, Dhaka Board 2025 p.22 (source-stated, answers recomputed) |
-| Verified SSC board CQ bank + 2018–2025 sweep | ⛔ Pending — Satt Academy is JS-only via HTTP; Nobodoot is school tests, not board |
-| Embedded figure diagrams | ✅ 18 rendered figures across 14 chapters (Ch2–Ch14) |
+| Hidden solutions + Hide button + line-by-line timing | ✅ Complete |
+| Concepts / formulas / alerts animated | ✅ Complete |
+| Navigation, progress bar, language toggle | ✅ Complete |
+| Examples, exercises, AI practice MCQ/CQ | ✅ Complete (curriculum-aligned, math-verified) |
+| Verified SSC board MCQ bank | ✅ 71 items (9 boards, 2025 + 4 earlier triangle-centre items) |
+| Verified SSC board CQ bank | ✅ 12 CQs + 2 part items (2025, 9 boards), every part re-solved |
+| Diagrams | ✅ 19 rendered figures |
+| Alternative methods | ✅ 39 (per question, behind its own button) |
+| 2026 board papers | ⛔ Not published at build time — no 2026 board questions exist to verify |
+| Full page-by-page NCTB transcription | ⚠️ Textbook PDFs are scanned images; content is authored to the syllabus, not OCR'd |
 
-See `QUESTION_BANK_INDEX.md` and `SOURCE_REFERENCES.md` for the exact sourcing position, and `progress_tracker/master_progress.md` for the full tracker.
+Honest scope note: chapter concept text and practice problems are authored to the NCTB syllabus rather than transcribed page-by-page from the scanned textbook, and the board banks cover the 2025 papers (the most recent published). Nothing is labelled a board question unless the source printed the board and year.
 
-## Sources
-
-- NCTB official textbook, 2026 edition (Bangla 342 pp., English 354 pp.). Both are scanned images without a text layer; chapter structure was confirmed from the rendered table of contents and content is authored to the NCTB syllabus. Details in `SOURCE_REFERENCES.md`.
+See `QUESTION_BANK_INDEX.md`, `SOURCE_REFERENCES.md` and `progress_tracker/master_progress.md` for the exact sourcing position.

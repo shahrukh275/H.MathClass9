@@ -4,20 +4,24 @@
 |---|---|
 | Chapter identification | Complete (15 chapters incl. mathematicians) |
 | Textbook pages recorded | Complete (per-chapter ranges in chapter inventory) |
-| Topics / concepts | Complete (authored, curriculum-aligned) |
-| Formulas | Complete (97 summary rows) |
-| Theorems / proofs | Included where the chapter requires (geometry) |
+| Topics / concepts | Authored, curriculum-aligned (39 concept slides) |
+| Formulas | Complete (97 summary rows, click-revealed line by line) |
+| Theorems / proofs | Included where the chapter requires (geometry, algebra) |
 | Examples | 29 worked examples, animated |
 | Exercises | 30 exercise solutions, animated |
-| MCQ | 62 total, of which 16 are verified board MCQs |
-| CQ | 14 creative questions (AI-authored practice) |
-| Diagrams | 18 rendered figures embedded (Pillow, 16:9) |
-| Board questions | PARTIAL — 16 verified MCQs (Dhaka Board 2025, p.22); CQ board bank pending |
+| MCQ | 117 total, of which 71 are verified board MCQs |
+| CQ | 28 total, of which 14 are verified board CQs (per-part solutions) |
+| Alternative methods | 39 (the conventional method stays the default) |
+| Fastest-method shortcuts | 10 |
+| Diagrams | 19 rendered figures embedded (Pillow, 16:9) |
 | Bangla PowerPoint | Complete (16 files) |
 | English PowerPoint | Complete (16 files) |
-| Hidden solution reveal | Complete (292 hidden slides) |
-| Line-by-line animation | Complete (292 timelines) |
-| Navigation | Structural QA pass (all hlink r:ids resolve) |
-| Mathematical QA | 78/78 checks passed |
+| Hidden solution reveal | Complete (554 hidden slides, one button each) |
+| Hide-solution button | Present on every hidden slide (QA-asserted) |
+| Line-by-line animation | Complete (752 timelines; 198 animated visible slides) |
+| Navigation | Structural QA pass (all hlink r:ids resolve, all hidden slides reachable) |
+| Mathematical QA | 171/171 checks passed |
+| Content QA | 0 problems, 0 duplicates |
 | Presentation QA | 32/32 decks valid |
-| Final status | In Progress (board CQ bank + full 2018-2025 sweep pending) |
+| Board-CQ bank | Complete for the 2025 papers (9 boards) |
+| Final status | Working build: complete bilingual deck set + verified 2025 board banks |

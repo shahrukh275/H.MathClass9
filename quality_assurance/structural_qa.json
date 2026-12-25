@@ -3,150 +3,195 @@
     "decks": 32,
     "ok": 32,
     "failed": 0,
-    "total_slides": 1150,
-    "total_hidden": 292,
-    "total_timing": 292
+    "total_slides": 1552,
+    "total_hidden": 554,
+    "total_timing": 752,
+    "total_animated_visible": 198,
+    "question_slides": 204,
+    "reveal_links": 4650
   },
   "decks": [
     {
       "file": "bangla_edition/HigherMath_Ch01_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 55,
+      "slides": 71,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 19,
-      "timing": 19
+      "hidden": 29,
+      "timing": 37,
+      "animated_visible": 8,
+      "question_slides": 0,
+      "reveal_links": 201
     },
     {
       "file": "bangla_edition/HigherMath_Ch02_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 38,
+      "slides": 54,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 10,
-      "timing": 10
+      "hidden": 21,
+      "timing": 27,
+      "animated_visible": 6,
+      "question_slides": 0,
+      "reveal_links": 157
     },
     {
       "file": "bangla_edition/HigherMath_Ch03_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 39,
+      "slides": 53,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 9,
-      "timing": 9
+      "hidden": 18,
+      "timing": 25,
+      "animated_visible": 7,
+      "question_slides": 0,
+      "reveal_links": 162
     },
     {
       "file": "bangla_edition/HigherMath_Ch04_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 36,
+      "slides": 48,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 8,
-      "timing": 8
+      "hidden": 15,
+      "timing": 21,
+      "animated_visible": 6,
+      "question_slides": 0,
+      "reveal_links": 151
     },
     {
       "file": "bangla_edition/HigherMath_Ch05_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 39,
+      "slides": 53,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 10,
-      "timing": 10
+      "hidden": 19,
+      "timing": 26,
+      "animated_visible": 7,
+      "question_slides": 0,
+      "reveal_links": 159
     },
     {
       "file": "bangla_edition/HigherMath_Ch06_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 36,
+      "slides": 47,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 8,
-      "timing": 8
+      "hidden": 15,
+      "timing": 22,
+      "animated_visible": 7,
+      "question_slides": 0,
+      "reveal_links": 147
     },
     {
       "file": "bangla_edition/HigherMath_Ch07_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 37,
+      "slides": 53,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 9,
-      "timing": 9
+      "hidden": 20,
+      "timing": 27,
+      "animated_visible": 7,
+      "question_slides": 0,
+      "reveal_links": 156
     },
     {
       "file": "bangla_edition/HigherMath_Ch08_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 39,
+      "slides": 54,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 9,
-      "timing": 9
+      "hidden": 19,
+      "timing": 26,
+      "animated_visible": 7,
+      "question_slides": 0,
+      "reveal_links": 163
     },
     {
       "file": "bangla_edition/HigherMath_Ch09_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 42,
+      "slides": 56,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 12,
-      "timing": 12
+      "hidden": 21,
+      "timing": 27,
+      "animated_visible": 6,
+      "question_slides": 0,
+      "reveal_links": 165
     },
     {
       "file": "bangla_edition/HigherMath_Ch10_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 40,
+      "slides": 55,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 11,
-      "timing": 11
+      "hidden": 21,
+      "timing": 27,
+      "animated_visible": 6,
+      "question_slides": 0,
+      "reveal_links": 161
     },
     {
       "file": "bangla_edition/HigherMath_Ch11_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 40,
+      "slides": 56,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 10,
-      "timing": 10
+      "hidden": 21,
+      "timing": 28,
+      "animated_visible": 7,
+      "question_slides": 0,
+      "reveal_links": 165
     },
     {
       "file": "bangla_edition/HigherMath_Ch12_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 35,
+      "slides": 49,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 8,
-      "timing": 8
+      "hidden": 17,
+      "timing": 23,
+      "animated_visible": 6,
+      "question_slides": 0,
+      "reveal_links": 149
     },
     {
       "file": "bangla_edition/HigherMath_Ch13_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 39,
+      "slides": 52,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 10,
-      "timing": 10
+      "hidden": 18,
+      "timing": 24,
+      "animated_visible": 6,
+      "question_slides": 0,
+      "reveal_links": 158
     },
     {
       "file": "bangla_edition/HigherMath_Ch14_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 39,
+      "slides": 54,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 10,
-      "timing": 10
+      "hidden": 20,
+      "timing": 27,
+      "animated_visible": 7,
+      "question_slides": 0,
+      "reveal_links": 160
     },
     {
       "file": "bangla_edition/HigherMath_Ch15_Bangla.pptx",
@@ -156,7 +201,10 @@
       "w": 13.333,
       "h": 7.5,
       "hidden": 3,
-      "timing": 3
+      "timing": 9,
+      "animated_visible": 6,
+      "question_slides": 0,
+      "reveal_links": 71
     },
     {
       "file": "bangla_edition/HigherMath_Master_Bangla.pptx",
@@ -166,147 +214,192 @@
       "w": 13.333,
       "h": 7.5,
       "hidden": 0,
-      "timing": 0
+      "timing": 0,
+      "animated_visible": 0,
+      "question_slides": 0,
+      "reveal_links": 0
     },
     {
       "file": "english_edition/HigherMath_Ch01_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 55,
+      "slides": 71,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 19,
-      "timing": 19
+      "hidden": 29,
+      "timing": 37,
+      "animated_visible": 8,
+      "question_slides": 20,
+      "reveal_links": 201
     },
     {
       "file": "english_edition/HigherMath_Ch02_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 38,
+      "slides": 54,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 10,
-      "timing": 10
+      "hidden": 21,
+      "timing": 27,
+      "animated_visible": 6,
+      "question_slides": 14,
+      "reveal_links": 157
     },
     {
       "file": "english_edition/HigherMath_Ch03_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 39,
+      "slides": 53,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 9,
-      "timing": 9
+      "hidden": 18,
+      "timing": 25,
+      "animated_visible": 7,
+      "question_slides": 13,
+      "reveal_links": 162
     },
     {
       "file": "english_edition/HigherMath_Ch04_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 36,
+      "slides": 48,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 8,
-      "timing": 8
+      "hidden": 15,
+      "timing": 21,
+      "animated_visible": 6,
+      "question_slides": 13,
+      "reveal_links": 151
     },
     {
       "file": "english_edition/HigherMath_Ch05_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 39,
+      "slides": 53,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 10,
-      "timing": 10
+      "hidden": 19,
+      "timing": 26,
+      "animated_visible": 7,
+      "question_slides": 14,
+      "reveal_links": 159
     },
     {
       "file": "english_edition/HigherMath_Ch06_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 36,
+      "slides": 47,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 8,
-      "timing": 8
+      "hidden": 15,
+      "timing": 22,
+      "animated_visible": 7,
+      "question_slides": 12,
+      "reveal_links": 147
     },
     {
       "file": "english_edition/HigherMath_Ch07_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 37,
+      "slides": 53,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 9,
-      "timing": 9
+      "hidden": 20,
+      "timing": 27,
+      "animated_visible": 7,
+      "question_slides": 13,
+      "reveal_links": 156
     },
     {
       "file": "english_edition/HigherMath_Ch08_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 39,
+      "slides": 54,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 9,
-      "timing": 9
+      "hidden": 19,
+      "timing": 26,
+      "animated_visible": 7,
+      "question_slides": 14,
+      "reveal_links": 163
     },
     {
       "file": "english_edition/HigherMath_Ch09_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 42,
+      "slides": 56,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 12,
-      "timing": 12
+      "hidden": 21,
+      "timing": 27,
+      "animated_visible": 6,
+      "question_slides": 16,
+      "reveal_links": 165
     },
     {
       "file": "english_edition/HigherMath_Ch10_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 40,
+      "slides": 55,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 11,
-      "timing": 11
+      "hidden": 21,
+      "timing": 27,
+      "animated_visible": 6,
+      "question_slides": 15,
+      "reveal_links": 161
     },
     {
       "file": "english_edition/HigherMath_Ch11_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 40,
+      "slides": 56,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 10,
-      "timing": 10
+      "hidden": 21,
+      "timing": 28,
+      "animated_visible": 7,
+      "question_slides": 15,
+      "reveal_links": 165
     },
     {
       "file": "english_edition/HigherMath_Ch12_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 35,
+      "slides": 49,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 8,
-      "timing": 8
+      "hidden": 17,
+      "timing": 23,
+      "animated_visible": 6,
+      "question_slides": 13,
+      "reveal_links": 149
     },
     {
       "file": "english_edition/HigherMath_Ch13_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 39,
+      "slides": 52,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 10,
-      "timing": 10
+      "hidden": 18,
+      "timing": 24,
+      "animated_visible": 6,
+      "question_slides": 15,
+      "reveal_links": 158
     },
     {
       "file": "english_edition/HigherMath_Ch14_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 39,
+      "slides": 54,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 10,
-      "timing": 10
+      "hidden": 20,
+      "timing": 27,
+      "animated_visible": 7,
+      "question_slides": 14,
+      "reveal_links": 160
     },
     {
       "file": "english_edition/HigherMath_Ch15_English.pptx",
@@ -316,7 +409,10 @@
       "w": 13.333,
       "h": 7.5,
       "hidden": 3,
-      "timing": 3
+      "timing": 9,
+      "animated_visible": 6,
+      "question_slides": 3,
+      "reveal_links": 71
     },
     {
       "file": "english_edition/HigherMath_Master_English.pptx",
@@ -326,7 +422,10 @@
       "w": 13.333,
       "h": 7.5,
       "hidden": 0,
-      "timing": 0
+      "timing": 0,
+      "animated_visible": 0,
+      "question_slides": 0,
+      "reveal_links": 0
     }
   ]
 }

@@ -16,6 +16,7 @@ from hm_theme import (
 )
 from hm_openxml import (
     link_run_to_slide, link_run_external, mark_hidden, animate_click_sequence,
+    animate_paragraph_sequence,
 )
 
 
@@ -175,12 +176,12 @@ class Deck:
                    [{"text": title, "size": SIZE["h1"], "bold": True, "color": WHITE}])
 
     def _page(self, slide, n):
-        self._text(slide, SLIDE_W - Inches(1.2), SLIDE_H - Inches(0.42),
+        self._text(slide, SLIDE_W - Inches(1.15), SLIDE_H - Inches(0.97),
                    Inches(0.9), Inches(0.3),
                    [{"text": str(n), "size": 11, "color": MUTED,
                      "align": PP_ALIGN.RIGHT}])
 
-    def _nav(self, slide, prev, nxt):
+    def _nav(self, slide, prev, nxt, solution_back=None):
         y = SLIDE_H - NAV_H - Inches(0.06)
         home = self.records[0]["slide"]
         self._button(slide, Inches(0.45), y, Inches(1.05), Inches(0.38),
@@ -197,6 +198,10 @@ class Deck:
             self._button(slide, Inches(4.08), y, Inches(1.6), Inches(0.38),
                          ("অধ্যায় সূচি" if self.lang == "bn" else "Menu"),
                          HEADER, WHITE, target=self.menu, size=10)
+        if solution_back is not None:
+            self._button(slide, Inches(6.0), y, Inches(2.15), Inches(0.38),
+                         "সমাধান লুকান" if self.lang == "bn" else "Hide Solution",
+                         GREEN, WHITE, target=solution_back, size=10)
         other = "English >>" if self.lang == "bn" else "বাংলা >>"
         self._button(slide, SLIDE_W - Inches(2.05), y, Inches(1.55), Inches(0.38),
                      other, GOLD, HEADER, url=self.sibling, size=10)
@@ -218,7 +223,13 @@ class Deck:
                 prev = visible[j - 1]["slide"] if j > 0 else None
                 nxt = visible[j + 1]["slide"] if j + 1 < len(visible) else None
             self._page(s, i + 1)
-            self._nav(s, prev, nxt)
+            self._nav(s, prev, nxt,
+                      solution_back=(r.get("back") if r["hidden"] else None))
+            done = (pos.get(id(s), 0) + 1) / max(1, len(visible))
+            self._rect(s, Inches(8.35), SLIDE_H - Inches(0.47), Inches(2.45),
+                       Inches(0.10), SOFT)
+            self._rect(s, Inches(8.35), SLIDE_H - Inches(0.47),
+                       Inches(max(0.05, 2.45 * done)), Inches(0.10), ROYAL)
 
     # ---- slide types ------------------------------------------------------
     def cover(self, subtitle):
@@ -296,35 +307,34 @@ class Deck:
                 d.setdefault("size", SIZE["body"])
                 d.setdefault("space_after", 7)
                 parsed.append(d)
-        self._text(s, Inches(0.8), Inches(1.55), SLIDE_W - Inches(1.6), Inches(4.9), parsed)
+        tb = self._text(s, Inches(0.8), Inches(1.55), SLIDE_W - Inches(1.6),
+                       Inches(4.9), parsed)
+        animate_paragraph_sequence(s, tb, len(parsed))
         return s
 
     def formula_slide(self, title, rows):
+        """Formulas as click-revealed lines (one formula per click)."""
         s, rec = self._new(section=title)
         self._bg(s)
         self._header(s, title, accent=GOLD)
-        n = len(rows)
-        tbl_shape = s.shapes.add_table(n + 1, 2, Inches(0.6), Inches(1.35),
-                                       SLIDE_W - Inches(1.2), Inches(0.5) * (n + 1))
-        tbl = tbl_shape.table
-        tbl.columns[0].width = Inches(4.6)
-        tbl.columns[1].width = SLIDE_W - Inches(1.2) - Inches(4.6)
-        hdr = ["বিষয় / Name", "সূত্র / Formula"] if self.lang == "bn" else ["Item", "Formula"]
-        for c, txt in enumerate(hdr):
-            cell = tbl.cell(0, c)
-            cell.fill.solid()
-            cell.fill.fore_color.rgb = _rgb(HEADER)
-            cell.text = ""
-            p = cell.text_frame.paragraphs[0]
-            self._add_runs(p, txt, 13, True, WHITE)
-        for i, (a, b) in enumerate(rows, start=1):
-            for c, txt in enumerate((a, b)):
-                cell = tbl.cell(i, c)
-                cell.fill.solid()
-                cell.fill.fore_color.rgb = _rgb(WHITE if i % 2 else CANVAS)
-                cell.text = ""
-                p = cell.text_frame.paragraphs[0]
-                self._add_runs(p, txt, 13, c == 1, TEXT if c == 1 else HEADER)
+        self._rect(s, Inches(0.5), Inches(1.25), SLIDE_W - Inches(1.0),
+                   Inches(5.15), WHITE, line=BORDER,
+                   shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.03)
+        self._text(s, Inches(0.8), Inches(1.32), SLIDE_W - Inches(1.6), Inches(0.3),
+                   [{"text": "▼ ক্লিক করুন, সূত্রগুলো একে একে আসবে"
+                             if self.lang == "bn" else
+                             "▼ Click to reveal the formulas one by one",
+                     "size": 11, "bold": True, "color": MUTED}])
+        items = []
+        for name, formula in rows:
+            items.append({"text": [(name + "   ", {"bold": True, "color": MUTED,
+                                                   "size": 14}),
+                                   (formula, {"bold": True, "color": HEADER,
+                                              "size": 16})],
+                          "size": 15, "space_after": 8})
+        tb = self._text(s, Inches(0.95), Inches(1.72), SLIDE_W - Inches(1.9),
+                        Inches(4.5), items)
+        animate_paragraph_sequence(s, tb, len(items))
         return s
 
     def callout(self, title, pairs, bg=RED_BG, bar=RED, kicker=None):
@@ -337,24 +347,46 @@ class Deck:
         for a, b in pairs:
             items.append({"text": [("%s  " % a, {"bold": True, "color": bar}),
                                    (b, {"color": TEXT})], "size": 15, "space_after": 9})
-        self._text(s, Inches(0.95), Inches(1.65), SLIDE_W - Inches(1.9), Inches(4.7), items)
+        tb = self._text(s, Inches(0.95), Inches(1.65), SLIDE_W - Inches(1.9),
+                       Inches(4.7), items)
+        animate_paragraph_sequence(s, tb, len(items))
         return s
 
     # ---- interactive question + hidden solution --------------------------
     def question(self, title, statement, given=None, ask=None,
-                 buttons=None, kicker=None):
-        """A question slide. ``buttons`` = list of (label, kind) where kind is
-        the solution variant key; returns dict variant->solution-slide (filled
-        later by solution()). We instead return a handle for solution()."""
+                 buttons=None, kicker=None, source=None, parts=None):
+        """A question slide; returns a handle for solution() and reveal buttons.
+
+        ``parts`` renders exam-style sub-questions (ক/খ/গ) with their marks.
+        ``source`` prints a provenance badge (board / year / year page).
+        """
         s, rec = self._new(section=title)
         self._bg(s)
         self._header(s, title, kicker)
-        self._rect(s, Inches(0.5), Inches(1.35), SLIDE_W - Inches(1.0),
-                   Inches(2.25), WHITE, line=BORDER, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.03)
-        self._text(s, Inches(0.85), Inches(1.5), SLIDE_W - Inches(1.7), Inches(2.0),
+        card_h = 2.25 if len(statement) <= 210 else 2.75
+        if source:
+            self._text(s, Inches(0.55), Inches(1.08), SLIDE_W - Inches(1.1),
+                       Inches(0.28), [{"text": "— " + source, "size": 11,
+                                       "bold": True, "color": GOLD}])
+            top = Inches(1.38)
+        else:
+            top = Inches(1.35)
+        self._rect(s, Inches(0.5), top, SLIDE_W - Inches(1.0),
+                   Inches(card_h), WHITE, line=BORDER,
+                   shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.03)
+        self._text(s, Inches(0.85), top + Inches(0.1), SLIDE_W - Inches(1.7),
+                   Inches(card_h - 0.2),
                    [{"text": statement, "size": 17, "bold": False, "line_spacing": 1.08}])
-        y = Inches(3.75)
+        y = top + Inches(card_h) + Inches(0.12)
         extra = []
+        if parts:
+            for pt in parts:
+                extra.append({"text": [("(%s) " % pt["key"], {"bold": True,
+                                                             "color": ROYAL}),
+                                       (pt["text"], {}),
+                                       ("  [%s]" % pt["marks"] if pt.get("marks") else "",
+                                        {"color": MUTED})],
+                              "size": 14, "space_after": 4})
         if given:
             extra.append({"text": [("দেওয়া আছে: " if self.lang == "bn" else "Given: ",
                                     {"bold": True, "color": ROYAL}),
@@ -364,16 +396,29 @@ class Deck:
                                     {"bold": True, "color": GREEN}),
                                    (ask, {})], "size": 14, "space_after": 5})
         if extra:
-            self._text(s, Inches(0.9), y, SLIDE_W - Inches(1.8), Inches(1.0), extra)
+            if parts:
+                lines = sum(max(1, -(-len(pt["text"]) // 95)) for pt in parts)
+                extra_h = Inches(0.30) * lines + Inches(0.10)
+            else:
+                extra_h = Inches(6.1) - y
+            self._text(s, Inches(0.9), y, SLIDE_W - Inches(1.8), extra_h, extra)
         handle = {"question": s, "buttons": buttons or [], "rec": rec}
+        if parts:
+            handle["buttons_y"] = min(max(Inches(5.45), y + extra_h + Inches(0.10)),
+                                      Inches(6.2))
         return handle
 
-    def solution(self, handle, variant_label, steps, answer, kind="std"):
+    def solution(self, handle, variant_label, steps, answer, kind="std",
+                 source=None):
         """Hidden solution slide with click-by-click line reveal."""
         s, rec = self._new(hidden=True, section="", back=handle["question"])
         self._bg(s)
         self._header(s, variant_label, accent=(GREEN if kind == "std" else
                                                (ROYAL if kind == "alt" else GOLD)))
+        if source:
+            self._text(s, Inches(0.55), Inches(1.08), SLIDE_W - Inches(1.1),
+                       Inches(0.28), [{"text": "— " + source, "size": 10,
+                                       "bold": True, "color": GOLD}])
         self._rect(s, Inches(0.5), Inches(1.2), SLIDE_W - Inches(1.0),
                    Inches(5.15), WHITE, line=BORDER, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.02)
         self._text(s, Inches(0.8), Inches(1.28), SLIDE_W - Inches(1.6), Inches(0.35),
@@ -407,7 +452,7 @@ class Deck:
     def add_reveal_buttons(self, handle, specs):
         """specs = list of (label, kind, fill). Link to already-built solutions."""
         q = handle["question"]
-        y = Inches(5.45)
+        y = handle.get("buttons_y", Inches(5.45))
         n = len(specs)
         total_w = Inches(3.7)
         gap = Inches(0.2)

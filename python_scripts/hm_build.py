@@ -156,17 +156,31 @@ def emit(deck, ch, lang, sibling):
         sec = deck.section_header(t["cq"], section="cq")
         sections.append((t["cq"], sec))
         for c in ch["cqs"]:
+            src = L(c["source"], lang) if c.get("source") else None
+            parts = []
+            for pt in c.get("parts") or []:
+                parts.append({"key": pt["key"], "text": L(pt["text"], lang),
+                              "marks": pt.get("marks")})
             h = deck.question(L(c["title"], lang), L(c["statement"], lang),
-                              None, None, kicker=t["cq"])
+                              kicker=t["cq"], source=src, parts=parts or None)
             specs = []
-            for key, lab, fill in (("std", t["show_std"], "2563EB"),
-                                   ("alt", t["show_alt"], "0F172A"),
-                                   ("fast", t["show_fast"], "F59E0B")):
-                if c.get(key):
-                    d = L(c[key], lang)
-                    deck.solution(h, L(c["title"], lang) + " — " + lab,
-                                  d["steps"], d["answer"], kind=key)
-                    specs.append((lab, key, fill))
+            if c.get("part_solutions"):
+                for ps in c["part_solutions"]:
+                    d = L(ps, lang)
+                    label = "(%s) %s" % (ps["kind"], t["show_std"])
+                    deck.solution(h, "%s — (%s)" % (L(c["title"], lang), ps["kind"]),
+                                  d["steps"], d["answer"], kind=ps["kind"],
+                                  source=src)
+                    specs.append((label, ps["kind"], "2563EB"))
+            else:
+                for key, lab, fill in (("std", t["show_std"], "2563EB"),
+                                       ("alt", t["show_alt"], "0F172A"),
+                                       ("fast", t["show_fast"], "F59E0B")):
+                    if c.get(key):
+                        d = L(c[key], lang)
+                        deck.solution(h, L(c["title"], lang) + " — " + lab,
+                                      d["steps"], d["answer"], kind=key)
+                        specs.append((lab, key, fill))
             deck.add_reveal_buttons(h, specs)
 
     # Alerts

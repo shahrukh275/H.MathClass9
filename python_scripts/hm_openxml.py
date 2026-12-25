@@ -164,6 +164,22 @@ def animate_click_sequence(slide, shapes):
         sld.append(timing)
 
 
+def animate_paragraph_sequence(slide, textbox, count):
+    """Reveal ``count`` paragraphs of one text box, one click at a time."""
+    if not count:
+        return
+    sld = slide._element
+    for old in sld.findall(qn("p:timing")):
+        sld.remove(old)
+    steps = [(textbox.shape_id, i) for i in range(count)]
+    timing = build_timing(steps)
+    ext = sld.find(qn("p:extLst"))
+    if ext is not None:
+        ext.addprevious(timing)
+    else:
+        sld.append(timing)
+
+
 def selfcheck():
     el = build_timing([1, (2, 0)])
     s = etree.tostring(el)

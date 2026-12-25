@@ -7,32 +7,34 @@
 - Bangla version: 342 pages; English version: 354 pages.
 - Both PDFs are **scanned images without a text layer**, so no automated text
   extraction was possible. Chapter structure was confirmed from the rendered
-  table-of-contents pages; content is authored to the NCTB syllabus.
+  table-of-contents pages; concept text is authored to the NCTB syllabus.
 
-## Verified question source
+## Board question sources actually ingested
 
-- RKP IT Training Center SSC Higher Mathematics MCQ bank:
-  `https://rkpitcenter.com/question-bank/ssc/mcq/dhaka/higher-math/`
-- Ingested: SSC **Dhaka Board 2025**, Higher Mathematics (126), page 22.
-- 20 questions were embedded in the page; **16 were selected**, independently
-  re-solved and added to their chapters (`content/board.py`).
-  4 were excluded: 2 depended on a printed figure that the page does not show,
-  and 2 had stems truncated by the source markup.
-- Data file: `verified_board_questions/dhaka_2025_mcq.json`.
+- RKP IT Training Center SSC Higher Mathematics question bank,
+  `https://rkpitcenter.com/question-bank/ssc/{mcq,cq}/<board>/higher-math/`.
+  Every card prints the board, the year and the source page, which is what
+  makes an independent provenance claim possible.
+- Retrieved by `python_scripts/fetch_board.py`; the untouched scrape is
+  `verified_board_questions/raw.json` (720 MCQs and 72 CQs across 9 boards,
+  2022–2025).
+- Ingested and re-solved: **71 MCQs** and **14 CQs** (38 sub-questions).
+  Items depending on a printed figure, or whose options are images, were left
+  out rather than guessed.
 
-## Satt Academy — current accessibility (checked this build)
+## UDVASH material — inspected, not usable for this syllabus
 
-- The board-exam index is reachable in a real browser and, with the subject
-  filter, lists SSC Higher Mathematics for 9 boards: 2026 (MCQ 25 each) and
-  2025 (MCQ 25 + CQ 32 each).
-- The 2026 Dhaka MCQ page is server-rendered with MathML stems and marks the
-  correct option with a check icon. It was inspected but **not ingested**:
-  several items depend on printed figures and the flattened MathML loses
-  fraction/grouping structure, so pasting it would risk wrong answers.
-- 2025 exam slugs return HTTP 404 outside the browser session, so the 2025 CQ
-  papers could not be downloaded.
-- Nobodoot test-paper PDF is a school selection-test compilation, not board
-  papers; not ingested and never labelled as board questions.
+- `https://udvash.com/media/Files/PDF/Math.pdf` downloaded (4.1 MB, 12 pages).
+  The file is **HSC Higher Mathematics** (complex numbers, De Moivre, roots of
+  polynomials) — not the SSC Class 9–10 syllabus — so none of it was ingested.
+  Its ToUnicode map is also broken, which garbles extracted text.
+- The 2026 Udvash SSC link is a third-party Google Drive share; not used.
+
+## Sources reviewed but not usable
+
+- Satt Academy: index reachable in a browser, but the exam slugs return HTTP 404
+  outside a browser session and the 2026 pages are MathML-flattened.
+- Nobodoot test-paper PDF: a school selection-test compilation, not board papers.
 
 ## Chapter structure confirmed for this build
 

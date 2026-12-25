@@ -62,6 +62,11 @@ _MORE = {
          "img": "venn_sets.png",
          "caption": {"bn": "n(A∪B) = n(A) + n(B) − n(A∩B) = ৬০ + ৩৫ − ১৫ = ৮০।",
                      "en": "n(A∪B) = n(A) + n(B) − n(A∩B) = 60 + 35 − 15 = 80."}},
+        {"title": {"bn": "অন্বয় S: x² + y² = 64, y ≥ 0 — একটি ফাংশন",
+                   "en": "Relation S: x² + y² = 64, y ≥ 0 — a function"},
+         "img": "relation_semicircle.png",
+         "caption": {"bn": "লম্ব-রেখা পরীক্ষা: প্রতিটি x-এর জন্য অর্ধবৃত্তে একটিই বিন্দু; ডোমেন [−৮, ৮], রেঞ্জ [০, ৮]।",
+                     "en": "Vertical-line test: one point per x; domain [−8, 8], range [0, 8]."}},
     ],
     2: [
         {"title": {"bn": "(a + b)² অভেদের ক্ষেত্রফল মডেল",

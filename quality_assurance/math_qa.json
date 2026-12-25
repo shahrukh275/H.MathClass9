@@ -1,7 +1,7 @@
 {
   "summary": {
-    "checks": 78,
-    "passed": 78,
+    "checks": 171,
+    "passed": 171,
     "failed": 0
   },
   "checks": [
@@ -549,6 +549,657 @@
       "ok": true,
       "got": "3/2",
       "want": "3/2",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch1 domain sqrt(1-x^2) upper",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch1 domain sqrt(1-x^2) rejects 1.01",
+      "ok": true,
+      "got": "False",
+      "want": "False",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch1 range 2x+1 on [-1,2] low",
+      "ok": true,
+      "got": "-1",
+      "want": "-1",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch1 range 2x+1 on [-1,2] high",
+      "ok": true,
+      "got": "5",
+      "want": "5",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch1 2-5x>0 -> x<2/5",
+      "ok": true,
+      "got": "2/5",
+      "want": "2/5",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch1 primes∩evens",
+      "ok": true,
+      "got": "[2]",
+      "want": "[2]",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch2 remainder at x=-1/2",
+      "ok": true,
+      "got": "-11/4",
+      "want": "-11/4",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch2 factor (x+1) -> a",
+      "ok": true,
+      "got": "23",
+      "want": "23",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch2 (x+2) factor of cubic",
+      "ok": true,
+      "got": "0",
+      "want": "0",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch2 degree of F/G",
+      "ok": true,
+      "got": "1",
+      "want": "1",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch3 sum of medians a=4",
+      "ok": true,
+      "got": "10.392304845",
+      "want": "10.392304845",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch3 nine-point 3 -> circumference",
+      "ok": true,
+      "got": "37.699111843",
+      "want": "37.699111843",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch3 side from median 3",
+      "ok": true,
+      "got": "3.464101615",
+      "want": "3.464101615",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch3 acute angle B -> AC^2 < AB^2+BC^2",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch3 obtuse A -> BC^2 > AB^2+AC^2",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "Euler line: centroid between circumcentre and orthocentre (collinear)",
+      "ok": true,
+      "got": "0.0",
+      "want": "0.0",
+      "note": ""
+    },
+    {
+      "name": "centroid divides median 2:1",
+      "ok": true,
+      "got": "(-2.333333333, 1.0)",
+      "want": "(-2.333333333, 1.0)",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch5 D of x^2-3x-2",
+      "ok": true,
+      "got": "17",
+      "want": "17",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch5 D of x^2+8x+9",
+      "ok": true,
+      "got": "28",
+      "want": "28",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch5 D of x^2-13x+40",
+      "ok": true,
+      "got": "9",
+      "want": "9",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch5 roots of x^2+6x-3",
+      "ok": true,
+      "got": "[-6.464101615, 0.464101615]",
+      "want": "[-6.464101615, 0.464101615]",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch5 perfect-square D -> rational root",
+      "ok": true,
+      "got": "[Fraction(3, 1), Fraction(4, 1)]",
+      "want": "[Fraction(3, 1), Fraction(4, 1)]",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch6 -2(x-3)<4 -> x>1",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch6 x<=x/2+3 -> x<=6",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch6 x<=4-x/3 -> x<=3",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch6 a(x+b)<c, a>0 -> x<c/a-b",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch7 0.3+0.03+...",
+      "ok": true,
+      "got": "1/3",
+      "want": "1/3",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch7 1/5+1/25+...",
+      "ok": true,
+      "got": "1/4",
+      "want": "1/4",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch7 1-2/3+4/9-...",
+      "ok": true,
+      "got": "3/5",
+      "want": "3/5",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch7 general term n=4",
+      "ok": true,
+      "got": "4/19",
+      "want": "4/19",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch8 tan(-1500)",
+      "ok": true,
+      "got": "-1.732050808",
+      "want": "-1.732050808",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch8 quadrant of -1665",
+      "ok": true,
+      "got": "1",
+      "want": "1",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch8 cot theta with cos=-sqrt3/2 in Q3",
+      "ok": true,
+      "got": "1.732050808",
+      "want": "1.732050808",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch8 tan with sin=-3/5 in Q3",
+      "ok": true,
+      "got": "0.75",
+      "want": "0.75",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch9 25^3x=125^5y -> x/y",
+      "ok": true,
+      "got": "5/2",
+      "want": "5/2",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch9 range of 1-3^x",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch9 log4(32)*log27(9)",
+      "ok": true,
+      "got": "1.666666667",
+      "want": "1.666666667",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch9 9^(2x)=3^(5x-2) -> 4^x",
+      "ok": true,
+      "got": "16",
+      "want": "16",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch10 terms of (x-2)^4",
+      "ok": true,
+      "got": "5",
+      "want": "5",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch10 coeff x^3 -> k",
+      "ok": true,
+      "got": "9",
+      "want": "9",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch10 coeff x^3 of (1-x)^6",
+      "ok": true,
+      "got": "-20",
+      "want": "-20",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch10 middle term (x^2-p/x)^6 -> p",
+      "ok": true,
+      "got": "3.0",
+      "want": "3.0",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch11 slope 12x+87y+1",
+      "ok": true,
+      "got": "-4/29",
+      "want": "-4/29",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch11 t for slope 3",
+      "ok": true,
+      "got": "8",
+      "want": "8",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch11 x-intercept 5x+3y=20",
+      "ok": true,
+      "got": "4",
+      "want": "4",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch11 parallel -> k",
+      "ok": true,
+      "got": "-10/3",
+      "want": "-10/3",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch12 AB+BA",
+      "ok": true,
+      "got": "0",
+      "want": "0",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch12 PQ from a-b, a+b",
+      "ok": true,
+      "got": "2",
+      "want": "2",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch12 PQ components",
+      "ok": true,
+      "got": "(-3, 1)",
+      "want": "(-3, 1)",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch12 PQ from (2a+3b),(3a-5b)",
+      "ok": true,
+      "got": "(1, -8)",
+      "want": "(1, -8)",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch13 tetra surface a=6",
+      "ok": true,
+      "got": "62.353829072",
+      "want": "62.353829072",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch13 cone slant r=8,h=24",
+      "ok": true,
+      "got": "25.3",
+      "want": "25.3",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch13 cone CSA r=8,l=17",
+      "ok": true,
+      "got": "427.256600888",
+      "want": "427.256600888",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch13 hemisphere:cone:cylinder",
+      "ok": true,
+      "got": "(Fraction(2, 3), Fraction(1, 3), Fraction(1, 1))",
+      "want": "(Fraction(2, 3), Fraction(1, 3), 1)",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch14 P(4 on a die)",
+      "ok": true,
+      "got": "1/6",
+      "want": "1/6",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch14 primes in 90..100",
+      "ok": true,
+      "got": "[97]",
+      "want": "[97]",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch14 P(banana)",
+      "ok": true,
+      "got": "5/16",
+      "want": "5/16",
+      "note": ""
+    },
+    {
+      "name": "M2025 Ch14 P(at most 2 heads)",
+      "ok": true,
+      "got": "7/8",
+      "want": "7/8",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch1 domain 3x-2>0",
+      "ok": true,
+      "got": "2/3",
+      "want": "2/3",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch1 range of 1/sqrt(3x-2) is (0, inf)",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch2 k from g(-5)=0",
+      "ok": true,
+      "got": "0",
+      "want": "0",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch2 f^-1(x)=x roots",
+      "ok": true,
+      "got": "[Fraction(1, 1), Fraction(3, 2)]",
+      "want": "[Fraction(1, 1), Fraction(3, 2)]",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch2 partial fractions at x=5",
+      "ok": true,
+      "got": "62.5",
+      "want": "62.5",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch3 Ptolemy on unit circle",
+      "ok": true,
+      "got": "3.863703305",
+      "want": "3.863703305",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch3 PT^2 = PQ*PS - QT*TS",
+      "ok": true,
+      "got": "0.803847577",
+      "want": "0.803847577",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch4 Ptolemy MNOP",
+      "ok": true,
+      "got": "3.939231012",
+      "want": "3.939231012",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch4 Apollonius MN^2+MP^2",
+      "ok": true,
+      "got": "4.0",
+      "want": "4.0",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch4 NT = NP/2",
+      "ok": true,
+      "got": "2.0",
+      "want": "2.0",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch5 D of x^2-5x+2",
+      "ok": true,
+      "got": "17",
+      "want": "17",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch5 D of 2x^2-x-1",
+      "ok": true,
+      "got": "9",
+      "want": "9",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch7 2.3131 = 229/99",
+      "ok": true,
+      "got": "229/99",
+      "want": "229/99",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch7 6+66+666 n=3",
+      "ok": true,
+      "got": "738.0",
+      "want": "738",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch7 GP condition sum",
+      "ok": true,
+      "got": "8/7",
+      "want": "8/7",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch8 cosec(-25pi/6)",
+      "ok": true,
+      "got": "-2.0",
+      "want": "-2.0",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch8 A=0 solutions",
+      "ok": true,
+      "got": "[0.0, 0.0, -0.0]",
+      "want": "[0.0, 0.0, 0.0]",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch8 theta=pi is not a solution",
+      "ok": true,
+      "got": "2.0",
+      "want": "2.0",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch9 5*125^7 = 25^11",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch9 domain of ln((3-x)/(3+x))",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch9 ln ratio rejects x=4",
+      "ok": true,
+      "got": "False",
+      "want": "False",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch10 (2+x/5)^4 coeffs",
+      "ok": true,
+      "got": "[Fraction(16, 1), Fraction(32, 5), Fraction(24, 25), Fraction(8, 125), Fraction(1, 625)]",
+      "want": "[16, Fraction(32, 5), Fraction(24, 25), Fraction(8, 125), Fraction(1, 625)]",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch10 equal coeffs x^8,x^9 -> n",
+      "ok": true,
+      "got": "1",
+      "want": "1",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch10 g(y) partial fractions",
+      "ok": true,
+      "got": "0.055498458",
+      "want": "0.055498458",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch11 AC equation check at C",
+      "ok": true,
+      "got": "0",
+      "want": "0",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch11 AB parallel DC",
+      "ok": true,
+      "got": "(9, 0)",
+      "want": "(9, 0)",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch11 third-quadrant area",
+      "ok": true,
+      "got": "335/18",
+      "want": "335/18",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch12 PQ = SR",
+      "ok": true,
+      "got": "(1.5, -1.75)",
+      "want": "(1.5, -1.75)",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch12 AR+BE+CD = 0",
+      "ok": true,
+      "got": "(0.0, 0.0)",
+      "want": "(0.0, 0.0)",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch13 r from melted spheres",
+      "ok": true,
+      "got": "2.0",
+      "want": "2.0",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch13 unoccupied in cylinder",
+      "ok": true,
+      "got": "1526.81403",
+      "want": "1526.81403",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch13 cone CSA h=7 r=4",
+      "ok": true,
+      "got": "101.313319",
+      "want": "101.313319",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch14 die odd or prime",
+      "ok": true,
+      "got": "2/3",
+      "want": "2/3",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch14 P(yellow)-P(not black)",
+      "ok": true,
+      "got": "5/21",
+      "want": "5/21",
+      "note": ""
+    },
+    {
+      "name": "CQ2025 Ch14 three white without replacement",
+      "ok": true,
+      "got": "3/287",
+      "want": "3/287",
       "note": ""
     }
   ]

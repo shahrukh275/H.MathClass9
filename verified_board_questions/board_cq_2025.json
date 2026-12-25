@@ -1,0 +1,1082 @@
+[
+  {
+    "chapter": 1,
+    "source_bn": "বোর্ড সৃজনশীল · দিনাজপুর বোর্ড ২০২৫",
+    "source_en": "Board CQ · Dinajpur Board 2025",
+    "stem_bn": "(i) f : R → R, f(x) = 1/√(3x − 2)।  (ii) S = {(x, y) : 4x² + 4y² − 256 = 0 এবং y ≥ 0} একটি অন্বয়।",
+    "stem_en": "(i) f : R → R, f(x) = 1/√(3x − 2).  (ii) S = {(x, y) : 4x² + 4y² − 256 = 0 and y ≥ 0} is a relation.",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "f এর ডোমেন নির্ণয় কর।",
+        "text_en": "Find the domain of f."
+      },
+      {
+        "key": "খ",
+        "marks": "৪",
+        "text_bn": "f একটি সার্বিক ফাংশন কিনা তা নির্ধারণ কর।",
+        "text_en": "Decide whether f is an onto (surjective) function."
+      },
+      {
+        "key": "গ",
+        "marks": "৪",
+        "text_bn": "S অন্বয়ের লেখচিত্র অঙ্কন কর এবং S অন্বয়টি ফাংশন কিনা তা লেখচিত্র হতে নির্ণয় কর।",
+        "text_en": "Draw the graph of S and use it to decide whether S is a function."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "দেওয়া আছে, f(x) = 1/√(3x − 2)।",
+          "বর্গমূল ও ভগ্নাংশ বাস্তব হতে হবে, তাই 3x − 2 > 0 চাই (শূন্য হলে হর শূন্য হয়)।",
+          "3x > 2 ⟹ x > 2/3।",
+          "∴ ডোমেন D_f = (2/3, ∞)।"
+        ],
+        "answer_bn": "D_f = (2/3, ∞)",
+        "steps_en": [
+          "Given f(x) = 1/√(3x − 2).",
+          "The root and the fraction are real only when 3x − 2 > 0 (zero would divide by 0).",
+          "3x > 2 ⟹ x > 2/3.",
+          "∴ domain D_f = (2/3, ∞)."
+        ],
+        "answer_en": "D_f = (2/3, ∞)"
+      },
+      {
+        "part": "খ",
+        "steps_bn": [
+          "কোডোমেন R; x > 2/3 হলে 3x − 2 > 0, তাই f(x) > 0 — রেঞ্জ (0, ∞)-এর ভিতরে।",
+          "y = 1/√(3x − 2) ⟹ 3x − 2 = 1/y² ⟹ x = (1/y² + 2)/3; প্রতিটি y > 0-এর জন্য অনুমোদিত x পাওয়া যায়।",
+          "কিন্তু y ≤ 0 হলে x পাওয়া যায় না, তাই রেঞ্জ = (0, ∞) ≠ R।",
+          "∴ f সার্বিক নয় (তবে এক-এক)।"
+        ],
+        "answer_bn": "সার্বিক নয়; রেঞ্জ (0, ∞) ≠ R",
+        "steps_en": [
+          "Codomain is R; for x > 2/3 we get f(x) > 0, so the range sits inside (0, ∞).",
+          "y = 1/√(3x − 2) ⟹ 3x − 2 = 1/y² ⟹ x = (1/y² + 2)/3, which is admissible for every y > 0.",
+          "But no x gives y ≤ 0, so range = (0, ∞) ≠ R.",
+          "∴ f is not onto (it is one-one)."
+        ],
+        "answer_en": "Not onto; range (0, ∞) ≠ R"
+      },
+      {
+        "part": "গ",
+        "steps_bn": [
+          "4x² + 4y² − 256 = 0 ⟹ x² + y² = 64 ⟹ কেন্দ্র (0, 0), ব্যাসার্ধ 8।",
+          "y ≥ 0 শর্তে বৃত্তের শুধু উপরের অর্ধাংশ পাওয়া যায় — লেখটি উপরের অর্ধবৃত্ত।",
+          "x ∈ [−8, 8] এবং y = √(64 − x²) ≥ 0 — প্রতিটি x-এর জন্য y একটিই।",
+          "লম্ব-রেখা পরীক্ষা: যেকোনো লম্ব রেখা অর্ধবৃত্তকে একবারই ছেদ করে।",
+          "∴ S একটি ফাংশন; ডোমেন [−8, 8], রেঞ্জ [0, 8]।"
+        ],
+        "answer_bn": "ফাংশন; ডোমেন [−8, 8], রেঞ্জ [0, 8]",
+        "steps_en": [
+          "4x² + 4y² − 256 = 0 ⟹ x² + y² = 64, centre (0, 0), radius 8.",
+          "The condition y ≥ 0 keeps only the upper half — the graph is an upper semicircle.",
+          "For x ∈ [−8, 8], y = √(64 − x²) ≥ 0 is single valued.",
+          "Vertical-line test: every vertical line meets the semicircle once.",
+          "∴ S is a function; domain [−8, 8], range [0, 8]."
+        ],
+        "answer_en": "A function; domain [−8, 8], range [0, 8]"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 2,
+    "source_bn": "বোর্ড সৃজনশীল · রাজশাহী বোর্ড ২০২৫",
+    "source_en": "Board CQ · Rajshahi Board 2025",
+    "stem_bn": "f(x) = (x − 3)/(2x − 4), x ≠ 2 এবং P(x) = 3x³/[(x − 2)(x − 3)(x − 4)]।",
+    "stem_en": "f(x) = (x − 3)/(2x − 4), x ≠ 2 and P(x) = 3x³/[(x − 2)(x − 3)(x − 4)].",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "x³ + 8x² + kx + 25 বহুপদীর একটি উৎপাদক (x + 5) হলে k এর মান নির্ণয় কর।",
+        "text_en": "If (x + 5) is a factor of x³ + 8x² + kx + 25, find k."
+      },
+      {
+        "key": "খ",
+        "marks": "৪",
+        "text_bn": "f⁻¹(x) = x হলে x এর মান নির্ণয় কর।",
+        "text_en": "If f⁻¹(x) = x, find x."
+      },
+      {
+        "key": "গ",
+        "marks": "৪",
+        "text_bn": "P(x) কে আংশিক ভগ্নাংশে প্রকাশ কর।",
+        "text_en": "Express P(x) in partial fractions."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "ধরি g(x) = x³ + 8x² + kx + 25।",
+          "উৎপাদক উপপাদ্য: (x + 5) উৎপাদক ⟹ g(−5) = 0।",
+          "g(−5) = −125 + 200 − 5k + 25 = 100 − 5k।",
+          "100 − 5k = 0 ⟹ k = 20।"
+        ],
+        "answer_bn": "k = 20",
+        "steps_en": [
+          "Let g(x) = x³ + 8x² + kx + 25.",
+          "Factor theorem: (x + 5) is a factor ⟹ g(−5) = 0.",
+          "g(−5) = −125 + 200 − 5k + 25 = 100 − 5k.",
+          "100 − 5k = 0 ⟹ k = 20."
+        ],
+        "answer_en": "k = 20"
+      },
+      {
+        "part": "খ",
+        "steps_bn": [
+          "y = (x − 3)/(2x − 4) ⟹ 2xy − 4y = x − 3।",
+          "x(2y − 1) = 4y − 3 ⟹ x = (4y − 3)/(2y − 1)।",
+          "∴ f⁻¹(x) = (4x − 3)/(2x − 1)।",
+          "f⁻¹(x) = x ⟹ (4x − 3)/(2x − 1) = x ⟹ 2x² − x = 4x − 3।",
+          "2x² − 5x + 3 = 0 ⟹ (2x − 3)(x − 1) = 0 ⟹ x = 1, 3/2।"
+        ],
+        "answer_bn": "x = 1, 3/2",
+        "steps_en": [
+          "y = (x − 3)/(2x − 4) ⟹ 2xy − 4y = x − 3.",
+          "x(2y − 1) = 4y − 3 ⟹ x = (4y − 3)/(2y − 1).",
+          "∴ f⁻¹(x) = (4x − 3)/(2x − 1).",
+          "f⁻¹(x) = x ⟹ (4x − 3)/(2x − 1) = x ⟹ 2x² − x = 4x − 3.",
+          "2x² − 5x + 3 = 0 ⟹ (2x − 3)(x − 1) = 0 ⟹ x = 1, 3/2."
+        ],
+        "answer_en": "x = 1, 3/2"
+      },
+      {
+        "part": "গ",
+        "steps_bn": [
+          "(x − 2)(x − 3)(x − 4) = x³ − 9x² + 26x − 24 (লব-হরের মাত্রা সমান, তাই আগে ভাগ করি)।",
+          "3x³ = 3(x³ − 9x² + 26x − 24) + (27x² − 78x + 72)।",
+          "∴ P(x) = 3 + (27x² − 78x + 72)/[(x − 2)(x − 3)(x − 4)]।",
+          "ধরি 27x² − 78x + 72 = A(x − 3)(x − 4) + B(x − 2)(x − 4) + C(x − 2)(x − 3)।",
+          "x = 2 ⟹ 24 = 2A ⟹ A = 12;  x = 3 ⟹ 81 = −B ⟹ B = −81;  x = 4 ⟹ 192 = 2C ⟹ C = 96।",
+          "∴ P(x) = 3 + 12/(x − 2) − 81/(x − 3) + 96/(x − 4)।"
+        ],
+        "answer_bn": "3 + 12/(x − 2) − 81/(x − 3) + 96/(x − 4)",
+        "steps_en": [
+          "(x − 2)(x − 3)(x − 4) = x³ − 9x² + 26x − 24; degrees are equal, so divide first.",
+          "3x³ = 3(x³ − 9x² + 26x − 24) + (27x² − 78x + 72).",
+          "∴ P(x) = 3 + (27x² − 78x + 72)/[(x − 2)(x − 3)(x − 4)].",
+          "Let 27x² − 78x + 72 = A(x − 3)(x − 4) + B(x − 2)(x − 4) + C(x − 2)(x − 3).",
+          "x = 2 ⟹ 24 = 2A ⟹ A = 12;  x = 3 ⟹ 81 = −B ⟹ B = −81;  x = 4 ⟹ 192 = 2C ⟹ C = 96.",
+          "∴ P(x) = 3 + 12/(x − 2) − 81/(x − 3) + 96/(x − 4)."
+        ],
+        "answer_en": "3 + 12/(x − 2) − 81/(x − 3) + 96/(x − 4)"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 3,
+    "source_bn": "বোর্ড সৃজনশীল · রাজশাহী বোর্ড ২০২৫",
+    "source_en": "Board CQ · Rajshahi Board 2025",
+    "stem_bn": "PQRS চতুর্ভুজটি বৃত্তে অন্তর্লিখিত, যার PR ও QS দুটি কর্ণ এবং ∠QPR < ∠SPR।",
+    "stem_en": "PQRS is a cyclic quadrilateral with diagonals PR and QS, and ∠QPR < ∠SPR.",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "একটি সমবাহু ত্রিভুজের পরিসীমা 12 সে.মি. হলে এর মধ্যমাত্রয়ের সমষ্টি নির্ণয় কর।",
+        "text_en": "The perimeter of an equilateral triangle is 12 cm; find the sum of its three medians."
+      },
+      {
+        "key": "খ",
+        "marks": "৪",
+        "text_bn": "প্রমাণ কর যে, PR · QS = PQ · SR + PS · QR।",
+        "text_en": "Prove that PR · QS = PQ · SR + PS · QR."
+      },
+      {
+        "key": "গ",
+        "marks": "৪",
+        "text_bn": "যদি ∠QPR = ∠SPR হয় এবং PR, QS কে T বিন্দুতে ছেদ করে, তবে প্রমাণ কর যে, PT² = PQ · PS − QT · TS।",
+        "text_en": "If ∠QPR = ∠SPR and PR meets QS at T, prove that PT² = PQ · PS − QT · TS."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "পরিসীমা 12 ⟹ বাহু a = 12/3 = 4 সে.মি.।",
+          "সমবাহু ত্রিভুজের মধ্যমা = (√3/2)a = (√3/2)·4 = 2√3 সে.মি.।",
+          "তিনটি মধ্যমা সমান, তাই যোগফল = 3 × 2√3 = 6√3 সে.মি. ≈ 10.39 সে.মি.।"
+        ],
+        "answer_bn": "6√3 সে.মি. (≈ 10.39)",
+        "steps_en": [
+          "Perimeter 12 ⟹ side a = 12/3 = 4 cm.",
+          "Median of an equilateral triangle = (√3/2)a = (√3/2)·4 = 2√3 cm.",
+          "All three medians are equal, so the sum = 3 × 2√3 = 6√3 cm ≈ 10.39 cm."
+        ],
+        "answer_en": "6√3 cm (≈ 10.39)"
+      },
+      {
+        "part": "খ",
+        "steps_bn": [
+          "PR-এর উপর K এমনভাবে নিই যাতে ∠QPK = ∠RQS হয়।",
+          "∠PQK = ∠SQR (একই চাপ QR-এর উপর কোণ) ⟹ △PQK ~ △SQR।",
+          "সাদৃশ্য থেকে PK/SR = PQ/SQ ⟹ PK = PQ · SR / SQ।",
+          "আবার ∠PKQ = 180° − ∠QRS = ∠QPS (বৃত্তস্থ চতুর্ভুজের বিপরীত কোণ) এবং ∠KQR = ∠PQS ⟹ △KQR ~ △PQS।",
+          "সাদৃশ্য থেকে KR/PS = QR/QS ⟹ KR = QR · PS / QS।",
+          "∴ PR = PK + KR = (PQ · SR + QR · PS)/QS ⟹ PR · QS = PQ · SR + PS · QR (প্রমাণিত)।"
+        ],
+        "answer_bn": "PR · QS = PQ · SR + PS · QR",
+        "steps_en": [
+          "Take K on PR with ∠QPK = ∠RQS.",
+          "∠PQK = ∠SQR (angles in the same segment QR) ⟹ △PQK ~ △SQR.",
+          "Hence PK/SR = PQ/SQ ⟹ PK = PQ · SR / SQ.",
+          "Also ∠PKQ = 180° − ∠QRS = ∠QPS (opposite angles of a cyclic quadrilateral) and ∠KQR = ∠PQS ⟹ △KQR ~ △PQS.",
+          "Hence KR/PS = QR/QS ⟹ KR = QR · PS / QS.",
+          "∴ PR = PK + KR = (PQ · SR + QR · PS)/QS ⟹ PR · QS = PQ · SR + PS · QR (proved)."
+        ],
+        "answer_en": "PR · QS = PQ · SR + PS · QR"
+      },
+      {
+        "part": "গ",
+        "steps_bn": [
+          "∠QPT = ∠QPR = ∠SPR = ∠RPS (প্রদত্ত)।",
+          "T, QS-এর উপর, তাই ∠PQT = ∠PQS; আর ∠PRS-ও একই চাপ PS-এর উপর কোণ ⟹ ∠PQT = ∠PRS।",
+          "∴ △PQT ~ △PRS ⟹ PT/PS = PQ/PR ⟹ PQ · PS = PT · PR।      … (i)",
+          "জ্যা PR ও QS, T-তে ছেদ করে ⟹ PT · TR = QT · TS।      … (ii)",
+          "PR = PT + TR, তাই (i) থেকে: PT² + PT · TR = PQ · PS।",
+          "(ii) বসিয়ে: PT² + QT · TS = PQ · PS ⟹ PT² = PQ · PS − QT · TS (প্রমাণিত)।"
+        ],
+        "answer_bn": "PT² = PQ · PS − QT · TS",
+        "steps_en": [
+          "∠QPT = ∠QPR = ∠SPR = ∠RPS (given).",
+          "T lies on QS, so ∠PQT = ∠PQS; but ∠PRS subtends the same arc PS ⟹ ∠PQT = ∠PRS.",
+          "∴ △PQT ~ △PRS ⟹ PT/PS = PQ/PR ⟹ PQ · PS = PT · PR.      … (i)",
+          "Chords PR and QS meet at T ⟹ PT · TR = QT · TS.      … (ii)",
+          "Since PR = PT + TR, (i) gives PT² + PT · TR = PQ · PS.",
+          "Using (ii): PT² + QT · TS = PQ · PS ⟹ PT² = PQ · PS − QT · TS (proved)."
+        ],
+        "answer_en": "PT² = PQ · PS − QT · TS"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 4,
+    "source_bn": "বোর্ড সৃজনশীল · চট্টগ্রাম বোর্ড ২০২৫",
+    "source_en": "Board CQ · Chattogram Board 2025",
+    "stem_bn": "M, N, O, P বিন্দুচারটি একটি বৃত্তে অবস্থিত (চিত্র), অর্থাৎ MNOP একটি বৃত্তস্থ চতুর্ভুজ।",
+    "stem_en": "The four points M, N, O, P lie on a circle (see figure), i.e. MNOP is a cyclic quadrilateral.",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "এমন একটি বৃত্ত অঙ্কন কর যা দুইটি নির্দিষ্ট বিন্দু দিয়ে যায় এবং যার কেন্দ্র একটি নির্দিষ্ট সরলরেখার উপর অবস্থিত।",
+        "text_en": "Construct a circle passing through two fixed points whose centre lies on a given line."
+      },
+      {
+        "key": "খ",
+        "marks": "৪",
+        "text_bn": "প্রমাণ কর যে, MO · NP = MN · OP + MP · ON।",
+        "text_en": "Prove that MO · NP = MN · OP + MP · ON."
+      },
+      {
+        "key": "গ",
+        "marks": "৪",
+        "text_bn": "NP এর মধ্যবিন্দু T হলে প্রমাণ কর যে, MN² + MP² = 2(MT² + NT²)।",
+        "text_en": "If T is the midpoint of NP, prove that MN² + MP² = 2(MT² + NT²)."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "MN রেখাংশ আঁকি এবং প্রদত্ত সরলরেখা l আঁকি।",
+          "MN-এর লম্ব সমদ্বিখণ্ডক আঁকি (দুই প্রান্ত থেকে সমান ব্যাসার্ধের চাপ)।",
+          "লম্ব সমদ্বিখণ্ডক l-কে O বিন্দুতে ছেদ করে — O-ই কাঙ্ক্ষিত কেন্দ্র।",
+          "কেন্দ্র O, ব্যাসার্ধ OM দিয়ে বৃত্ত আঁকি; OM = ON বলে বৃত্তটি M ও N উভয় বিন্দু দিয়ে যায়।",
+          "∴ অঙ্কিত বৃত্তটিই কাঙ্ক্ষিত বৃত্ত (শুধু অঙ্কনের চিহ্ন আবশ্যক)।"
+        ],
+        "answer_bn": "কেন্দ্র O = MN-এর লম্ব সমদ্বিখণ্ডক ∩ l",
+        "steps_en": [
+          "Draw segment MN and the given line l.",
+          "Construct the perpendicular bisector of MN (equal arcs from M and N).",
+          "Let it meet l at O — O is the required centre.",
+          "With centre O and radius OM draw the circle; OM = ON, so it passes through both M and N.",
+          "∴ this circle is the required one (construction marks only)."
+        ],
+        "answer_en": "Centre O = perpendicular bisector of MN ∩ l"
+      },
+      {
+        "part": "খ",
+        "steps_bn": [
+          "MO-এর উপর K এমনভাবে নিই যাতে ∠MNK = ∠PNO হয়।",
+          "∠NMK = ∠NMO = ∠NPO (একই চাপ NO) ⟹ △MNK ~ △PNO।",
+          "∴ MK/PO = MN/PN ⟹ MK = MN · OP / NP।      … (i)",
+          "∠KNO = ∠MNO − ∠MNK = ∠MNO − ∠PNO = ∠MNP, এবং ∠NKO = 180° − ∠NOP = ∠NMP ⟹ △KNO ~ △MNP।",
+          "∴ KO/MP = NO/NP ⟹ KO = MP · ON / NP।      … (ii)",
+          "(i) + (ii): MO = (MN · OP + MP · ON)/NP ⟹ MO · NP = MN · OP + MP · ON (প্রমাণিত)।"
+        ],
+        "answer_bn": "MO · NP = MN · OP + MP · ON",
+        "steps_en": [
+          "Take K on MO such that ∠MNK = ∠PNO.",
+          "∠NMK = ∠NMO = ∠NPO (same arc NO) ⟹ △MNK ~ △PNO.",
+          "∴ MK/PO = MN/PN ⟹ MK = MN · OP / NP.      … (i)",
+          "∠KNO = ∠MNO − ∠MNK = ∠MNO − ∠PNO = ∠MNP, and ∠NKO = 180° − ∠NOP = ∠NMP ⟹ △KNO ~ △MNP.",
+          "∴ KO/MP = NO/NP ⟹ KO = MP · ON / NP.      … (ii)",
+          "(i) + (ii): MO = (MN · OP + MP · ON)/NP ⟹ MO · NP = MN · OP + MP · ON (proved)."
+        ],
+        "answer_en": "MO · NP = MN · OP + MP · ON"
+      },
+      {
+        "part": "গ",
+        "steps_bn": [
+          "T, NP-এর মধ্যবিন্দু ⟹ NT = TP এবং NP = 2NT।",
+          "T-কে মূলবিন্দু ধরে N ও P-এর অবস্থান ভেক্টর যথাক্রমে −d ও +d, যেখানে |d| = NT।",
+          "MN² + MP² = |−d − m|² + |d − m|², যেখানে m = MT ভেক্টর।",
+          "= (d² + 2d·m + m²) + (d² − 2d·m + m²) = 2m² + 2d²।",
+          "∴ MN² + MP² = 2(MT² + NT²) (প্রমাণিত) — এটি মধ্যমার অ্যাপোলোনিয়াস উপপাদ্য।"
+        ],
+        "answer_bn": "MN² + MP² = 2(MT² + NT²)",
+        "steps_en": [
+          "T is the midpoint of NP ⟹ NT = TP and NP = 2NT.",
+          "Take T as origin; the position vectors of N and P are −d and +d with |d| = NT.",
+          "MN² + MP² = |−d − m|² + |d − m|², where m is the vector MT.",
+          "= (d² + 2d·m + m²) + (d² − 2d·m + m²) = 2m² + 2d².",
+          "∴ MN² + MP² = 2(MT² + NT²) (proved) — Apollonius' theorem for the median."
+        ],
+        "answer_en": "MN² + MP² = 2(MT² + NT²)"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 5,
+    "source_bn": "ময়মনসিংহ বোর্ড ২০২৫ · সৃজনশীলের (ক) অংশ",
+    "source_en": "Mymensingh Board 2025 · part (a) of a CQ",
+    "stem_bn": "x² − 5x + 2 = 0 একটি দ্বিঘাত সমীকরণ।",
+    "stem_en": "x² − 5x + 2 = 0 is a quadratic equation.",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "সমীকরণটির নিশ্চায়ক এবং মূলের প্রকৃতি নির্ণয় কর।",
+        "text_en": "Find the discriminant and the nature of the roots."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "দেওয়া আছে, x² − 5x + 2 = 0; এখানে a = 1, b = −5, c = 2।",
+          "নিশ্চায়ক D = b² − 4ac = 25 − 8 = 17।",
+          "D > 0, তাই মূল দুইটি বাস্তব ও অসমান; 17 পূর্ণবর্গ নয়, তাই মূল দুইটি অমূলদ।",
+          "∴ মূলের প্রকৃতি: বাস্তব, অসমান ও অমূলদ।"
+        ],
+        "answer_bn": "D = 17; বাস্তব, অসমান, অমূলদ",
+        "steps_en": [
+          "Given x² − 5x + 2 = 0 with a = 1, b = −5, c = 2.",
+          "Discriminant D = b² − 4ac = 25 − 8 = 17.",
+          "D > 0, so the roots are real and unequal; 17 is not a perfect square, so they are irrational.",
+          "∴ the roots are real, unequal and irrational."
+        ],
+        "answer_en": "D = 17; real, unequal, irrational"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 5,
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৫ · সৃজনশীলের (ক) অংশ",
+    "source_en": "Chattogram Board 2025 · part (a) of a CQ",
+    "stem_bn": "2x² − x − 1 = 0 একটি দ্বিঘাত সমীকরণ।",
+    "stem_en": "2x² − x − 1 = 0 is a quadratic equation.",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "সমীকরণটির নিশ্চায়ক নির্ণয় কর।",
+        "text_en": "Find the discriminant of the equation."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "দেওয়া আছে, 2x² − x − 1 = 0; এখানে a = 2, b = −1, c = −1।",
+          "D = b² − 4ac = (−1)² − 4·2·(−1)।",
+          "= 1 + 8 = 9।",
+          "D = 9 > 0 ⟹ মূল দুইটি বাস্তব, অসমান ও মূলদ।"
+        ],
+        "answer_bn": "D = 9",
+        "steps_en": [
+          "Given 2x² − x − 1 = 0 with a = 2, b = −1, c = −1.",
+          "D = b² − 4ac = (−1)² − 4·2·(−1).",
+          "= 1 + 8 = 9.",
+          "D = 9 > 0 ⟹ the roots are real, unequal and rational."
+        ],
+        "answer_en": "D = 9"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 7,
+    "source_bn": "বোর্ড সৃজনশীল · কুমিল্লা বোর্ড ২০২৫",
+    "source_en": "Board CQ · Cumilla Board 2025",
+    "stem_bn": "(i) 1 + (3x + 2)⁻¹ + (3x + 2)⁻² + (3x + 2)⁻³ + …… একটি অনন্ত গুণোত্তর ধারা।  (ii) 6 + 66 + 666 + ……",
+    "stem_en": "(i) 1 + (3x + 2)⁻¹ + (3x + 2)⁻² + (3x + 2)⁻³ + … is an infinite geometric series.  (ii) 6 + 66 + 666 + …",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "2.3̇1̇ কে মূলদীয় ভগ্নাংশে প্রকাশ কর।",
+        "text_en": "Express 2.3131… as a rational fraction."
+      },
+      {
+        "key": "খ",
+        "marks": "৪",
+        "text_bn": "(ii) নং ধারার প্রথম n সংখ্যক পদের যোগফল নির্ণয় কর।",
+        "text_en": "Find the sum of the first n terms of series (ii)."
+      },
+      {
+        "key": "গ",
+        "marks": "৪",
+        "text_bn": "x এর উপর কী শর্ত আরোপ করলে (i) নং ধারার অসীমতক সমষ্টি থাকবে এবং সেই সমষ্টি নির্ণয় কর।",
+        "text_en": "Find the condition on x for which series (i) has a sum to infinity, and find that sum."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "ধরি x = 2.313131…      … (i)",
+          "100x = 231.313131…      … (ii)",
+          "(ii) − (i): 99x = 229।",
+          "∴ x = 229/99 (মূলদীয় ভগ্নাংশ)।"
+        ],
+        "answer_bn": "229/99",
+        "steps_en": [
+          "Let x = 2.313131…      … (i)",
+          "100x = 231.313131…      … (ii)",
+          "(ii) − (i): 99x = 229.",
+          "∴ x = 229/99, a rational fraction."
+        ],
+        "answer_en": "229/99"
+      },
+      {
+        "part": "খ",
+        "steps_bn": [
+          "Sn = 6 + 66 + 666 + … n পদ = 6(1 + 11 + 111 + … n পদ)।",
+          "1 + 11 + 111 + … = (1/9)[(10 − 1) + (10² − 1) + … + (10ⁿ − 1)]।",
+          "= (1/9)[(10 + 10² + … + 10ⁿ) − n] = (1/9)[10(10ⁿ − 1)/9 − n]।",
+          "∴ Sn = 6 × (1/9)[10(10ⁿ − 1)/9 − n] = (20/27)(10ⁿ − 1) − 2n/3।",
+          "যাচাই (n = 1): (20/27)(9) − 2/3 = 20/3 − 2/3 = 6 ✓"
+        ],
+        "answer_bn": "Sn = (20/27)(10ⁿ − 1) − 2n/3",
+        "steps_en": [
+          "Sn = 6 + 66 + 666 + … (n terms) = 6(1 + 11 + 111 + … n terms).",
+          "1 + 11 + 111 + … = (1/9)[(10 − 1) + (10² − 1) + … + (10ⁿ − 1)].",
+          "= (1/9)[(10 + 10² + … + 10ⁿ) − n] = (1/9)[10(10ⁿ − 1)/9 − n].",
+          "∴ Sn = 6 × (1/9)[10(10ⁿ − 1)/9 − n] = (20/27)(10ⁿ − 1) − 2n/3.",
+          "Check (n = 1): (20/27)(9) − 2/3 = 20/3 − 2/3 = 6 ✓"
+        ],
+        "answer_en": "Sn = (20/27)(10ⁿ − 1) − 2n/3"
+      },
+      {
+        "part": "গ",
+        "steps_bn": [
+          "ধারার প্রথম পদ a = 1, সাধারণ অনুপাত r = 1/(3x + 2)।",
+          "অসীমতক সমষ্টি থাকতে |r| < 1 হতে হবে ⟹ |3x + 2| > 1।",
+          "⟹ 3x + 2 > 1 অথবা 3x + 2 < −1 ⟹ x > −1/3 অথবা x < −1।",
+          "শর্ত: x ∈ (−∞, −1) ∪ (−1/3, ∞)।",
+          "সমষ্টি S∞ = a/(1 − r) = 1/[1 − 1/(3x + 2)] = (3x + 2)/(3x + 1)।"
+        ],
+        "answer_bn": "x < −1 বা x > −1/3; S∞ = (3x + 2)/(3x + 1)",
+        "steps_en": [
+          "First term a = 1, common ratio r = 1/(3x + 2).",
+          "A sum to infinity exists when |r| < 1 ⟹ |3x + 2| > 1.",
+          "⟹ 3x + 2 > 1 or 3x + 2 < −1 ⟹ x > −1/3 or x < −1.",
+          "Condition: x ∈ (−∞, −1) ∪ (−1/3, ∞).",
+          "Sum S∞ = a/(1 − r) = 1/[1 − 1/(3x + 2)] = (3x + 2)/(3x + 1)."
+        ],
+        "answer_en": "x < −1 or x > −1/3; S∞ = (3x + 2)/(3x + 1)"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 8,
+    "source_bn": "বোর্ড সৃজনশীল · ঢাকা বোর্ড ২০২৫",
+    "source_en": "Board CQ · Dhaka Board 2025",
+    "stem_bn": "A = sinθ − cosθ + 1, B = sinθ + cosθ − 1 এবং C = cosθ/(1 − sinθ)।",
+    "stem_en": "A = sinθ − cosθ + 1, B = sinθ + cosθ − 1 and C = cosθ/(1 − sinθ).",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "cosec(−25π/6) এর মান নির্ণয় কর।",
+        "text_en": "Find the value of cosec(−25π/6)."
+      },
+      {
+        "key": "খ",
+        "marks": "৪",
+        "text_bn": "প্রমাণ কর যে, A/B = C।",
+        "text_en": "Prove that A/B = C."
+      },
+      {
+        "key": "গ",
+        "marks": "৪",
+        "text_bn": "A = 0 এবং 0 ≤ θ ≤ 2π হলে θ এর মান নির্ণয় কর।",
+        "text_en": "If A = 0 and 0 ≤ θ ≤ 2π, find θ."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "cosec(−25π/6) = −cosec(25π/6) (cosec বিজোড় ফাংশন)।",
+          "25π/6 = 4π + π/6, আর cosec-এর পর্যায় 2π ⟹ cosec(25π/6) = cosec(π/6) = 2।",
+          "∴ cosec(−25π/6) = −2।"
+        ],
+        "answer_bn": "−2",
+        "steps_en": [
+          "cosec(−25π/6) = −cosec(25π/6) (cosec is odd).",
+          "25π/6 = 4π + π/6 and cosec has period 2π ⟹ cosec(25π/6) = cosec(π/6) = 2.",
+          "∴ cosec(−25π/6) = −2."
+        ],
+        "answer_en": "−2"
+      },
+      {
+        "part": "খ",
+        "steps_bn": [
+          "বামপক্ষ A/B-এর লব ও হরকে (1 − sinθ) দিয়ে গুণ করি।",
+          "A(1 − sinθ) = (1 + sinθ − cosθ)(1 − sinθ) = (1 − sin²θ) − cosθ(1 − sinθ)।",
+          "= cos²θ − cosθ + sinθcosθ = cosθ(cosθ − 1 + sinθ) = cosθ · B।",
+          "∴ A(1 − sinθ) = cosθ · B ⟹ A/B = cosθ/(1 − sinθ) = C (প্রমাণিত)।"
+        ],
+        "answer_bn": "A/B = C",
+        "steps_en": [
+          "Multiply numerator and denominator of A/B by (1 − sinθ).",
+          "A(1 − sinθ) = (1 + sinθ − cosθ)(1 − sinθ) = (1 − sin²θ) − cosθ(1 − sinθ).",
+          "= cos²θ − cosθ + sinθcosθ = cosθ(cosθ − 1 + sinθ) = cosθ · B.",
+          "∴ A(1 − sinθ) = cosθ · B ⟹ A/B = cosθ/(1 − sinθ) = C (proved)."
+        ],
+        "answer_en": "A/B = C"
+      },
+      {
+        "part": "গ",
+        "steps_bn": [
+          "A = 0 ⟹ sinθ − cosθ + 1 = 0 ⟹ sinθ + 1 = cosθ।",
+          "উভয় পক্ষ বর্গ করে: sin²θ + 2sinθ + 1 = 1 − sin²θ।",
+          "⟹ 2sin²θ + 2sinθ = 0 ⟹ sinθ(sinθ + 1) = 0।",
+          "sinθ = 0 ⟹ θ = 0, π, 2π;  sinθ = −1 ⟹ θ = 3π/2 (0 ≤ θ ≤ 2π)।",
+          "যাচাই θ = π: A = 0 − (−1) + 1 = 2 ≠ 0, তাই θ = π বর্জনীয়।",
+          "∴ θ = 0, 3π/2, 2π।"
+        ],
+        "answer_bn": "θ = 0, 3π/2, 2π",
+        "steps_en": [
+          "A = 0 ⟹ sinθ − cosθ + 1 = 0 ⟹ sinθ + 1 = cosθ.",
+          "Squaring: sin²θ + 2sinθ + 1 = 1 − sin²θ.",
+          "⟹ 2sin²θ + 2sinθ = 0 ⟹ sinθ(sinθ + 1) = 0.",
+          "sinθ = 0 ⟹ θ = 0, π, 2π;  sinθ = −1 ⟹ θ = 3π/2 (0 ≤ θ ≤ 2π).",
+          "Check θ = π: A = 0 − (−1) + 1 = 2 ≠ 0, so θ = π is rejected.",
+          "∴ θ = 0, 3π/2, 2π."
+        ],
+        "answer_en": "θ = 0, 3π/2, 2π"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 9,
+    "source_bn": "বোর্ড সৃজনশীল · রাজশাহী বোর্ড ২০২৫",
+    "source_en": "Board CQ · Rajshahi Board 2025",
+    "stem_bn": "(i) y = ln[(3 − x)/(3 + x)]  (ii) B = x + y + z।",
+    "stem_en": "(i) y = ln[(3 − x)/(3 + x)]  (ii) B = x + y + z.",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "সমাধান কর: 5 · 125ˣ = 25ˣ⁺⁴।",
+        "text_en": "Solve: 5 · 125ˣ = 25ˣ⁺⁴."
+      },
+      {
+        "key": "খ",
+        "marks": "৪",
+        "text_bn": "যদি B = 0 হয়, তবে প্রমাণ কর যে, 1/(aʸ + a⁻ᶻ + 1) + 1/(aᶻ + a⁻ˣ + 1) + 1/(aˣ + a⁻ʸ + 1) = 1।",
+        "text_en": "If B = 0, prove that 1/(aʸ + a⁻ᶻ + 1) + 1/(aᶻ + a⁻ˣ + 1) + 1/(aˣ + a⁻ʸ + 1) = 1."
+      },
+      {
+        "key": "গ",
+        "marks": "৪",
+        "text_bn": "(i) নং ফাংশনের ডোমেন ও রেঞ্জ নির্ণয় কর।",
+        "text_en": "Find the domain and range of function (i)."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "5 · 125ˣ = 25ˣ⁺⁴ ⟹ 5¹ · (5³)ˣ = (5²)ˣ⁺⁴।",
+          "⟹ 5^(1 + 3x) = 5^(2x + 8)।",
+          "নিধান একই, তাই সূচক সমান: 1 + 3x = 2x + 8।",
+          "∴ x = 7।"
+        ],
+        "answer_bn": "x = 7",
+        "steps_en": [
+          "5 · 125ˣ = 25ˣ⁺⁴ ⟹ 5¹ · (5³)ˣ = (5²)ˣ⁺⁴.",
+          "⟹ 5^(1 + 3x) = 5^(2x + 8).",
+          "Bases are equal, so exponents are equal: 1 + 3x = 2x + 8.",
+          "∴ x = 7."
+        ],
+        "answer_en": "x = 7"
+      },
+      {
+        "part": "খ",
+        "steps_bn": [
+          "B = 0 ⟹ x + y + z = 0 ⟹ z = −x − y, অর্থাৎ a⁻ᶻ = a^(x + y)।",
+          "প্রথম পদ: 1/(aʸ + a⁻ᶻ + 1) = 1/(aʸ + a^(x+y) + 1); লব-হরকে aᶻ দিয়ে গুণ করি।",
+          "= aᶻ/(a^(y+z) + 1 + aᶻ) = aᶻ/(a⁻ˣ + 1 + aᶻ)   [∵ y + z = −x]।",
+          "দ্বিতীয় পদ: 1/(aᶻ + a⁻ˣ + 1) — প্রথম পদের সাথে একই হর।",
+          "তৃতীয় পদ: 1/(aˣ + a⁻ʸ + 1), লব-হরকে a⁻ˣ দিয়ে গুণ করি = a⁻ˣ/(1 + a⁻ˣ + aᶻ)।",
+          "∴ যোগফল = (aᶻ + 1 + a⁻ˣ)/(a⁻ˣ + 1 + aᶻ) = 1 (প্রমাণিত)।"
+        ],
+        "answer_bn": "যোগফল = 1",
+        "steps_en": [
+          "B = 0 ⟹ x + y + z = 0 ⟹ z = −x − y, so a⁻ᶻ = a^(x+y).",
+          "First term: 1/(aʸ + a⁻ᶻ + 1) = 1/(aʸ + a^(x+y) + 1); multiply above and below by aᶻ.",
+          "= aᶻ/(a^(y+z) + 1 + aᶻ) = aᶻ/(a⁻ˣ + 1 + aᶻ)   [∵ y + z = −x].",
+          "Second term: 1/(aᶻ + a⁻ˣ + 1) — the same denominator as the first term.",
+          "Third term: 1/(aˣ + a⁻ʸ + 1); multiply above and below by a⁻ˣ = a⁻ˣ/(1 + a⁻ˣ + aᶻ).",
+          "∴ sum = (aᶻ + 1 + a⁻ˣ)/(a⁻ˣ + 1 + aᶻ) = 1 (proved)."
+        ],
+        "answer_en": "Sum = 1"
+      },
+      {
+        "part": "গ",
+        "steps_bn": [
+          "ln সংজ্ঞায়িত হতে (3 − x)/(3 + x) > 0 চাই, আর হর শূন্য নয় ⟹ x ≠ −3।",
+          "(3 − x)/(3 + x) > 0 ⟹ −3 < x < 3।",
+          "∴ ডোমেন D_f = (−3, 3)।",
+          "y = ln[(3 − x)/(3 + x)] ⟹ e^y = (3 − x)/(3 + x) ⟹ x = 3(1 − e^y)/(1 + e^y)।",
+          "e^y > 0 বলে প্রতিটি বাস্তব y-এর জন্য x পাওয়া যায় ⟹ রেঞ্জ = R = (−∞, ∞)।"
+        ],
+        "answer_bn": "ডোমেন (−3, 3); রেঞ্জ R",
+        "steps_en": [
+          "ln is defined only if (3 − x)/(3 + x) > 0, and the denominator must not vanish ⟹ x ≠ −3.",
+          "(3 − x)/(3 + x) > 0 ⟹ −3 < x < 3.",
+          "∴ domain D_f = (−3, 3).",
+          "y = ln[(3 − x)/(3 + x)] ⟹ e^y = (3 − x)/(3 + x) ⟹ x = 3(1 − e^y)/(1 + e^y).",
+          "Since e^y > 0, every real y gives an x ⟹ range = R = (−∞, ∞)."
+        ],
+        "answer_en": "Domain (−3, 3); range R"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 10,
+    "source_bn": "বোর্ড সৃজনশীল · দিনাজপুর বোর্ড ২০২৫",
+    "source_en": "Board CQ · Dinajpur Board 2025",
+    "stem_bn": "(i) g(y) = 2y³/(1 − y³)।  (ii) B = (2 + x/5)ⁿ, যেখানে n ∈ N।",
+    "stem_en": "(i) g(y) = 2y³/(1 − y³).  (ii) B = (2 + x/5)ⁿ, where n ∈ N.",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "n = 4 হলে প্যাসকেলের ত্রিভুজ ব্যবহার করে B-এর বিস্তৃতি নির্ণয় কর।",
+        "text_en": "For n = 4, expand B using Pascal's triangle."
+      },
+      {
+        "key": "খ",
+        "marks": "৪",
+        "text_bn": "B-এর বিস্তৃতিতে x⁸ ও x⁹ এর সহগ পরস্পর সমান হলে n এর মান নির্ণয় কর।",
+        "text_en": "If the coefficients of x⁸ and x⁹ in the expansion of B are equal, find n."
+      },
+      {
+        "key": "গ",
+        "marks": "৪",
+        "text_bn": "g(y) কে আংশিক ভগ্নাংশে প্রকাশ কর।",
+        "text_en": "Express g(y) in partial fractions."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "প্যাসকেলের ত্রিভুজের ৪ নং সারি: 1, 4, 6, 4, 1।",
+          "B = (2 + x/5)⁴ = 2⁴ + 4·2³(x/5) + 6·2²(x/5)² + 4·2(x/5)³ + (x/5)⁴।",
+          "= 16 + 32x/5 + 24x²/25 + 8x³/125 + x⁴/625।"
+        ],
+        "answer_bn": "16 + 32x/5 + 24x²/25 + 8x³/125 + x⁴/625",
+        "steps_en": [
+          "Pascal's triangle, row 4: 1, 4, 6, 4, 1.",
+          "B = (2 + x/5)⁴ = 2⁴ + 4·2³(x/5) + 6·2²(x/5)² + 4·2(x/5)³ + (x/5)⁴.",
+          "= 16 + 32x/5 + 24x²/25 + 8x³/125 + x⁴/625."
+        ],
+        "answer_en": "16 + 32x/5 + 24x²/25 + 8x³/125 + x⁴/625"
+      },
+      {
+        "part": "খ",
+        "steps_bn": [
+          "সাধারণ পদ: T_(r+1) = C(n, r) · 2^(n−r) · (x/5)^r।",
+          "x⁸ এর সহগ = C(n, 8)·2^(n−8)/5⁸; x⁹ এর সহগ = C(n, 9)·2^(n−9)/5⁹।",
+          "সমান ধরে: C(n, 9)/C(n, 8) = (2^(n−8)/5⁸)·(5⁹/2^(n−9)) = 10।",
+          "কিন্তু C(n, 9)/C(n, 8) = (n − 8)/9।",
+          "∴ (n − 8)/9 = 10 ⟹ n = 98।"
+        ],
+        "answer_bn": "n = 98",
+        "steps_en": [
+          "General term: T_(r+1) = C(n, r) · 2^(n−r) · (x/5)^r.",
+          "Coefficient of x⁸ = C(n, 8)·2^(n−8)/5⁸; of x⁹ = C(n, 9)·2^(n−9)/5⁹.",
+          "Equating them: C(n, 9)/C(n, 8) = (2^(n−8)/5⁸)·(5⁹/2^(n−9)) = 10.",
+          "But C(n, 9)/C(n, 8) = (n − 8)/9.",
+          "∴ (n − 8)/9 = 10 ⟹ n = 98."
+        ],
+        "answer_en": "n = 98"
+      },
+      {
+        "part": "গ",
+        "steps_bn": [
+          "2y³ = −2(1 − y³) + 2 ⟹ g(y) = −2 + 2/(1 − y³)।",
+          "1 − y³ = (1 − y)(1 + y + y²) ⟹ ধরি 2/[(1 − y)(1 + y + y²)] = A/(1 − y) + (By + C)/(1 + y + y²)।",
+          "2 = A(1 + y + y²) + (By + C)(1 − y)।",
+          "y = 1 ⟹ 2 = 3A ⟹ A = 2/3;  y² এর সহগ: A − B = 0 ⟹ B = 2/3;  ধ্রুবক: A + C = 2 ⟹ C = 4/3।",
+          "∴ g(y) = −2 + (2/3)/(1 − y) + (2y + 4)/[3(1 + y + y²)]।"
+        ],
+        "answer_bn": "−2 + (2/3)/(1 − y) + (2y + 4)/[3(1 + y + y²)]",
+        "steps_en": [
+          "2y³ = −2(1 − y³) + 2 ⟹ g(y) = −2 + 2/(1 − y³).",
+          "1 − y³ = (1 − y)(1 + y + y²); let 2/[(1 − y)(1 + y + y²)] = A/(1 − y) + (By + C)/(1 + y + y²).",
+          "2 = A(1 + y + y²) + (By + C)(1 − y).",
+          "y = 1 ⟹ 2 = 3A ⟹ A = 2/3;  coefficient of y²: A − B = 0 ⟹ B = 2/3;  constant: A + C = 2 ⟹ C = 4/3.",
+          "∴ g(y) = −2 + (2/3)/(1 − y) + (2y + 4)/[3(1 + y + y²)]."
+        ],
+        "answer_en": "−2 + (2/3)/(1 − y) + (2y + 4)/[3(1 + y + y²)]"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 11,
+    "source_bn": "বোর্ড সৃজনশীল · রাজশাহী বোর্ড ২০২৫",
+    "source_en": "Board CQ · Rajshahi Board 2025",
+    "stem_bn": "A(−3, 4), B(6, 4), C(5, −5) এবং D(−4, −5) একটি চতুর্ভুজের চারটি শীর্ষবিন্দু।",
+    "stem_en": "A(−3, 4), B(6, 4), C(5, −5) and D(−4, −5) are the four vertices of a quadrilateral.",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "AC রেখার সমীকরণ নির্ণয় কর।",
+        "text_en": "Find the equation of the line AC."
+      },
+      {
+        "key": "খ",
+        "marks": "৪",
+        "text_bn": "ABCD চতুর্ভুজের প্রকৃতি নির্ণয় কর।",
+        "text_en": "Determine the nature of quadrilateral ABCD."
+      },
+      {
+        "key": "গ",
+        "marks": "৪",
+        "text_bn": "ABCD চতুর্ভুজের যে অংশ ৩য় চতুর্ভাগে অবস্থিত তার ক্ষেত্রফল নির্ণয় কর।",
+        "text_en": "Find the area of the part of ABCD that lies in the third quadrant."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "AC-এর ঢাল m = (−5 − 4)/(5 + 3) = −9/8।",
+          "A(−3, 4) বিন্দুগামী: y − 4 = (−9/8)(x + 3)।",
+          "8y − 32 = −9x − 27 ⟹ 9x + 8y − 5 = 0।"
+        ],
+        "answer_bn": "9x + 8y − 5 = 0",
+        "steps_en": [
+          "Slope of AC: m = (−5 − 4)/(5 + 3) = −9/8.",
+          "Through A(−3, 4): y − 4 = (−9/8)(x + 3).",
+          "8y − 32 = −9x − 27 ⟹ 9x + 8y − 5 = 0."
+        ],
+        "answer_en": "9x + 8y − 5 = 0"
+      },
+      {
+        "part": "খ",
+        "steps_bn": [
+          "AB = (9, 0) ⟹ |AB| = 9;  DC = (9, 0) ⟹ |DC| = 9 এবং AB ∥ DC।",
+          "একজোড়া বিপরীত বাহু সমান ও সমান্তরাল ⟹ ABCD সামান্তরিক।",
+          "AD = (−1, −9) ⟹ |AD| = √82 ≠ 9, তাই রম্বস নয়।",
+          "কর্ণ AC = √(8² + 9²) = √145, BD = √(10² + 9²) = √181; কর্ণ সমান নয়, তাই আয়তও নয়।",
+          "∴ ABCD একটি সামান্তরিক (আয়ত/রম্বস/বর্গ নয়)।"
+        ],
+        "answer_bn": "সামান্তরিক",
+        "steps_en": [
+          "AB = (9, 0) ⟹ |AB| = 9;  DC = (9, 0) ⟹ |DC| = 9 and AB ∥ DC.",
+          "One pair of opposite sides is equal and parallel ⟹ ABCD is a parallelogram.",
+          "AD = (−1, −9) ⟹ |AD| = √82 ≠ 9, so it is not a rhombus.",
+          "Diagonals AC = √(8² + 9²) = √145 and BD = √(10² + 9²) = √181 are unequal, so it is not a rectangle.",
+          "∴ ABCD is a parallelogram (not a rectangle, rhombus or square)."
+        ],
+        "answer_en": "Parallelogram"
+      },
+      {
+        "part": "গ",
+        "steps_bn": [
+          "BC-এর সমীকরণ: ঢাল 9, y = 9x − 50; AD-এর সমীকরণ: y = 9x + 31; DC: y = −5।",
+          "৩য় চতুর্ভাগের সীমা x ≤ 0 ও y ≤ 0; AD, x-অক্ষকে ছেদ করে x = −31/9 বিন্দুতে, DC, y-অক্ষকে ছেদ করে (0, −5) বিন্দুতে।",
+          "৩য় চতুর্ভাগে ABCD-এর অংশ = D(−4, −5), E(0, −5), F(0, 0), G(−31/9, 0) শীর্ষবিশিষ্ট সমলম্ব।",
+          "DE = 4 এবং GF = 31/9 সমান্তরাল, তাদের মধ্যবর্তী লম্ব দূরত্ব = 5।",
+          "ক্ষেত্রফল = ½(4 + 31/9)·5 = ½·(67/9)·5 = 335/18 ≈ 18.61 বর্গ একক।"
+        ],
+        "answer_bn": "335/18 ≈ 18.61 বর্গ একক",
+        "steps_en": [
+          "BC: slope 9, y = 9x − 50; AD: y = 9x + 31; DC: y = −5.",
+          "Third quadrant means x ≤ 0 and y ≤ 0; AD cuts the x-axis at x = −31/9 and DC cuts the y-axis at (0, −5).",
+          "The part of ABCD in the third quadrant is the trapezium D(−4, −5), E(0, −5), F(0, 0), G(−31/9, 0).",
+          "DE = 4 and GF = 31/9 are parallel; the distance between them is 5.",
+          "Area = ½(4 + 31/9)·5 = ½·(67/9)·5 = 335/18 ≈ 18.61 square units."
+        ],
+        "answer_en": "335/18 ≈ 18.61 sq units"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 12,
+    "source_bn": "বোর্ড সৃজনশীল · বরিশাল বোর্ড ২০২৫",
+    "source_en": "Board CQ · Barishal Board 2025",
+    "stem_bn": "D, E, P, Q, R, S যথাক্রমে AB, AC, DE, BD, BC এবং CE বাহুর মধ্যবিন্দু।",
+    "stem_en": "D, E, P, Q, R, S are the midpoints of AB, AC, DE, BD, BC and CE respectively.",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "6 সে.মি. ব্যাসবিশিষ্ট একটি গোলকের পৃষ্ঠতলের ক্ষেত্রফল নির্ণয় কর।",
+        "text_en": "Find the surface area of a sphere of diameter 6 cm."
+      },
+      {
+        "key": "খ",
+        "marks": "৪",
+        "text_bn": "ভেক্টর পদ্ধতিতে প্রমাণ কর যে, PQRS একটি সামান্তরিক।",
+        "text_en": "Prove by vectors that PQRS is a parallelogram."
+      },
+      {
+        "key": "গ",
+        "marks": "৪",
+        "text_bn": "প্রমাণ কর যে, AR⃗ + BE⃗ + CD⃗ = 0⃗।",
+        "text_en": "Prove that AR⃗ + BE⃗ + CD⃗ = 0⃗."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "ব্যাস 6 ⟹ ব্যাসার্ধ r = 3 সে.মি.।",
+          "গোলকের পৃষ্ঠতল = 4πr² = 4π(3)²।",
+          "= 36π বর্গ সে.মি. ≈ 113.10 বর্গ সে.মি.।"
+        ],
+        "answer_bn": "36π বর্গ সে.মি.",
+        "steps_en": [
+          "Diameter 6 ⟹ radius r = 3 cm.",
+          "Surface area = 4πr² = 4π(3)².",
+          "= 36π cm² ≈ 113.10 cm²."
+        ],
+        "answer_en": "36π cm²"
+      },
+      {
+        "part": "খ",
+        "steps_bn": [
+          "ধরি A, B, C-এর অবস্থান ভেক্টর a, b, c।",
+          "D = (a + b)/2, E = (a + c)/2 ⟹ P = (D + E)/2 = (2a + b + c)/4।",
+          "Q = (b + D)/2 = (a + 3b)/4;  R = (b + c)/2;  S = (c + E)/2 = (a + 3c)/4।",
+          "PQ⃗ = Q − P = (−a + 2b − c)/4;  SR⃗ = R − S = (−a + 2b − c)/4।",
+          "PQ⃗ = SR⃗ ⟹ PQ ∥ SR এবং PQ = SR ⟹ PQRS সামান্তরিক (প্রমাণিত)।"
+        ],
+        "answer_bn": "PQ⃗ = SR⃗ ⟹ সামান্তরিক",
+        "steps_en": [
+          "Let a, b, c be the position vectors of A, B, C.",
+          "D = (a + b)/2, E = (a + c)/2 ⟹ P = (D + E)/2 = (2a + b + c)/4.",
+          "Q = (b + D)/2 = (a + 3b)/4;  R = (b + c)/2;  S = (c + E)/2 = (a + 3c)/4.",
+          "PQ⃗ = Q − P = (−a + 2b − c)/4;  SR⃗ = R − S = (−a + 2b − c)/4.",
+          "PQ⃗ = SR⃗ ⟹ PQ ∥ SR and PQ = SR ⟹ PQRS is a parallelogram (proved)."
+        ],
+        "answer_en": "PQ⃗ = SR⃗ ⟹ parallelogram"
+      },
+      {
+        "part": "গ",
+        "steps_bn": [
+          "AR⃗ = R − A = (b + c)/2 − a।",
+          "BE⃗ = E − B = (a + c)/2 − b।",
+          "CD⃗ = D − C = (a + b)/2 − c।",
+          "যোগফল = [(b + c) + (a + c) + (a + b)]/2 − (a + b + c)।",
+          "= (2a + 2b + 2c)/2 − (a + b + c) = 0⃗ (প্রমাণিত)।"
+        ],
+        "answer_bn": "0⃗",
+        "steps_en": [
+          "AR⃗ = R − A = (b + c)/2 − a.",
+          "BE⃗ = E − B = (a + c)/2 − b.",
+          "CD⃗ = D − C = (a + b)/2 − c.",
+          "Sum = [(b + c) + (a + c) + (a + b)]/2 − (a + b + c).",
+          "= (2a + 2b + 2c)/2 − (a + b + c) = 0⃗ (proved)."
+        ],
+        "answer_en": "0⃗"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 13,
+    "source_bn": "বোর্ড সৃজনশীল · কুমিল্লা বোর্ড ২০২৫",
+    "source_en": "Board CQ · Cumilla Board 2025",
+    "stem_bn": "12 সে.মি., 16 সে.মি. এবং r সে.মি. ব্যাসবিশিষ্ট তিনটি কঠিন লোহার গোলক গলিয়ে 18 সে.মি. ব্যাসবিশিষ্ট একটি কঠিন গোলক তৈরি করা হলো, যা একটি সিলিন্ডার আকৃতির বাক্সে ঠিকভাবে এঁকে যায়।",
+    "stem_en": "Three solid iron spheres of diameters 12 cm, 16 cm and r cm are melted into a sphere of diameter 18 cm that exactly fits inside a cylindrical box.",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "একটি সমবৃত্তভূমিক কোণকের উচ্চতা 7 সে.মি. এবং ভূমির ব্যাসার্ধ 4 সে.মি. হলে কোণকটির বক্রতলের ক্ষেত্রফল নির্ণয় কর।",
+        "text_en": "A cone has height 7 cm and base radius 4 cm; find its curved surface area."
+      },
+      {
+        "key": "খ",
+        "marks": "৪",
+        "text_bn": "r এর মান নির্ণয় কর।",
+        "text_en": "Find r."
+      },
+      {
+        "key": "গ",
+        "marks": "৪",
+        "text_bn": "বাক্সটির অনধিকৃত অংশের আয়তন নির্ণয় কর।",
+        "text_en": "Find the volume of the unoccupied part of the box."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "কোণকের হেলানো উচ্চতা l = √(h² + r²) = √(7² + 4²) = √65 সে.মি.।",
+          "বক্রতলের ক্ষেত্রফল = πrl = π·4·√65।",
+          "= 4π√65 বর্গ সে.মি. ≈ 101.31 বর্গ সে.মি.।"
+        ],
+        "answer_bn": "4π√65 ≈ 101.31 বর্গ সে.মি.",
+        "steps_en": [
+          "Slant height l = √(h² + r²) = √(7² + 4²) = √65 cm.",
+          "Curved surface area = πrl = π·4·√65.",
+          "= 4π√65 cm² ≈ 101.31 cm²."
+        ],
+        "answer_en": "4π√65 ≈ 101.31 cm²"
+      },
+      {
+        "part": "খ",
+        "steps_bn": [
+          "গলানোর আগে-পরে আয়তন অপরিবর্তিত থাকে।",
+          "(4/3)π(6³) + (4/3)π(8³) + (4/3)π(r/2)³ = (4/3)π(9³)।",
+          "216 + 512 + (r/2)³ = 729 ⟹ (r/2)³ = 1।",
+          "⟹ r/2 = 1 ⟹ r = 2 সে.মি.।"
+        ],
+        "answer_bn": "r = 2 সে.মি.",
+        "steps_en": [
+          "Volume is conserved on melting.",
+          "(4/3)π(6³) + (4/3)π(8³) + (4/3)π(r/2)³ = (4/3)π(9³).",
+          "216 + 512 + (r/2)³ = 729 ⟹ (r/2)³ = 1.",
+          "⟹ r/2 = 1 ⟹ r = 2 cm."
+        ],
+        "answer_en": "r = 2 cm"
+      },
+      {
+        "part": "গ",
+        "steps_bn": [
+          "গোলকটি বাক্সে ঠিকভাবে বসে ⟹ বাক্সের ব্যাসার্ধ 9, উচ্চতা = ব্যাস = 18।",
+          "বাক্সের আয়তন = πr²h = π(9²)(18) = 1458π ঘন সে.মি.।",
+          "গোলকের আয়তন = (4/3)π(9³) = 972π ঘন সে.মি.।",
+          "অনধিকৃত অংশ = 1458π − 972π = 486π ≈ 1526.81 ঘন সে.মি.।"
+        ],
+        "answer_bn": "486π ≈ 1526.81 ঘন সে.মি.",
+        "steps_en": [
+          "The sphere fits exactly ⟹ box radius 9, height = diameter 18.",
+          "Box volume = πr²h = π(9²)(18) = 1458π cm³.",
+          "Sphere volume = (4/3)π(9³) = 972π cm³.",
+          "Unoccupied part = 1458π − 972π = 486π ≈ 1526.81 cm³."
+        ],
+        "answer_en": "486π ≈ 1526.81 cm³"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  },
+  {
+    "chapter": 14,
+    "source_bn": "বোর্ড সৃজনশীল · রাজশাহী বোর্ড ২০২৫",
+    "source_en": "Board CQ · Rajshahi Board 2025",
+    "stem_bn": "একটি ঝুড়িতে 20টি কালো, 10টি সাদা এবং 12টি হলুদ বল আছে। দৈবভাবে ঝুড়ি হতে একটি বল নেওয়া হলো।",
+    "stem_en": "A basket has 20 black, 10 white and 12 yellow balls; one ball is drawn at random.",
+    "parts": [
+      {
+        "key": "ক",
+        "marks": "২",
+        "text_bn": "একটি ছক্কা একবার নিক্ষেপ করা হলে বিজোড় অথবা মৌলিক সংখ্যা ওঠার সম্ভাবনা নির্ণয় কর।",
+        "text_en": "A die is thrown once; find the probability of an odd or a prime number."
+      },
+      {
+        "key": "খ",
+        "marks": "৪",
+        "text_bn": "বলটি হলুদ হওয়ার সম্ভাবনা এবং কালো না হওয়ার সম্ভাবনার পার্থক্য নির্ণয় কর।",
+        "text_en": "Find the difference between P(yellow) and P(not black)."
+      },
+      {
+        "key": "গ",
+        "marks": "৪",
+        "text_bn": "যদি প্রতিস্থাপন না করে পরপর তিনটি বল তোলা হয়, তবে সবগুলো বল সাদা হওয়ার সম্ভাবনা নির্ণয় কর।",
+        "text_en": "If three balls are drawn one after another without replacement, find the probability that all are white."
+      }
+    ],
+    "solutions": [
+      {
+        "part": "ক",
+        "steps_bn": [
+          "নমুনাক্ষেত্র S = {1, 2, 3, 4, 5, 6}, n(S) = 6।",
+          "বিজোড় সংখ্যা A = {1, 3, 5}; মৌলিক সংখ্যা B = {2, 3, 5}।",
+          "A ∪ B = {1, 2, 3, 5} ⟹ n(A ∪ B) = 4।",
+          "∴ P(A ∪ B) = 4/6 = 2/3।"
+        ],
+        "answer_bn": "2/3",
+        "steps_en": [
+          "Sample space S = {1, 2, 3, 4, 5, 6}, n(S) = 6.",
+          "Odd numbers A = {1, 3, 5}; primes B = {2, 3, 5}.",
+          "A ∪ B = {1, 2, 3, 5} ⟹ n(A ∪ B) = 4.",
+          "∴ P(A ∪ B) = 4/6 = 2/3."
+        ],
+        "answer_en": "2/3"
+      },
+      {
+        "part": "খ",
+        "steps_bn": [
+          "মোট বল = 20 + 10 + 12 = 42।",
+          "P(হলুদ) = 12/42 = 2/7।",
+          "P(কালো) = 20/42 ⟹ P(কালো নয়) = 1 − 20/42 = 22/42 = 11/21।",
+          "পার্থক্য = 11/21 − 2/7 = 11/21 − 6/21 = 5/21।"
+        ],
+        "answer_bn": "5/21",
+        "steps_en": [
+          "Total balls = 20 + 10 + 12 = 42.",
+          "P(yellow) = 12/42 = 2/7.",
+          "P(black) = 20/42 ⟹ P(not black) = 1 − 20/42 = 22/42 = 11/21.",
+          "Difference = 11/21 − 2/7 = 11/21 − 6/21 = 5/21."
+        ],
+        "answer_en": "5/21"
+      },
+      {
+        "part": "গ",
+        "steps_bn": [
+          "প্রতিস্থাপন ছাড়া পরপর তিনটি বল ⟹ ক্রমিক শর্তাধীন সম্ভাবনা।",
+          "P(১ম সাদা) = 10/42;  P(২য় সাদা | ১ম সাদা) = 9/41;  P(৩য় সাদা) = 8/40।",
+          "P(তিনটিই সাদা) = (10/42)(9/41)(8/40)।",
+          "= 720/68880 = 3/287 ≈ 0.0105।"
+        ],
+        "answer_bn": "3/287 ≈ 0.0105",
+        "steps_en": [
+          "Drawing three balls without replacement gives successive conditional probabilities.",
+          "P(1st white) = 10/42;  P(2nd white | 1st white) = 9/41;  P(3rd white) = 8/40.",
+          "P(all three white) = (10/42)(9/41)(8/40).",
+          "= 720/68880 = 3/287 ≈ 0.0105."
+        ],
+        "answer_en": "3/287 ≈ 0.0105"
+      }
+    ],
+    "classification": "Verified SSC board CQ (board/year from source page; every part re-solved)"
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "summary": {
+    "chapters": 15,
+    "board_mcq": 71,
+    "board_cq": 14,
+    "alt_methods": 39,
+    "problems": 0,
+    "duplicates": 0
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "board_mcq": 7,
+      "board_cq": 1,
+      "alt_methods": 4,
+      "mcq": 11,
+      "cq": 2,
+      "examples": 3,
+      "exercises": 4
+    },
+    {
+      "chapter": 2,
+      "board_mcq": 5,
+      "board_cq": 1,
+      "alt_methods": 4,
+      "mcq": 8,
+      "cq": 2,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 3,
+      "board_mcq": 4,
+      "board_cq": 1,
+      "alt_methods": 2,
+      "mcq": 7,
+      "cq": 2,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 4,
+      "board_mcq": 4,
+      "board_cq": 1,
+      "alt_methods": 0,
+      "mcq": 7,
+      "cq": 2,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 5,
+      "board_mcq": 4,
+      "board_cq": 2,
+      "alt_methods": 4,
+      "mcq": 7,
+      "cq": 3,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 6,
+      "board_mcq": 4,
+      "board_cq": 0,
+      "alt_methods": 3,
+      "mcq": 7,
+      "cq": 1,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 7,
+      "board_mcq": 4,
+      "board_cq": 1,
+      "alt_methods": 4,
+      "mcq": 7,
+      "cq": 2,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 8,
+      "board_mcq": 5,
+      "board_cq": 1,
+      "alt_methods": 3,
+      "mcq": 8,
+      "cq": 2,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 9,
+      "board_mcq": 7,
+      "board_cq": 1,
+      "alt_methods": 2,
+      "mcq": 10,
+      "cq": 2,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 10,
+      "board_mcq": 6,
+      "board_cq": 1,
+      "alt_methods": 3,
+      "mcq": 9,
+      "cq": 2,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 11,
+      "board_mcq": 6,
+      "board_cq": 1,
+      "alt_methods": 4,
+      "mcq": 9,
+      "cq": 2,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 12,
+      "board_mcq": 4,
+      "board_cq": 1,
+      "alt_methods": 2,
+      "mcq": 7,
+      "cq": 2,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 13,
+      "board_mcq": 6,
+      "board_cq": 1,
+      "alt_methods": 1,
+      "mcq": 9,
+      "cq": 2,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 14,
+      "board_mcq": 5,
+      "board_cq": 1,
+      "alt_methods": 3,
+      "mcq": 8,
+      "cq": 2,
+      "examples": 2,
+      "exercises": 2
+    },
+    {
+      "chapter": 15,
+      "board_mcq": 0,
+      "board_cq": 0,
+      "alt_methods": 0,
+      "mcq": 3,
+      "cq": 0,
+      "examples": 0,
+      "exercises": 0
+    }
+  ],
+  "problems": [],
+  "duplicates": []
+}

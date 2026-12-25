@@ -2,7 +2,18 @@
 
 Independent recomputation with pure-Python exact arithmetic (`python_scripts/qa_math.py`).
 
-**Result: 78/78 checks passed, 0 failed.**
+**Result: 171/171 checks passed, 0 failed.**
+
+## Verification findings
+
+- The clock-angle board item (Dhaka Board 2025, p.22) is published with 195° marked.
+  At 12:30 the hour hand is at 15° and the minute hand at 180°, so the included
+  angle is 165°; 195° is the reflex angle. The deck uses the verified 165°.
+- The Cumilla Board 2025 infinite-series item is published with 7/3 marked;
+  with a = 1 and r = −2/3 the sum is 3/5. The deck uses 3/5 and says so in the
+  solution steps.
+- Geometry identities (Ptolemy, the angle-bisector product, Apollonius) are
+  re-checked numerically on the unit circle, not copied from published answers.
 
 | Check | Result |
 |---|---|
@@ -84,10 +95,96 @@ Independent recomputation with pure-Python exact arithmetic (`python_scripts/qa_
 | B16 degrees of x^2y,y^2z,z^2x | PASS |
 | B19 discriminant x^2-3x-2 | PASS |
 | B20 7^(2x-3)=6^(2x-3) -> x | PASS |
-
-## Verification finding
-
-The clock-angle board item (Dhaka Board 2025, p.22) is published with 195° marked.
-At 12:30 the hour hand is at 15° and the minute hand at 180°, so the included angle
-is 165°; 195° is the reflex angle. The deck uses the verified 165° and the solution
-explains the distinction.
+| M2025 Ch1 domain sqrt(1-x^2) upper | PASS |
+| M2025 Ch1 domain sqrt(1-x^2) rejects 1.01 | PASS |
+| M2025 Ch1 range 2x+1 on [-1,2] low | PASS |
+| M2025 Ch1 range 2x+1 on [-1,2] high | PASS |
+| M2025 Ch1 2-5x>0 -> x<2/5 | PASS |
+| M2025 Ch1 primes∩evens | PASS |
+| M2025 Ch2 remainder at x=-1/2 | PASS |
+| M2025 Ch2 factor (x+1) -> a | PASS |
+| M2025 Ch2 (x+2) factor of cubic | PASS |
+| M2025 Ch2 degree of F/G | PASS |
+| M2025 Ch3 sum of medians a=4 | PASS |
+| M2025 Ch3 nine-point 3 -> circumference | PASS |
+| M2025 Ch3 side from median 3 | PASS |
+| M2025 Ch3 acute angle B -> AC^2 < AB^2+BC^2 | PASS |
+| M2025 Ch3 obtuse A -> BC^2 > AB^2+AC^2 | PASS |
+| Euler line: centroid between circumcentre and orthocentre (collinear) | PASS |
+| centroid divides median 2:1 | PASS |
+| M2025 Ch5 D of x^2-3x-2 | PASS |
+| M2025 Ch5 D of x^2+8x+9 | PASS |
+| M2025 Ch5 D of x^2-13x+40 | PASS |
+| M2025 Ch5 roots of x^2+6x-3 | PASS |
+| M2025 Ch5 perfect-square D -> rational root | PASS |
+| M2025 Ch6 -2(x-3)<4 -> x>1 | PASS |
+| M2025 Ch6 x<=x/2+3 -> x<=6 | PASS |
+| M2025 Ch6 x<=4-x/3 -> x<=3 | PASS |
+| M2025 Ch6 a(x+b)<c, a>0 -> x<c/a-b | PASS |
+| M2025 Ch7 0.3+0.03+... | PASS |
+| M2025 Ch7 1/5+1/25+... | PASS |
+| M2025 Ch7 1-2/3+4/9-... | PASS |
+| M2025 Ch7 general term n=4 | PASS |
+| M2025 Ch8 tan(-1500) | PASS |
+| M2025 Ch8 quadrant of -1665 | PASS |
+| M2025 Ch8 cot theta with cos=-sqrt3/2 in Q3 | PASS |
+| M2025 Ch8 tan with sin=-3/5 in Q3 | PASS |
+| M2025 Ch9 25^3x=125^5y -> x/y | PASS |
+| M2025 Ch9 range of 1-3^x | PASS |
+| M2025 Ch9 log4(32)*log27(9) | PASS |
+| M2025 Ch9 9^(2x)=3^(5x-2) -> 4^x | PASS |
+| M2025 Ch10 terms of (x-2)^4 | PASS |
+| M2025 Ch10 coeff x^3 -> k | PASS |
+| M2025 Ch10 coeff x^3 of (1-x)^6 | PASS |
+| M2025 Ch10 middle term (x^2-p/x)^6 -> p | PASS |
+| M2025 Ch11 slope 12x+87y+1 | PASS |
+| M2025 Ch11 t for slope 3 | PASS |
+| M2025 Ch11 x-intercept 5x+3y=20 | PASS |
+| M2025 Ch11 parallel -> k | PASS |
+| M2025 Ch12 AB+BA | PASS |
+| M2025 Ch12 PQ from a-b, a+b | PASS |
+| M2025 Ch12 PQ components | PASS |
+| M2025 Ch12 PQ from (2a+3b),(3a-5b) | PASS |
+| M2025 Ch13 tetra surface a=6 | PASS |
+| M2025 Ch13 cone slant r=8,h=24 | PASS |
+| M2025 Ch13 cone CSA r=8,l=17 | PASS |
+| M2025 Ch13 hemisphere:cone:cylinder | PASS |
+| M2025 Ch14 P(4 on a die) | PASS |
+| M2025 Ch14 primes in 90..100 | PASS |
+| M2025 Ch14 P(banana) | PASS |
+| M2025 Ch14 P(at most 2 heads) | PASS |
+| CQ2025 Ch1 domain 3x-2>0 | PASS |
+| CQ2025 Ch1 range of 1/sqrt(3x-2) is (0, inf) | PASS |
+| CQ2025 Ch2 k from g(-5)=0 | PASS |
+| CQ2025 Ch2 f^-1(x)=x roots | PASS |
+| CQ2025 Ch2 partial fractions at x=5 | PASS |
+| CQ2025 Ch3 Ptolemy on unit circle | PASS |
+| CQ2025 Ch3 PT^2 = PQ*PS - QT*TS | PASS |
+| CQ2025 Ch4 Ptolemy MNOP | PASS |
+| CQ2025 Ch4 Apollonius MN^2+MP^2 | PASS |
+| CQ2025 Ch4 NT = NP/2 | PASS |
+| CQ2025 Ch5 D of x^2-5x+2 | PASS |
+| CQ2025 Ch5 D of 2x^2-x-1 | PASS |
+| CQ2025 Ch7 2.3131 = 229/99 | PASS |
+| CQ2025 Ch7 6+66+666 n=3 | PASS |
+| CQ2025 Ch7 GP condition sum | PASS |
+| CQ2025 Ch8 cosec(-25pi/6) | PASS |
+| CQ2025 Ch8 A=0 solutions | PASS |
+| CQ2025 Ch8 theta=pi is not a solution | PASS |
+| CQ2025 Ch9 5*125^7 = 25^11 | PASS |
+| CQ2025 Ch9 domain of ln((3-x)/(3+x)) | PASS |
+| CQ2025 Ch9 ln ratio rejects x=4 | PASS |
+| CQ2025 Ch10 (2+x/5)^4 coeffs | PASS |
+| CQ2025 Ch10 equal coeffs x^8,x^9 -> n | PASS |
+| CQ2025 Ch10 g(y) partial fractions | PASS |
+| CQ2025 Ch11 AC equation check at C | PASS |
+| CQ2025 Ch11 AB parallel DC | PASS |
+| CQ2025 Ch11 third-quadrant area | PASS |
+| CQ2025 Ch12 PQ = SR | PASS |
+| CQ2025 Ch12 AR+BE+CD = 0 | PASS |
+| CQ2025 Ch13 r from melted spheres | PASS |
+| CQ2025 Ch13 unoccupied in cylinder | PASS |
+| CQ2025 Ch13 cone CSA h=7 r=4 | PASS |
+| CQ2025 Ch14 die odd or prime | PASS |
+| CQ2025 Ch14 P(yellow)-P(not black) | PASS |
+| CQ2025 Ch14 three white without replacement | PASS |

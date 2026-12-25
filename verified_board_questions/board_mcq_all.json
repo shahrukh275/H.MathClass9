@@ -1,0 +1,2265 @@
+[
+  {
+    "chapter": 1,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "কিছু সংখ্যক লোকের মধ্যে ৬০ জন বাংলা, ৩৫ জন ইংরেজি এবং ১৫ জন বাংলা ও ইংরেজি—দুইটি ভাষাই বলতে পারে। অন্তত একটি ভাষা বলতে পারে এমন লোক কতজন?",
+    "question_en": "Among some people, 60 can speak Bangla, 35 English and 15 both. How many can speak at least one of the two languages?",
+    "options_bn": [
+      "ক) 10",
+      "খ) 40",
+      "গ) 60",
+      "ঘ) 80"
+    ],
+    "options_en": [
+      "A) 10",
+      "B) 40",
+      "C) 60",
+      "D) 80"
+    ],
+    "answer_bn": "ঘ) 80",
+    "answer_en": "D) 80",
+    "solution_bn": [
+      "n(B ∪ E) = n(B) + n(E) − n(B ∩ E)।",
+      "= 60 + 35 − 15 = 80।"
+    ],
+    "solution_en": [
+      "n(B ∪ E) = n(B) + n(E) − n(B ∩ E).",
+      "= 60 + 35 − 15 = 80."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 1,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "F(x) = √(2x − 3) ফাংশনটির ডোমেন কোনটি?",
+    "question_en": "What is the domain of F(x) = √(2x − 3)?",
+    "options_bn": [
+      "ক) x ≠ 3/2",
+      "খ) x > 3/2",
+      "গ) x ≥ 3/2",
+      "ঘ) x ≤ 3/2"
+    ],
+    "options_en": [
+      "A) x ≠ 3/2",
+      "B) x > 3/2",
+      "C) x ≥ 3/2",
+      "D) x ≤ 3/2"
+    ],
+    "answer_bn": "গ) x ≥ 3/2",
+    "answer_en": "C) x ≥ 3/2",
+    "solution_bn": [
+      "বর্গমূল বাস্তব হতে 2x − 3 ≥ 0।",
+      "⟹ x ≥ 3/2।"
+    ],
+    "solution_en": [
+      "The square root is real when 2x − 3 ≥ 0.",
+      "⟹ x ≥ 3/2."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 1,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "S = {(x, y) : x² + y² = 36 এবং y ≥ 0} হলে— i. অন্বয়টি ফাংশন ii. লেখচিত্র একটি অর্ধবৃত্ত iii. লেখচিত্র x-অক্ষের উপরি অর্ধতলে। কোনটি সঠিক?",
+    "question_en": "S = {(x, y) : x² + y² = 36 and y ≥ 0}. Which are true? i. the relation is a function ii. its graph is a semicircle iii. the graph lies in the upper half-plane.",
+    "options_bn": [
+      "ক) i ও ii",
+      "খ) i ও iii",
+      "গ) ii ও iii",
+      "ঘ) i, ii ও iii"
+    ],
+    "options_en": [
+      "A) i and ii",
+      "B) i and iii",
+      "C) ii and iii",
+      "D) i, ii and iii"
+    ],
+    "answer_bn": "ঘ) i, ii ও iii",
+    "answer_en": "D) i, ii and iii",
+    "solution_bn": [
+      "প্রতিটি x-এর জন্য একটিই y ≥ 0 ⟹ ফাংশন (i)।",
+      "x²+y²=36, y≥0 ⟹ উপরের অর্ধবৃত্ত (ii, iii)।"
+    ],
+    "solution_en": [
+      "Each x gives exactly one y ≥ 0 ⟹ function (i).",
+      "x²+y²=36, y≥0 ⟹ upper semicircle (ii, iii)."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 2,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "P(x, y, z) = x²y + y²z + z²x হলে— i. সমমাত্রিক বহুপদী ii. প্রতিসম রাশি iii. চক্র-ক্রমিক রাশি। কোনটি সঠিক?",
+    "question_en": "P(x, y, z) = x²y + y²z + z²x. Which are true? i. homogeneous polynomial ii. symmetric expression iii. cyclic expression.",
+    "options_bn": [
+      "ক) i ও ii",
+      "খ) i ও iii",
+      "গ) ii ও iii",
+      "ঘ) i, ii ও iii"
+    ],
+    "options_en": [
+      "A) i and ii",
+      "B) i and iii",
+      "C) ii and iii",
+      "D) i, ii and iii"
+    ],
+    "answer_bn": "খ) i ও iii",
+    "answer_en": "B) i and iii",
+    "solution_bn": [
+      "প্রতিটি পদে মোট ঘাত 3 ⟹ সমমাত্রিক (i)।",
+      "x→y→z→x করলে রাশি অপরিবর্তিত ⟹ চক্র-ক্রমিক (iii)।",
+      "x, y বিনিময় করলে বদলে যায় ⟹ প্রতিসম নয় (ii নয়)।"
+    ],
+    "solution_en": [
+      "Each term has total degree 3 ⟹ homogeneous (i).",
+      "Cycling x→y→z→x leaves it unchanged ⟹ cyclic (iii).",
+      "Swapping x and y changes it ⟹ not symmetric (ii false)."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 5,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "x² − 3x − 2 = 0 সমীকরণের নিশ্চায়ক কত?",
+    "question_en": "What is the discriminant of x² − 3x − 2 = 0?",
+    "options_bn": [
+      "ক) ½(3 − √17)",
+      "খ) ½(3 + √17)",
+      "গ) √17",
+      "ঘ) 17"
+    ],
+    "options_en": [
+      "A) ½(3 − √17)",
+      "B) ½(3 + √17)",
+      "C) √17",
+      "D) 17"
+    ],
+    "answer_bn": "ঘ) 17",
+    "answer_en": "D) 17",
+    "solution_bn": [
+      "D = b² − 4ac = (−3)² − 4(1)(−2)।",
+      "= 9 + 8 = 17।"
+    ],
+    "solution_en": [
+      "D = b² − 4ac = (−3)² − 4(1)(−2).",
+      "= 9 + 8 = 17."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "12:30 টায় ঘড়ির ঘণ্টা ও মিনিটের কাঁটার অন্তর্গত কোণ কত ডিগ্রি?",
+    "question_en": "At 12:30, what is the angle between the hour and minute hands of a clock?",
+    "options_bn": [
+      "ক) 150°",
+      "খ) 165°",
+      "গ) 180°",
+      "ঘ) 195°"
+    ],
+    "options_en": [
+      "A) 150°",
+      "B) 165°",
+      "C) 180°",
+      "D) 195°"
+    ],
+    "answer_bn": "খ) 165°",
+    "answer_en": "B) 165°",
+    "solution_bn": [
+      "12:30-এ ঘণ্টার কাঁটা ১৫°, মিনিটের কাঁটা ১৮০°।",
+      "পার্থক্য = 180° − 15° = 165°।",
+      "মনে রাখো: ১৯৫° হলো প্রতিবর্ত কোণ, অন্তর্গত কোণ নয়।"
+    ],
+    "solution_en": [
+      "At 12:30 the hour hand is at 15° and the minute hand at 180°.",
+      "Difference = 180° − 15° = 165°.",
+      "Note: 195° is the reflex angle, not the included angle."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "25³ˣ = 125⁵ʸ হলে x/y = কত?",
+    "question_en": "If 25³ˣ = 125⁵ʸ, then x/y = ?",
+    "options_bn": [
+      "ক) 2/5",
+      "খ) 3/5",
+      "গ) 5/3",
+      "ঘ) 5/2"
+    ],
+    "options_en": [
+      "A) 2/5",
+      "B) 3/5",
+      "C) 5/3",
+      "D) 5/2"
+    ],
+    "answer_bn": "ঘ) 5/2",
+    "answer_en": "D) 5/2",
+    "solution_bn": [
+      "25³ˣ = (5²)³ˣ = 5⁶ˣ; 125⁵ʸ = (5³)⁵ʸ = 5¹⁵ʸ।",
+      "6x = 15y ⟹ x/y = 15/6 = 5/2।"
+    ],
+    "solution_en": [
+      "25³ˣ = (5²)³ˣ = 5⁶ˣ; 125⁵ʸ = (5³)⁵ʸ = 5¹⁵ʸ.",
+      "6x = 15y ⟹ x/y = 15/6 = 5/2."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "f(x) = 1 − 3ˣ হলে f-এর রেঞ্জ কত?",
+    "question_en": "If f(x) = 1 − 3ˣ, what is the range of f?",
+    "options_bn": [
+      "ক) (−∞, 1)",
+      "খ) (−∞, 1]",
+      "গ) (1, ∞)",
+      "ঘ) (−∞, 0)"
+    ],
+    "options_en": [
+      "A) (−∞, 1)",
+      "B) (−∞, 1]",
+      "C) (1, ∞)",
+      "D) (−∞, 0)"
+    ],
+    "answer_bn": "ক) (−∞, 1)",
+    "answer_en": "A) (−∞, 1)",
+    "solution_bn": [
+      "3ˣ > 0 ⟹ −3ˣ < 0 ⟹ 1 − 3ˣ < 1।",
+      "আবার 3ˣ → 0⁺ হলে f → 1⁻; সুতরাং রেঞ্জ (−∞, 1)।"
+    ],
+    "solution_en": [
+      "3ˣ > 0 ⟹ −3ˣ < 0 ⟹ 1 − 3ˣ < 1.",
+      "As 3ˣ → 0⁺, f → 1⁻; hence range (−∞, 1)."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "7²ˣ⁻³ = 6²ˣ⁻³ সমীকরণের সমাধান কোনটি?",
+    "question_en": "Solve 7²ˣ⁻³ = 6²ˣ⁻³.",
+    "options_bn": [
+      "ক) 2/3",
+      "খ) 6/7",
+      "গ) 7/6",
+      "ঘ) 3/2"
+    ],
+    "options_en": [
+      "A) 2/3",
+      "B) 6/7",
+      "C) 7/6",
+      "D) 3/2"
+    ],
+    "answer_bn": "ঘ) 3/2",
+    "answer_en": "D) 3/2",
+    "solution_bn": [
+      "(7/6)²ˣ⁻³ = 1 ⟹ 2x − 3 = 0।",
+      "⟹ x = 3/2।"
+    ],
+    "solution_en": [
+      "(7/6)²ˣ⁻³ = 1 ⟹ 2x − 3 = 0.",
+      "⟹ x = 3/2."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 10,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "(x² − 4x + 4)²-এর বিস্তৃতিতে পদসংখ্যা কত?",
+    "question_en": "How many terms are in the expansion of (x² − 4x + 4)²?",
+    "options_bn": [
+      "ক) 2",
+      "খ) 3",
+      "গ) 4",
+      "ঘ) 5"
+    ],
+    "options_en": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5"
+    ],
+    "answer_bn": "ঘ) 5",
+    "answer_en": "D) 5",
+    "solution_bn": [
+      "x² − 4x + 4 = (x − 2)², তাই (x − 2)⁴।",
+      "n = 4 হলে পদসংখ্যা n + 1 = 5।"
+    ],
+    "solution_en": [
+      "x² − 4x + 4 = (x − 2)², so the expression is (x − 2)⁴.",
+      "For n = 4 the number of terms is n + 1 = 5."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 10,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "(x − k/3)⁴-এর বিস্তৃতিতে x³-এর সহগ −12 হলে k = কত?",
+    "question_en": "If the coefficient of x³ in (x − k/3)⁴ is −12, find k.",
+    "options_bn": [
+      "ক) −36",
+      "খ) −9",
+      "গ) 9",
+      "ঘ) 36"
+    ],
+    "options_en": [
+      "A) −36",
+      "B) −9",
+      "C) 9",
+      "D) 36"
+    ],
+    "answer_bn": "গ) 9",
+    "answer_en": "C) 9",
+    "solution_bn": [
+      "x³-এর পদ = C(4,1) x³ (−k/3) = −4k/3 · x³।",
+      "−4k/3 = −12 ⟹ k = 9।"
+    ],
+    "solution_en": [
+      "The x³ term is C(4,1) x³ (−k/3) = −4k/3 · x³.",
+      "−4k/3 = −12 ⟹ k = 9."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "A(5, −3), B(−3, 2) হলে AB-এর— i. দৈর্ঘ্য √89 ii. ঢাল 5/8 iii. সমীকরণ 5x + 8y = 1। কোনটি সঠিক?",
+    "question_en": "For A(5, −3), B(−3, 2): i. length √89 ii. slope 5/8 iii. equation 5x + 8y = 1. Which are true?",
+    "options_bn": [
+      "ক) i ও ii",
+      "খ) i ও iii",
+      "গ) ii ও iii",
+      "ঘ) i, ii ও iii"
+    ],
+    "options_en": [
+      "A) i and ii",
+      "B) i and iii",
+      "C) ii and iii",
+      "D) i, ii and iii"
+    ],
+    "answer_bn": "খ) i ও iii",
+    "answer_en": "B) i and iii",
+    "solution_bn": [
+      "AB = √((−3−5)² + (2+3)²) = √(64+25) = √89 (i সত্য)।",
+      "ঢাল = 5/(−8) = −5/8 ≠ 5/8 (ii মিথ্যা)।",
+      "y + 3 = (−5/8)(x − 5) ⟹ 5x + 8y = 1 (iii সত্য)।"
+    ],
+    "solution_en": [
+      "AB = √((−3−5)² + (2+3)²) = √(64+25) = √89 (i true).",
+      "Slope = 5/(−8) = −5/8 ≠ 5/8 (ii false).",
+      "y + 3 = (−5/8)(x − 5) ⟹ 5x + 8y = 1 (iii true)."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "3x = 5y + 15 রেখার y-ছেদক কত?",
+    "question_en": "What is the y-intercept of the line 3x = 5y + 15?",
+    "options_bn": [
+      "ক) −15",
+      "খ) −3",
+      "গ) 3",
+      "ঘ) 15"
+    ],
+    "options_en": [
+      "A) −15",
+      "B) −3",
+      "C) 3",
+      "D) 15"
+    ],
+    "answer_bn": "খ) −3",
+    "answer_en": "B) −3",
+    "solution_bn": [
+      "y = (3x − 15)/5 = (3/5)x − 3।",
+      "x = 0 হলে y = −3।"
+    ],
+    "solution_en": [
+      "y = (3x − 15)/5 = (3/5)x − 3.",
+      "At x = 0, y = −3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 13,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "22 সে.মি. ধারের ঘনক আকৃতির বাক্সে একটি গোলক ঠিকভাবে এঁটে যায়। গোলকের পৃষ্ঠতলের ক্ষেত্রফল কত?",
+    "question_en": "A sphere fits exactly in a cubical box of edge 22 cm. Find the sphere's surface area.",
+    "options_bn": [
+      "ক) 484π বর্গ সে.মি.",
+      "খ) 1936π বর্গ সে.মি.",
+      "গ) 2904 বর্গ সে.মি.",
+      "ঘ) 7744π বর্গ সে.মি."
+    ],
+    "options_en": [
+      "A) 484π cm²",
+      "B) 1936π cm²",
+      "C) 2904 cm²",
+      "D) 7744π cm²"
+    ],
+    "answer_bn": "ক) 484π বর্গ সে.মি.",
+    "answer_en": "A) 484π cm²",
+    "solution_bn": [
+      "গোলকটি ঠিকভাবে বসে ⟹ ব্যাস = ঘনকের ধার = 22, r = 11।",
+      "পৃষ্ঠতল = 4πr² = 4π(121) = 484π।"
+    ],
+    "solution_en": [
+      "Fits exactly ⟹ diameter = cube edge = 22, so r = 11.",
+      "Surface = 4πr² = 4π(121) = 484π."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 13,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "22 সে.মি. ধারের ঘনকে ঠিকভাবে বসানো গোলক। বাক্সের অনধিকৃত অংশের আয়তন কত?",
+    "question_en": "A sphere fits exactly in a cube of edge 22 cm. Find the unoccupied volume of the box.",
+    "options_bn": [
+      "ক) 506.84 ঘন সে.মি.",
+      "খ) 5072.71 ঘন সে.মি.",
+      "গ) 9127.47 ঘন সে.মি.",
+      "ঘ) 33954.34 ঘন সে.মি."
+    ],
+    "options_en": [
+      "A) 506.84 cm³",
+      "B) 5072.71 cm³",
+      "C) 9127.47 cm³",
+      "D) 33954.34 cm³"
+    ],
+    "answer_bn": "খ) 5072.71 ঘন সে.মি.",
+    "answer_en": "B) 5072.71 cm³",
+    "solution_bn": [
+      "ঘনকের আয়তন = 22³ = 10648।",
+      "গোলকের আয়তন = (4/3)π(11³) ≈ 5575.28।",
+      "অনধিকৃত = 10648 − 5575.28 ≈ 5072.72 ≈ 5072.71।"
+    ],
+    "solution_en": [
+      "Cube volume = 22³ = 10648.",
+      "Sphere volume = (4/3)π(11³) ≈ 5575.28.",
+      "Unoccupied = 10648 − 5575.28 ≈ 5072.72 ≈ 5072.71."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 14,
+    "bank": "dhaka_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত · পৃষ্ঠা ২২",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics · page 22",
+    "question_bn": "একটি ছক্কা একবার নিক্ষেপে 4 উঠার সম্ভাবনা কত?",
+    "question_en": "A die is thrown once. What is the probability of getting 4?",
+    "options_bn": [
+      "ক) 1/6",
+      "খ) 1/4",
+      "গ) 2/3",
+      "ঘ) 5/6"
+    ],
+    "options_en": [
+      "A) 1/6",
+      "B) 1/4",
+      "C) 2/3",
+      "D) 5/6"
+    ],
+    "answer_bn": "ক) 1/6",
+    "answer_en": "A) 1/6",
+    "solution_bn": [
+      "n(S) = 6, অনুকূল = {4} ⟹ 1।",
+      "P = 1/6।"
+    ],
+    "solution_en": [
+      "n(S) = 6, favourable = {4} ⟹ 1.",
+      "P = 1/6."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 1,
+    "bank": "ssc_2025",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Chattogram Board 2025 · Higher Mathematics (126)",
+    "question_bn": "f(x) = √(1 − x²) এর ডোমেন কত?",
+    "question_en": "What is the domain of f(x) = √(1 − x²)?",
+    "options_bn": [
+      "ক) [1, ∞)",
+      "খ) (−∞, 1]",
+      "গ) [−1, 1]",
+      "ঘ) (−1, 1)"
+    ],
+    "options_en": [
+      "A) [1, ∞)",
+      "B) (−∞, 1]",
+      "C) [−1, 1]",
+      "D) (−1, 1)"
+    ],
+    "answer_bn": "গ) [−1, 1]",
+    "answer_en": "C) [−1, 1]",
+    "solution_bn": [
+      "বর্গমূল বাস্তব হতে 1 − x² ≥ 0 চাই।",
+      "⟹ x² ≤ 1 ⟹ −1 ≤ x ≤ 1।",
+      "∴ ডোমেন = [−1, 1]।"
+    ],
+    "solution_en": [
+      "The root is real when 1 − x² ≥ 0.",
+      "⟹ x² ≤ 1 ⟹ −1 ≤ x ≤ 1.",
+      "∴ domain = [−1, 1]."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 1,
+    "bank": "ssc_2025",
+    "source_bn": "সিলেট বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Sylhet Board 2025 · Higher Mathematics (126)",
+    "question_bn": "g(x) = 2x + 1 এবং −1 ≤ x ≤ 2 হলে g ফাংশনের রেঞ্জ কত?",
+    "question_en": "If g(x) = 2x + 1 and −1 ≤ x ≤ 2, what is the range of g?",
+    "options_bn": [
+      "ক) {y ∈ R : −5 ≤ y ≤ −1}",
+      "খ) {y ∈ R : 1 ≤ y ≤ 5}",
+      "গ) {y ∈ R : −5 ≤ y ≤ 1}",
+      "ঘ) {y ∈ R : −1 ≤ y ≤ 5}"
+    ],
+    "options_en": [
+      "A) {y ∈ R : −5 ≤ y ≤ −1}",
+      "B) {y ∈ R : 1 ≤ y ≤ 5}",
+      "C) {y ∈ R : −5 ≤ y ≤ 1}",
+      "D) {y ∈ R : −1 ≤ y ≤ 5}"
+    ],
+    "answer_bn": "ঘ) {y ∈ R : −1 ≤ y ≤ 5}",
+    "answer_en": "D) {y ∈ R : −1 ≤ y ≤ 5}",
+    "solution_bn": [
+      "g(x) = 2x + 1 ক্রমবর্ধমান রৈখিক ফাংশন।",
+      "x = −1 ⟹ g = −1;  x = 2 ⟹ g = 5।",
+      "∴ রেঞ্জ = {y : −1 ≤ y ≤ 5}।"
+    ],
+    "solution_en": [
+      "g(x) = 2x + 1 is increasing and linear.",
+      "x = −1 ⟹ g = −1;  x = 2 ⟹ g = 5.",
+      "∴ range = {y : −1 ≤ y ≤ 5}."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 1,
+    "bank": "ssc_2025",
+    "source_bn": "দিনাজপুর বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dinajpur Board 2025 · Higher Mathematics (126)",
+    "question_bn": "F(x) = 1/√(2 − 5x) ফাংশনের ডোমেন কোনটি?",
+    "question_en": "What is the domain of F(x) = 1/√(2 − 5x)?",
+    "options_bn": [
+      "ক) {x ∈ R : x ≥ 2/5}",
+      "খ) {x ∈ R : x ≤ 2/5}",
+      "গ) {x ∈ R : x > 2/5}",
+      "ঘ) {x ∈ R : x < 2/5}"
+    ],
+    "options_en": [
+      "A) {x ∈ R : x ≥ 2/5}",
+      "B) {x ∈ R : x ≤ 2/5}",
+      "C) {x ∈ R : x > 2/5}",
+      "D) {x ∈ R : x < 2/5}"
+    ],
+    "answer_bn": "ঘ) {x ∈ R : x < 2/5}",
+    "answer_en": "D) {x ∈ R : x < 2/5}",
+    "solution_bn": [
+      "বর্গমূল ও হর একসাথে বাস্তব হতে 2 − 5x > 0 চাই (শূন্য হলে হর শূন্য)।",
+      "−5x > −2 ⟹ x < 2/5।",
+      "∴ ডোমেন = {x : x < 2/5}।"
+    ],
+    "solution_en": [
+      "Root and denominator are both real only if 2 − 5x > 0 (zero divides by 0).",
+      "−5x > −2 ⟹ x < 2/5.",
+      "∴ domain = {x : x < 2/5}."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 1,
+    "bank": "ssc_2025",
+    "source_bn": "কুমিল্লা বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Cumilla Board 2025 · Higher Mathematics (126)",
+    "question_bn": "A = {x : x মৌলিক সংখ্যা} এবং B = {x : x জোড় সংখ্যা} হলে A ∩ B = কত?",
+    "question_en": "If A = {x : x is prime} and B = {x : x is even}, find A ∩ B.",
+    "options_bn": [
+      "ক) ∅",
+      "খ) {1}",
+      "গ) {2}",
+      "ঘ) {1, 2, 3, …}"
+    ],
+    "options_en": [
+      "A) ∅",
+      "B) {1}",
+      "C) {2}",
+      "D) {1, 2, 3, …}"
+    ],
+    "answer_bn": "গ) {2}",
+    "answer_en": "C) {2}",
+    "solution_bn": [
+      "A ∩ B = মৌলিক ও জোড় — উভয় শর্ত মানে এমন সংখ্যা।",
+      "একমাত্র জোড় মৌলিক সংখ্যা 2।",
+      "∴ A ∩ B = {2}।"
+    ],
+    "solution_en": [
+      "A ∩ B contains numbers that are both prime and even.",
+      "The only even prime is 2.",
+      "∴ A ∩ B = {2}."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 2,
+    "bank": "ssc_2025",
+    "source_bn": "রাজশাহী বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Rajshahi Board 2025 · Higher Mathematics (126)",
+    "question_bn": "নিচের কোনটি বহুপদী নয়?",
+    "question_en": "Which of the following is not a polynomial?",
+    "options_bn": [
+      "ক) 4x²",
+      "খ) 6x",
+      "গ) 3/x",
+      "ঘ) −4"
+    ],
+    "options_en": [
+      "A) 4x²",
+      "B) 6x",
+      "C) 3/x",
+      "D) −4"
+    ],
+    "answer_bn": "গ) 3/x",
+    "answer_en": "C) 3/x",
+    "solution_bn": [
+      "বহুপদীতে চলকের সূচক অঋণাত্মক পূর্ণসংখ্যা হতে হয়।",
+      "3/x = 3x⁻¹ — এখানে সূচক −1, ঋণাত্মক।",
+      "∴ 3/x বহুপদী নয়।"
+    ],
+    "solution_en": [
+      "In a polynomial every exponent of the variable is a non-negative integer.",
+      "3/x = 3x⁻¹ has exponent −1.",
+      "∴ 3/x is not a polynomial."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 2,
+    "bank": "ssc_2025",
+    "source_bn": "দিনাজপুর বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dinajpur Board 2025 · Higher Mathematics (126)",
+    "question_bn": "নিচের কোনটি বহুপদী?",
+    "question_en": "Which of the following is a polynomial?",
+    "options_bn": [
+      "ক) x² − 1/x²",
+      "খ) x⁴ + 1/x",
+      "গ) x² + x⁻³",
+      "ঘ) x³ + x"
+    ],
+    "options_en": [
+      "A) x² − 1/x²",
+      "B) x⁴ + 1/x",
+      "C) x² + x⁻³",
+      "D) x³ + x"
+    ],
+    "answer_bn": "ঘ) x³ + x",
+    "answer_en": "D) x³ + x",
+    "solution_bn": [
+      "প্রথম তিনটি রাশিতে ঋণাত্মক সূচক আছে (x⁻², x⁻¹, x⁻³)।",
+      "x³ + x-এ সূচক 3 ও 1 — দুটিই অঋণাত্মক পূর্ণসংখ্যা।",
+      "∴ x³ + x বহুপদী।"
+    ],
+    "solution_en": [
+      "The first three contain negative exponents (x⁻², x⁻¹, x⁻³).",
+      "In x³ + x the exponents are 3 and 1, both non-negative integers.",
+      "∴ x³ + x is a polynomial."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 2,
+    "bank": "ssc_2025",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Chattogram Board 2025 · Higher Mathematics (126)",
+    "question_bn": "5x² − 4x − 6 কে (2x + 1) দ্বারা ভাগ করলে ভাগশেষ কত?",
+    "question_en": "Find the remainder when 5x² − 4x − 6 is divided by (2x + 1).",
+    "options_bn": [
+      "ক) −27/4",
+      "খ) 7/4",
+      "গ) −21/4",
+      "ঘ) −11/4"
+    ],
+    "options_en": [
+      "A) −27/4",
+      "B) 7/4",
+      "C) −21/4",
+      "D) −11/4"
+    ],
+    "answer_bn": "ঘ) −11/4",
+    "answer_en": "D) −11/4",
+    "solution_bn": [
+      "ভাগশেষ উপপাদ্য: 2x + 1 = 0 ⟹ x = −1/2 বসাই।",
+      "P(−1/2) = 5(1/4) − 4(−1/2) − 6 = 5/4 + 2 − 6।",
+      "= 5/4 − 4 = −11/4।"
+    ],
+    "solution_en": [
+      "Remainder theorem: put 2x + 1 = 0 ⟹ x = −1/2.",
+      "P(−1/2) = 5(1/4) − 4(−1/2) − 6 = 5/4 + 2 − 6.",
+      "= 5/4 − 4 = −11/4."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 2,
+    "bank": "ssc_2025",
+    "source_bn": "বরিশাল বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Barishal Board 2025 · Higher Mathematics (126)",
+    "question_bn": "6x⁴ + 10x³ + 12x² + ax + 15 এর একটি উৎপাদক (x + 1) হলে a এর মান কত?",
+    "question_en": "If (x + 1) is a factor of 6x⁴ + 10x³ + 12x² + ax + 15, find a.",
+    "options_bn": [
+      "ক) −43",
+      "খ) −23",
+      "গ) 23",
+      "ঘ) 43"
+    ],
+    "options_en": [
+      "A) −43",
+      "B) −23",
+      "C) 23",
+      "D) 43"
+    ],
+    "answer_bn": "গ) 23",
+    "answer_en": "C) 23",
+    "solution_bn": [
+      "উৎপাদক উপপাদ্য: P(−1) = 0।",
+      "P(−1) = 6 − 10 + 12 − a + 15 = 23 − a।",
+      "23 − a = 0 ⟹ a = 23।"
+    ],
+    "solution_en": [
+      "Factor theorem: P(−1) = 0.",
+      "P(−1) = 6 − 10 + 12 − a + 15 = 23 − a.",
+      "23 − a = 0 ⟹ a = 23."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 3,
+    "bank": "ssc_2025",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Chattogram Board 2025 · Higher Mathematics (126)",
+    "question_bn": "△ABC-এ ∠B সূক্ষ্মকোণ হলে নিচের কোনটি সঠিক?",
+    "question_en": "In △ABC, ∠B is acute. Which is correct?",
+    "options_bn": [
+      "ক) AC² < AB² + BC²",
+      "খ) AC² > AB² + BC²",
+      "গ) BC² < AB² + AC²",
+      "ঘ) AB² < AC² + BC²"
+    ],
+    "options_en": [
+      "A) AC² < AB² + BC²",
+      "B) AC² > AB² + BC²",
+      "C) BC² < AB² + AC²",
+      "D) AB² < AC² + BC²"
+    ],
+    "answer_bn": "ক) AC² < AB² + BC²",
+    "answer_en": "A) AC² < AB² + BC²",
+    "solution_bn": [
+      "∠B সূক্ষ্মকোণ ⟹ ∠B-এর বিপরীত বাহু AC-এর জন্য AC² < AB² + BC²।",
+      "এটি সূক্ষ্মকোণী ত্রিভুজের বাহু-সম্পর্ক (কোসাইন সূত্র থেকে cos B > 0)।",
+      "∴ AC² < AB² + BC²।"
+    ],
+    "solution_en": [
+      "∠B is acute, so for the opposite side AC: AC² < AB² + BC².",
+      "This is the acute-triangle side relation (cos B > 0 in the cosine rule).",
+      "∴ AC² < AB² + BC²."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 3,
+    "bank": "ssc_2025",
+    "source_bn": "কুমিল্লা বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Cumilla Board 2025 · Higher Mathematics (126)",
+    "question_bn": "ΔABC-এ BC² > AB² + AC² হলে— i. ∠A স্থূলকোণ ii. ∠B সমকোণ iii. ∠C সূক্ষ্মকোণ। কোনটি সঠিক?",
+    "question_en": "In ΔABC, BC² > AB² + AC². Which are true? i. ∠A is obtuse ii. ∠B is right iii. ∠C is acute.",
+    "options_bn": [
+      "ক) i ও ii",
+      "খ) i ও iii",
+      "গ) ii ও iii",
+      "ঘ) i, ii ও iii"
+    ],
+    "options_en": [
+      "A) i and ii",
+      "B) i and iii",
+      "C) ii and iii",
+      "D) i, ii and iii"
+    ],
+    "answer_bn": "খ) i ও iii",
+    "answer_en": "B) i and iii",
+    "solution_bn": [
+      "BC² > AB² + AC² ⟹ ∠A (BC-এর বিপরীত কোণ) স্থূলকোণ — i সত্য।",
+      "ত্রিভুজের একটির বেশি স্থূলকোণ থাকতে পারে না, তাই ∠B সমকোণ নয় — ii মিথ্যা।",
+      "বাকি দুই কোণ সূক্ষ্ম, তাই ∠C সূক্ষ্মকোণ — iii সত্য।",
+      "∴ i ও iii সঠিক।"
+    ],
+    "solution_en": [
+      "BC² > AB² + AC² ⟹ ∠A, opposite BC, is obtuse — i true.",
+      "A triangle cannot have two obtuse angles, so ∠B is not right — ii false.",
+      "The remaining angles are acute, so ∠C is acute — iii true.",
+      "∴ i and iii are correct."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 3,
+    "bank": "ssc_2025",
+    "source_bn": "রাজশাহী বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Rajshahi Board 2025 · Higher Mathematics (126)",
+    "question_bn": "কোনো ত্রিভুজের নববিন্দু বৃত্তের ব্যাসার্ধ 3 সে.মি. হলে পরিবৃত্তের পরিধি কত?",
+    "question_en": "The nine-point circle of a triangle has radius 3 cm. Find the circumcircle's circumference.",
+    "options_bn": [
+      "ক) 12π সে.মি.",
+      "খ) 9π সে.মি.",
+      "গ) 6π সে.মি.",
+      "ঘ) 3π সে.মি."
+    ],
+    "options_en": [
+      "A) 12π cm",
+      "B) 9π cm",
+      "C) 6π cm",
+      "D) 3π cm"
+    ],
+    "answer_bn": "ক) 12π সে.মি.",
+    "answer_en": "A) 12π cm",
+    "solution_bn": [
+      "নববিন্দু বৃত্তের ব্যাসার্ধ = পরিবৃত্তের ব্যাসার্ধের অর্ধেক ⟹ R = 2 × 3 = 6।",
+      "পরিধি = 2πR = 2π(6) = 12π সে.মি.।"
+    ],
+    "solution_en": [
+      "Radius of the nine-point circle = half the circumradius ⟹ R = 2 × 3 = 6.",
+      "Circumference = 2πR = 2π(6) = 12π cm."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 3,
+    "bank": "ssc_2025",
+    "source_bn": "দিনাজপুর বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dinajpur Board 2025 · Higher Mathematics (126)",
+    "question_bn": "একটি সমবাহু ত্রিভুজের প্রতিটি মধ্যমার দৈর্ঘ্য 3 সে.মি. হলে প্রতিটি বাহুর দৈর্ঘ্য কত?",
+    "question_en": "Each median of an equilateral triangle is 3 cm. Find each side.",
+    "options_bn": [
+      "ক) 3√3",
+      "খ) 2√3",
+      "গ) 2√2",
+      "ঘ) 3√3/2"
+    ],
+    "options_en": [
+      "A) 3√3",
+      "B) 2√3",
+      "C) 2√2",
+      "D) 3√3/2"
+    ],
+    "answer_bn": "খ) 2√3",
+    "answer_en": "B) 2√3",
+    "solution_bn": [
+      "সমবাহু ত্রিভুজে মধ্যমা = (√3/2)a।",
+      "(√3/2)a = 3 ⟹ a = 6/√3 = 2√3 সে.মি.।"
+    ],
+    "solution_en": [
+      "In an equilateral triangle median = (√3/2)a.",
+      "(√3/2)a = 3 ⟹ a = 6/√3 = 2√3 cm."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 4,
+    "bank": "ssc_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৪ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dhaka Board 2024 · Higher Mathematics (126)",
+    "question_bn": "একটি ত্রিভুজের পরিকেন্দ্র, ভরকেন্দ্র ও লম্ববিন্দু যোগ করলে কোনটি গঠিত হয়?",
+    "question_en": "Joining a triangle's circumcentre, centroid and orthocentre gives which figure?",
+    "options_bn": [
+      "ক) সরলরেখা",
+      "খ) বৃত্ত",
+      "গ) ত্রিভুজ",
+      "ঘ) কোণক"
+    ],
+    "options_en": [
+      "A) A straight line",
+      "B) A circle",
+      "C) A triangle",
+      "D) A cone"
+    ],
+    "answer_bn": "ক) সরলরেখা",
+    "answer_en": "A) A straight line",
+    "solution_bn": [
+      "পরিকেন্দ্র ও লম্ববিন্দু যোগ করা রেখার উপর ভরকেন্দ্র অবস্থিত।",
+      "তিন বিন্দু সমরেখ ⟹ ইউলার রেখা গঠিত হয়।",
+      "∴ গঠিত হয় একটি সরলরেখা।"
+    ],
+    "solution_en": [
+      "The centroid lies on the line joining the circumcentre and the orthocentre.",
+      "The three points are collinear ⟹ they form the Euler line.",
+      "∴ the figure is a straight line."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 4,
+    "bank": "ssc_2025",
+    "source_bn": "দিনাজপুর বোর্ড ২০২৪ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dinajpur Board 2024 · Higher Mathematics (126)",
+    "question_bn": "কোন ত্রিভুজের লম্ববিন্দু ত্রিভুজের বাইরে অবস্থিত?",
+    "question_en": "In which triangle does the orthocentre lie outside the triangle?",
+    "options_bn": [
+      "ক) স্থূলকোণী ত্রিভুজ",
+      "খ) সমকোণী ত্রিভুজ",
+      "গ) সূক্ষ্মকোণী ত্রিভুজ",
+      "ঘ) সমবাহু ত্রিভুজ"
+    ],
+    "options_en": [
+      "A) Obtuse triangle",
+      "B) Right triangle",
+      "C) Acute triangle",
+      "D) Equilateral triangle"
+    ],
+    "answer_bn": "ক) স্থূলকোণী ত্রিভুজ",
+    "answer_en": "A) Obtuse triangle",
+    "solution_bn": [
+      "স্থূলকোণী ত্রিভুজের উচ্চতারা বাইরে মিলিত হয় ⟹ লম্ববিন্দু ত্রিভুজের বাইরে।",
+      "সমকোণী ত্রিভুজে লম্ববিন্দু শীর্ষবিন্দুতে; সূক্ষ্মকোণীতে ভিতরে।",
+      "∴ উত্তর: স্থূলকোণী ত্রিভুজ।"
+    ],
+    "solution_en": [
+      "In an obtuse triangle the altitudes meet outside ⟹ the orthocentre is outside.",
+      "In a right triangle it is at the right-angle vertex; in an acute triangle it is inside.",
+      "∴ answer: obtuse triangle."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 4,
+    "bank": "ssc_2025",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৩ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Chattogram Board 2023 · Higher Mathematics (126)",
+    "question_bn": "△PQR-এর মধ্যমাত্রয় পরস্পরকে O বিন্দুতে ছেদ করলে O বিন্দুকে বলা হয়—",
+    "question_en": "The three medians of △PQR meet at O. O is called the—",
+    "options_bn": [
+      "ক) লম্ববিন্দু",
+      "খ) পরিকেন্দ্র",
+      "গ) ভরকেন্দ্র",
+      "ঘ) শীর্ষবিন্দু"
+    ],
+    "options_en": [
+      "A) orthocentre",
+      "B) circumcentre",
+      "C) centroid",
+      "D) vertex"
+    ],
+    "answer_bn": "গ) ভরকেন্দ্র",
+    "answer_en": "C) centroid",
+    "solution_bn": [
+      "মধ্যমাত্রয়ের ছেদবিন্দুর নাম ভরকেন্দ্র (centroid)।",
+      "এবং ভরকেন্দ্র মধ্যমাকে 2 : 1 অনুপাতে ভাগ করে।"
+    ],
+    "solution_en": [
+      "The point where the medians meet is the centroid.",
+      "It divides each median in the ratio 2 : 1."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 4,
+    "bank": "ssc_2025",
+    "source_bn": "যশোর বোর্ড ২০২৩ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Jashore Board 2023 · Higher Mathematics (126)",
+    "question_bn": "চিত্রে AD, BE ও CF তিনটি মধ্যমা। DO : OA = কত?",
+    "question_en": "In the figure AD, BE, CF are medians. Find DO : OA.",
+    "options_bn": [
+      "ক) 1 : 2",
+      "খ) 1 : 3",
+      "গ) 2 : 1",
+      "ঘ) 3 : 1"
+    ],
+    "options_en": [
+      "A) 1 : 2",
+      "B) 1 : 3",
+      "C) 2 : 1",
+      "D) 3 : 1"
+    ],
+    "answer_bn": "ক) 1 : 2",
+    "answer_en": "A) 1 : 2",
+    "solution_bn": [
+      "ভরকেন্দ্র O মধ্যমা AD-কে শীর্ষ থেকে 2 : 1 অনুপাতে ভাগ করে।",
+      "⟹ OA : OD = 2 : 1 ⟹ DO : OA = 1 : 2।"
+    ],
+    "solution_en": [
+      "The centroid O divides the median AD in the ratio 2 : 1 from the vertex.",
+      "⟹ OA : OD = 2 : 1 ⟹ DO : OA = 1 : 2."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 5,
+    "bank": "ssc_2025",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Chattogram Board 2025 · Higher Mathematics (126)",
+    "question_bn": "x² + 8x + 9 = 0 সমীকরণটির নিশ্চায়ক কত?",
+    "question_en": "Find the discriminant of x² + 8x + 9 = 0.",
+    "options_bn": [
+      "ক) 7",
+      "খ) 28",
+      "গ) √28",
+      "ঘ) 49"
+    ],
+    "options_en": [
+      "A) 7",
+      "B) 28",
+      "C) √28",
+      "D) 49"
+    ],
+    "answer_bn": "খ) 28",
+    "answer_en": "B) 28",
+    "solution_bn": [
+      "a = 1, b = 8, c = 9।",
+      "D = 64 − 4·1·9 = 64 − 36 = 28।"
+    ],
+    "solution_en": [
+      "a = 1, b = 8, c = 9.",
+      "D = 64 − 4·1·9 = 64 − 36 = 28."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 5,
+    "bank": "ssc_2025",
+    "source_bn": "বরিশাল বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Barishal Board 2025 · Higher Mathematics (126)",
+    "question_bn": "40 − 13x + x² = 0 সমীকরণের নির্ণায়ক কত?",
+    "question_en": "Find the discriminant of 40 − 13x + x² = 0.",
+    "options_bn": [
+      "ক) 3",
+      "খ) 5",
+      "গ) 8",
+      "ঘ) 9"
+    ],
+    "options_en": [
+      "A) 3",
+      "B) 5",
+      "C) 8",
+      "D) 9"
+    ],
+    "answer_bn": "ঘ) 9",
+    "answer_en": "D) 9",
+    "solution_bn": [
+      "লিখি x² − 13x + 40 = 0 ⟹ a = 1, b = −13, c = 40।",
+      "D = 169 − 160 = 9।"
+    ],
+    "solution_en": [
+      "Rewrite as x² − 13x + 40 = 0 ⟹ a = 1, b = −13, c = 40.",
+      "D = 169 − 160 = 9."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 5,
+    "bank": "ssc_2025",
+    "source_bn": "সিলেট বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Sylhet Board 2025 · Higher Mathematics (126)",
+    "question_bn": "3 − 6x − x² = 0 সমীকরণের সমাধান কোনটি?",
+    "question_en": "What are the solutions of 3 − 6x − x² = 0?",
+    "options_bn": [
+      "ক) 3 ± 3√2",
+      "খ) 3 ± 2√3",
+      "গ) −(3 ± 2√3)",
+      "ঘ) −(3 ± 3√2)"
+    ],
+    "options_en": [
+      "A) 3 ± 3√2",
+      "B) 3 ± 2√3",
+      "C) −(3 ± 2√3)",
+      "D) −(3 ± 3√2)"
+    ],
+    "answer_bn": "গ) −(3 ± 2√3)",
+    "answer_en": "C) −(3 ± 2√3)",
+    "solution_bn": [
+      "লিখি x² + 6x − 3 = 0 ⟹ x = [−6 ± √(36 + 12)]/2।",
+      "= [−6 ± √48]/2 = [−6 ± 4√3]/2 = −3 ± 2√3 = −(3 ∓ 2√3)।",
+      "∴ সমাধান −(3 ± 2√3)।"
+    ],
+    "solution_en": [
+      "Rewrite as x² + 6x − 3 = 0 ⟹ x = [−6 ± √(36 + 12)]/2.",
+      "= [−6 ± √48]/2 = [−6 ± 4√3]/2 = −3 ± 2√3 = −(3 ∓ 2√3).",
+      "∴ the solutions are −(3 ± 2√3)."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 6,
+    "bank": "ssc_2025",
+    "source_bn": "রাজশাহী বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Rajshahi Board 2025 · Higher Mathematics (126)",
+    "question_bn": "a(x + b) < c এবং a > 0 হলে নিচের কোনটি সঠিক?",
+    "question_en": "If a(x + b) < c with a > 0, which is correct?",
+    "options_bn": [
+      "ক) x > c/a + b",
+      "খ) x < c/a − b",
+      "গ) x < c/a + b",
+      "ঘ) x > c/a − b"
+    ],
+    "options_en": [
+      "A) x > c/a + b",
+      "B) x < c/a − b",
+      "C) x < c/a + b",
+      "D) x > c/a − b"
+    ],
+    "answer_bn": "খ) x < c/a − b",
+    "answer_en": "B) x < c/a − b",
+    "solution_bn": [
+      "a > 0 বলে উভয় পক্ষকে a দিয়ে ভাগ করলে অসমতার দিক বদলায় না।",
+      "x + b < c/a ⟹ x < c/a − b।"
+    ],
+    "solution_en": [
+      "Since a > 0, dividing by a does not flip the inequality.",
+      "x + b < c/a ⟹ x < c/a − b."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 6,
+    "bank": "ssc_2025",
+    "source_bn": "কুমিল্লা বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Cumilla Board 2025 · Higher Mathematics (126)",
+    "question_bn": "−2(x − 3) < 4 হলে নিচের কোনটি সঠিক?",
+    "question_en": "If −2(x − 3) < 4, which is correct?",
+    "options_bn": [
+      "ক) x > 1",
+      "খ) x > −2",
+      "গ) x < 5",
+      "ঘ) x < 1"
+    ],
+    "options_en": [
+      "A) x > 1",
+      "B) x > −2",
+      "C) x < 5",
+      "D) x < 1"
+    ],
+    "answer_bn": "ক) x > 1",
+    "answer_en": "A) x > 1",
+    "solution_bn": [
+      "উভয় পক্ষকে −2 দিয়ে ভাগ করলে অসমতার চিহ্ন উল্টে যায়।",
+      "x − 3 > −2 ⟹ x > 1।"
+    ],
+    "solution_en": [
+      "Dividing both sides by −2 flips the inequality sign.",
+      "x − 3 > −2 ⟹ x > 1."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 6,
+    "bank": "ssc_2025",
+    "source_bn": "যশোর বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Jashore Board 2025 · Higher Mathematics (126)",
+    "question_bn": "x ≤ x/2 + 3 এর সমাধান কোনটি?",
+    "question_en": "Solve x ≤ x/2 + 3.",
+    "options_bn": [
+      "ক) x ≤ 6",
+      "খ) x ≥ 6",
+      "গ) x ≤ 12",
+      "ঘ) x ≥ 12"
+    ],
+    "options_en": [
+      "A) x ≤ 6",
+      "B) x ≥ 6",
+      "C) x ≤ 12",
+      "D) x ≥ 12"
+    ],
+    "answer_bn": "ক) x ≤ 6",
+    "answer_en": "A) x ≤ 6",
+    "solution_bn": [
+      "x − x/2 ≤ 3 ⟹ x/2 ≤ 3।",
+      "⟹ x ≤ 6।"
+    ],
+    "solution_en": [
+      "x − x/2 ≤ 3 ⟹ x/2 ≤ 3.",
+      "⟹ x ≤ 6."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 6,
+    "bank": "ssc_2025",
+    "source_bn": "দিনাজপুর বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dinajpur Board 2025 · Higher Mathematics (126)",
+    "question_bn": "x ≤ 4 − x/3 অসমতাটির সমাধান সেট কোনটি?",
+    "question_en": "Find the solution set of x ≤ 4 − x/3.",
+    "options_bn": [
+      "ক) {x ∈ R : x > 3}",
+      "খ) {x ∈ R : x < 3}",
+      "গ) {x ∈ R : x ≤ 3}",
+      "ঘ) {x ∈ R : x ≥ 3}"
+    ],
+    "options_en": [
+      "A) {x ∈ R : x > 3}",
+      "B) {x ∈ R : x < 3}",
+      "C) {x ∈ R : x ≤ 3}",
+      "D) {x ∈ R : x ≥ 3}"
+    ],
+    "answer_bn": "গ) {x ∈ R : x ≤ 3}",
+    "answer_en": "C) {x ∈ R : x ≤ 3}",
+    "solution_bn": [
+      "x + x/3 ≤ 4 ⟹ 4x/3 ≤ 4।",
+      "⟹ x ≤ 3 ⟹ সমাধান সেট {x : x ≤ 3}।"
+    ],
+    "solution_en": [
+      "x + x/3 ≤ 4 ⟹ 4x/3 ≤ 4.",
+      "⟹ x ≤ 3 ⟹ solution set {x : x ≤ 3}."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 7,
+    "bank": "ssc_2025",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Chattogram Board 2025 · Higher Mathematics (126)",
+    "question_bn": "0.3 + 0.03 + 0.003 + … ধারাটির অসীমতক সমষ্টি কত?",
+    "question_en": "Find the sum to infinity of 0.3 + 0.03 + 0.003 + …",
+    "options_bn": [
+      "ক) 1/33",
+      "খ) 2/33",
+      "গ) 2/3",
+      "ঘ) 1/3"
+    ],
+    "options_en": [
+      "A) 1/33",
+      "B) 2/33",
+      "C) 2/3",
+      "D) 1/3"
+    ],
+    "answer_bn": "ঘ) 1/3",
+    "answer_en": "D) 1/3",
+    "solution_bn": [
+      "a = 0.3 = 3/10, r = 1/10, |r| < 1।",
+      "S∞ = a/(1 − r) = (3/10)/(9/10) = 1/3।"
+    ],
+    "solution_en": [
+      "a = 0.3 = 3/10, r = 1/10, |r| < 1.",
+      "S∞ = a/(1 − r) = (3/10)/(9/10) = 1/3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 7,
+    "bank": "ssc_2025",
+    "source_bn": "দিনাজপুর বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dinajpur Board 2025 · Higher Mathematics (126)",
+    "question_bn": "1/5 + 1/5² + 1/5³ + … ধারার অসীমতক সমষ্টি কত?",
+    "question_en": "Find the sum to infinity of 1/5 + 1/5² + 1/5³ + …",
+    "options_bn": [
+      "ক) 1/6",
+      "খ) 1/5",
+      "গ) 1/4",
+      "ঘ) 3/5"
+    ],
+    "options_en": [
+      "A) 1/6",
+      "B) 1/5",
+      "C) 1/4",
+      "D) 3/5"
+    ],
+    "answer_bn": "গ) 1/4",
+    "answer_en": "C) 1/4",
+    "solution_bn": [
+      "a = 1/5, r = 1/5।",
+      "S∞ = (1/5)/(1 − 1/5) = (1/5)/(4/5) = 1/4।"
+    ],
+    "solution_en": [
+      "a = 1/5, r = 1/5.",
+      "S∞ = (1/5)/(1 − 1/5) = (1/5)/(4/5) = 1/4."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 7,
+    "bank": "ssc_2025",
+    "source_bn": "কুমিল্লা বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Cumilla Board 2025 · Higher Mathematics (126)",
+    "question_bn": "1 − 2/3 + 4/9 − … ধারাটির অসীমতক সমষ্টি কত?",
+    "question_en": "Find the sum to infinity of 1 − 2/3 + 4/9 − …",
+    "options_bn": [
+      "ক) 1/3",
+      "খ) 3/5",
+      "গ) 5/3",
+      "ঘ) 7/3"
+    ],
+    "options_en": [
+      "A) 1/3",
+      "B) 3/5",
+      "C) 5/3",
+      "D) 7/3"
+    ],
+    "answer_bn": "খ) 3/5",
+    "answer_en": "B) 3/5",
+    "solution_bn": [
+      "a = 1, r = −2/3, |r| = 2/3 < 1।",
+      "S∞ = a/(1 − r) = 1/(1 + 2/3) = 3/5।",
+      "নোট: প্রকাশিত উত্তর-কী-তে 7/3 দেওয়া আছে, যা ভুল; সঠিক মান 3/5।"
+    ],
+    "solution_en": [
+      "a = 1, r = −2/3, |r| = 2/3 < 1.",
+      "S∞ = a/(1 − r) = 1/(1 + 2/3) = 3/5.",
+      "Note: the published key says 7/3, which is wrong; the correct value is 3/5."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 7,
+    "bank": "ssc_2025",
+    "source_bn": "ময়মনসিংহ বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Mymensingh Board 2025 · Higher Mathematics (126)",
+    "question_bn": "1/4, 2/7, 1/4, 4/19, … অনুক্রমটির সাধারণ পদ কোনটি?",
+    "question_en": "Find the general term of the sequence 1/4, 2/7, 1/4, 4/19, …",
+    "options_bn": [
+      "ক) n/(n + 3)",
+      "খ) n/(2n + 2)",
+      "গ) n/(3n² + 1)",
+      "ঘ) n/(n² + 3)"
+    ],
+    "options_en": [
+      "A) n/(n + 3)",
+      "B) n/(2n + 2)",
+      "C) n/(3n² + 1)",
+      "D) n/(n² + 3)"
+    ],
+    "answer_bn": "ঘ) n/(n² + 3)",
+    "answer_en": "D) n/(n² + 3)",
+    "solution_bn": [
+      "n = 1: 1/(1 + 3) = 1/4 ✓; n = 2: 2/(4 + 3) = 2/7 ✓।",
+      "n = 3: 3/(9 + 3) = 1/4 ✓; n = 4: 4/(16 + 3) = 4/19 ✓।",
+      "∴ সাধারণ পদ n/(n² + 3)।"
+    ],
+    "solution_en": [
+      "n = 1: 1/(1 + 3) = 1/4 ✓; n = 2: 2/(4 + 3) = 2/7 ✓.",
+      "n = 3: 3/(9 + 3) = 1/4 ✓; n = 4: 4/(16 + 3) = 4/19 ✓.",
+      "∴ the general term is n/(n² + 3)."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "ssc_2025",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Chattogram Board 2025 · Higher Mathematics (126)",
+    "question_bn": "tan(−1500°) = কত?",
+    "question_en": "Find tan(−1500°).",
+    "options_bn": [
+      "ক) 1/√3",
+      "খ) −1/√3",
+      "গ) −√3",
+      "ঘ) √3"
+    ],
+    "options_en": [
+      "A) 1/√3",
+      "B) −1/√3",
+      "C) −√3",
+      "D) √3"
+    ],
+    "answer_bn": "গ) −√3",
+    "answer_en": "C) −√3",
+    "solution_bn": [
+      "−1500° + 4×360° = −60°; tan-এর পর্যায় 180°।",
+      "tan(−1500°) = tan(−60°) = −tan 60° = −√3।"
+    ],
+    "solution_en": [
+      "−1500° + 4×360° = −60°; tan has period 180°.",
+      "tan(−1500°) = tan(−60°) = −tan 60° = −√3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "ssc_2025",
+    "source_bn": "রাজশাহী বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Rajshahi Board 2025 · Higher Mathematics (126)",
+    "question_bn": "−1665° কোণটি কোন চতুর্ভাগে অবস্থান করে?",
+    "question_en": "In which quadrant does the angle −1665° lie?",
+    "options_bn": [
+      "ক) প্রথম",
+      "খ) দ্বিতীয়",
+      "গ) তৃতীয়",
+      "ঘ) চতুর্থ"
+    ],
+    "options_en": [
+      "A) First",
+      "B) Second",
+      "C) Third",
+      "D) Fourth"
+    ],
+    "answer_bn": "খ) দ্বিতীয়",
+    "answer_en": "B) Second",
+    "solution_bn": [
+      "−1665° + 5×360° = 135°।",
+      "135° দ্বিতীয় চতুর্ভাগে (90° < 135° < 180°)।",
+      "∴ দ্বিতীয় চতুর্ভাগ।"
+    ],
+    "solution_en": [
+      "−1665° + 5×360° = 135°.",
+      "135° lies in the second quadrant (90° < 135° < 180°).",
+      "∴ second quadrant."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "ssc_2025",
+    "source_bn": "সিলেট বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Sylhet Board 2025 · Higher Mathematics (126)",
+    "question_bn": "cosθ = −√3/2 এবং π < θ < 3π/2 হলে cotθ এর মান কত?",
+    "question_en": "If cosθ = −√3/2 and π < θ < 3π/2, find cotθ.",
+    "options_bn": [
+      "ক) √3",
+      "খ) 1/√3",
+      "গ) −1/√3",
+      "ঘ) −√3"
+    ],
+    "options_en": [
+      "A) √3",
+      "B) 1/√3",
+      "C) −1/√3",
+      "D) −√3"
+    ],
+    "answer_bn": "ক) √3",
+    "answer_en": "A) √3",
+    "solution_bn": [
+      "θ তৃতীয় চতুর্ভাগে ⟹ sinθ < 0; cosθ = −√3/2 ⟹ θ = 7π/6।",
+      "sinθ = −1/2 ⟹ cotθ = cosθ/sinθ = (−√3/2)/(−1/2) = √3।"
+    ],
+    "solution_en": [
+      "θ lies in the third quadrant ⟹ sinθ < 0; cosθ = −√3/2 ⟹ θ = 7π/6.",
+      "sinθ = −1/2 ⟹ cotθ = cosθ/sinθ = (−√3/2)/(−1/2) = √3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 8,
+    "bank": "ssc_2025",
+    "source_bn": "ময়মনসিংহ বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Mymensingh Board 2025 · Higher Mathematics (126)",
+    "question_bn": "sinθ = −3/5 এবং π/2 < θ < 3π/2 হলে tanθ এর মান কত?",
+    "question_en": "If sinθ = −3/5 and π/2 < θ < 3π/2, find tanθ.",
+    "options_bn": [
+      "ক) 4/3",
+      "খ) 3/4",
+      "গ) −3/4",
+      "ঘ) −4/3"
+    ],
+    "options_en": [
+      "A) 4/3",
+      "B) 3/4",
+      "C) −3/4",
+      "D) −4/3"
+    ],
+    "answer_bn": "খ) 3/4",
+    "answer_en": "B) 3/4",
+    "solution_bn": [
+      "sinθ ঋণাত্মক এবং θ ∈ (π/2, 3π/2) ⟹ θ তৃতীয় চতুর্ভাগে, cosθ < 0।",
+      "cosθ = −√(1 − 9/25) = −4/5।",
+      "tanθ = sinθ/cosθ = (−3/5)/(−4/5) = 3/4।"
+    ],
+    "solution_en": [
+      "sinθ < 0 with θ ∈ (π/2, 3π/2) ⟹ θ is in the third quadrant, cosθ < 0.",
+      "cosθ = −√(1 − 9/25) = −4/5.",
+      "tanθ = sinθ/cosθ = (−3/5)/(−4/5) = 3/4."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "bank": "ssc_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics (126)",
+    "question_bn": "25³ˣ = 125⁵ʸ হলে x/y এর মান কত?",
+    "question_en": "If 25³ˣ = 125⁵ʸ, find x/y.",
+    "options_bn": [
+      "ক) 2/5",
+      "খ) 3/5",
+      "গ) 5/3",
+      "ঘ) 5/2"
+    ],
+    "options_en": [
+      "A) 2/5",
+      "B) 3/5",
+      "C) 5/3",
+      "D) 5/2"
+    ],
+    "answer_bn": "ঘ) 5/2",
+    "answer_en": "D) 5/2",
+    "solution_bn": [
+      "25 = 5², 125 = 5³ ⟹ 5^(6x) = 5^(15y)।",
+      "6x = 15y ⟹ x/y = 15/6 = 5/2।"
+    ],
+    "solution_en": [
+      "25 = 5², 125 = 5³ ⟹ 5^(6x) = 5^(15y).",
+      "6x = 15y ⟹ x/y = 15/6 = 5/2."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "bank": "ssc_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics (126)",
+    "question_bn": "f(x) = 1 − 3ˣ হলে f এর রেঞ্জ কত?",
+    "question_en": "If f(x) = 1 − 3ˣ, find the range of f.",
+    "options_bn": [
+      "ক) (−∞, 1)",
+      "খ) (−∞, 1]",
+      "গ) (1, ∞)",
+      "ঘ) (−∞, 0)"
+    ],
+    "options_en": [
+      "A) (−∞, 1)",
+      "B) (−∞, 1]",
+      "C) (1, ∞)",
+      "D) (−∞, 0)"
+    ],
+    "answer_bn": "ক) (−∞, 1)",
+    "answer_en": "A) (−∞, 1)",
+    "solution_bn": [
+      "3ˣ > 0 সব x-এর জন্য ⟹ 1 − 3ˣ < 1।",
+      "x → −∞ হলে 3ˣ → 0, তাই f → 1 (কিন্তু 1 কখনো হয় না)।",
+      "x → ∞ হলে f → −∞ ⟹ রেঞ্জ = (−∞, 1)।"
+    ],
+    "solution_en": [
+      "3ˣ > 0 for every x ⟹ 1 − 3ˣ < 1.",
+      "As x → −∞, 3ˣ → 0 so f → 1 (never equal to 1).",
+      "As x → ∞, f → −∞ ⟹ range = (−∞, 1)."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "bank": "ssc_2025",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Chattogram Board 2025 · Higher Mathematics (126)",
+    "question_bn": "log₄ 32 × log₂₇ 9 = কত?",
+    "question_en": "Find log₄ 32 × log₂₇ 9.",
+    "options_bn": [
+      "ক) 3/5",
+      "খ) 5/3",
+      "গ) 10",
+      "ঘ) 10/3"
+    ],
+    "options_en": [
+      "A) 3/5",
+      "B) 5/3",
+      "C) 10",
+      "D) 10/3"
+    ],
+    "answer_bn": "খ) 5/3",
+    "answer_en": "B) 5/3",
+    "solution_bn": [
+      "log₄32 = log₂32 / log₂4 = 5/2।",
+      "log₂₇9 = log₃9 / log₃27 = 2/3।",
+      "গুণফল = (5/2)(2/3) = 5/3।"
+    ],
+    "solution_en": [
+      "log₄32 = log₂32 / log₂4 = 5/2.",
+      "log₂₇9 = log₃9 / log₃27 = 2/3.",
+      "Product = (5/2)(2/3) = 5/3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 9,
+    "bank": "ssc_2025",
+    "source_bn": "রাজশাহী বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Rajshahi Board 2025 · Higher Mathematics (126)",
+    "question_bn": "9²ˣ = 3⁵ˣ⁻² হলে 4ˣ এর মান কত?",
+    "question_en": "If 9²ˣ = 3⁵ˣ⁻², find 4ˣ.",
+    "options_bn": [
+      "ক) 16",
+      "খ) 8",
+      "গ) 4",
+      "ঘ) 1"
+    ],
+    "options_en": [
+      "A) 16",
+      "B) 8",
+      "C) 4",
+      "D) 1"
+    ],
+    "answer_bn": "ক) 16",
+    "answer_en": "A) 16",
+    "solution_bn": [
+      "9²ˣ = 3^(4x) ⟹ 3^(4x) = 3^(5x − 2)।",
+      "4x = 5x − 2 ⟹ x = 2।",
+      "∴ 4ˣ = 4² = 16।"
+    ],
+    "solution_en": [
+      "9²ˣ = 3^(4x) ⟹ 3^(4x) = 3^(5x − 2).",
+      "4x = 5x − 2 ⟹ x = 2.",
+      "∴ 4ˣ = 4² = 16."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 10,
+    "bank": "ssc_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics (126)",
+    "question_bn": "(x² − 4x + 4)² এর বিস্তৃতিতে পদসংখ্যা কত?",
+    "question_en": "How many terms are there in the expansion of (x² − 4x + 4)²?",
+    "options_bn": [
+      "ক) 2",
+      "খ) 3",
+      "গ) 4",
+      "ঘ) 5"
+    ],
+    "options_en": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5"
+    ],
+    "answer_bn": "ঘ) 5",
+    "answer_en": "D) 5",
+    "solution_bn": [
+      "x² − 4x + 4 = (x − 2)² ⟹ (x² − 4x + 4)² = (x − 2)⁴।",
+      "(x − 2)⁴ = x⁴ − 8x³ + 24x² − 32x + 16 — পাঁচটি পদ।",
+      "∴ পদসংখ্যা = 4 + 1 = 5।"
+    ],
+    "solution_en": [
+      "x² − 4x + 4 = (x − 2)² ⟹ (x² − 4x + 4)² = (x − 2)⁴.",
+      "(x − 2)⁴ = x⁴ − 8x³ + 24x² − 32x + 16 — five terms.",
+      "∴ number of terms = 4 + 1 = 5."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 10,
+    "bank": "ssc_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics (126)",
+    "question_bn": "(x − k/3)⁴ এর বিস্তৃতিতে x³ এর সহগ −12 হলে k এর মান কত?",
+    "question_en": "If the coefficient of x³ in (x − k/3)⁴ is −12, find k.",
+    "options_bn": [
+      "ক) −36",
+      "খ) −9",
+      "গ) 9",
+      "ঘ) 36"
+    ],
+    "options_en": [
+      "A) −36",
+      "B) −9",
+      "C) 9",
+      "D) 36"
+    ],
+    "answer_bn": "গ) 9",
+    "answer_en": "C) 9",
+    "solution_bn": [
+      "সাধারণ পদ C(4, r) x^(4−r) (−k/3)^r; x³-এর জন্য r = 1।",
+      "সহগ = C(4, 1)(−k/3) = −4k/3 = −12।",
+      "⟹ k = 9।"
+    ],
+    "solution_en": [
+      "General term C(4, r) x^(4−r) (−k/3)^r; for x³ take r = 1.",
+      "Coefficient = C(4, 1)(−k/3) = −4k/3 = −12.",
+      "⟹ k = 9."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 10,
+    "bank": "ssc_2025",
+    "source_bn": "কুমিল্লা বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Cumilla Board 2025 · Higher Mathematics (126)",
+    "question_bn": "(1 − 2x + x²)³ এর বিস্তৃতিতে x³ এর সহগ কত?",
+    "question_en": "Find the coefficient of x³ in (1 − 2x + x²)³.",
+    "options_bn": [
+      "ক) −20",
+      "খ) −15",
+      "গ) 15",
+      "ঘ) 20"
+    ],
+    "options_en": [
+      "A) −20",
+      "B) −15",
+      "C) 15",
+      "D) 20"
+    ],
+    "answer_bn": "ক) −20",
+    "answer_en": "A) −20",
+    "solution_bn": [
+      "1 − 2x + x² = (1 − x)² ⟹ (1 − 2x + x²)³ = (1 − x)⁶।",
+      "x³ এর সহগ = C(6, 3)(−1)³ = 20 × (−1) = −20।"
+    ],
+    "solution_en": [
+      "1 − 2x + x² = (1 − x)² ⟹ (1 − 2x + x²)³ = (1 − x)⁶.",
+      "Coefficient of x³ = C(6, 3)(−1)³ = 20 × (−1) = −20."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 10,
+    "bank": "ssc_2025",
+    "source_bn": "সিলেট বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Sylhet Board 2025 · Higher Mathematics (126)",
+    "question_bn": "(x² − p/x)⁶ এর বিস্তৃতিতে মধ্যপদটি −540x³ হলে p-এর মান কত?",
+    "question_en": "If the middle term of (x² − p/x)⁶ is −540x³, find p.",
+    "options_bn": [
+      "ক) −27",
+      "খ) −3",
+      "গ) 3",
+      "ঘ) 27"
+    ],
+    "options_en": [
+      "A) −27",
+      "B) −3",
+      "C) 3",
+      "D) 27"
+    ],
+    "answer_bn": "গ) 3",
+    "answer_en": "C) 3",
+    "solution_bn": [
+      "মধ্যপদ = চতুর্থ পদ (r = 3): C(6, 3)(x²)³(−p/x)³।",
+      "= 20 · x⁶ · (−p³/x³) = −20p³x³।",
+      "−20p³ = −540 ⟹ p³ = 27 ⟹ p = 3।"
+    ],
+    "solution_en": [
+      "Middle term = 4th term (r = 3): C(6, 3)(x²)³(−p/x)³.",
+      "= 20 · x⁶ · (−p³/x³) = −20p³x³.",
+      "−20p³ = −540 ⟹ p³ = 27 ⟹ p = 3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "ssc_2025",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Chattogram Board 2025 · Higher Mathematics (126)",
+    "question_bn": "12x + 87y + 1 = 0 সরলরেখার ঢাল কত?",
+    "question_en": "Find the slope of the line 12x + 87y + 1 = 0.",
+    "options_bn": [
+      "ক) −12/87",
+      "খ) 12/87",
+      "গ) 1/87",
+      "ঘ) 1/12"
+    ],
+    "options_en": [
+      "A) −12/87",
+      "B) 12/87",
+      "C) 1/87",
+      "D) 1/12"
+    ],
+    "answer_bn": "ক) −12/87",
+    "answer_en": "A) −12/87",
+    "solution_bn": [
+      "y = −(12/87)x − 1/87 ⟹ ঢাল = −12/87।",
+      "সূত্র: ax + by + c = 0 রেখার ঢাল = −a/b।"
+    ],
+    "solution_en": [
+      "y = −(12/87)x − 1/87 ⟹ slope = −12/87.",
+      "Formula: for ax + by + c = 0 the slope is −a/b."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "ssc_2025",
+    "source_bn": "রাজশাহী বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Rajshahi Board 2025 · Higher Mathematics (126)",
+    "question_bn": "B(12, 2) ও C(14, t) বিন্দুদ্বয়ের সংযোগকারী রেখার ঢাল 3 হলে t এর মান কত?",
+    "question_en": "The slope of the line through B(12, 2) and C(14, t) is 3. Find t.",
+    "options_bn": [
+      "ক) 6",
+      "খ) 7",
+      "গ) 8",
+      "ঘ) 9"
+    ],
+    "options_en": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9"
+    ],
+    "answer_bn": "গ) 8",
+    "answer_en": "C) 8",
+    "solution_bn": [
+      "ঢাল = (t − 2)/(14 − 12) = 3।",
+      "(t − 2)/2 = 3 ⟹ t − 2 = 6 ⟹ t = 8।"
+    ],
+    "solution_en": [
+      "Slope = (t − 2)/(14 − 12) = 3.",
+      "(t − 2)/2 = 3 ⟹ t − 2 = 6 ⟹ t = 8."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "ssc_2025",
+    "source_bn": "বরিশাল বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Barishal Board 2025 · Higher Mathematics (126)",
+    "question_bn": "5x + 3y = 20 রেখাটি x-অক্ষকে যে বিন্দুতে ছেদ করে তার স্থানাঙ্ক কত?",
+    "question_en": "Where does the line 5x + 3y = 20 cut the x-axis?",
+    "options_bn": [
+      "ক) (0, 4)",
+      "খ) (0, 20/3)",
+      "গ) (4, 0)",
+      "ঘ) (20/3, 0)"
+    ],
+    "options_en": [
+      "A) (0, 4)",
+      "B) (0, 20/3)",
+      "C) (4, 0)",
+      "D) (20/3, 0)"
+    ],
+    "answer_bn": "গ) (4, 0)",
+    "answer_en": "C) (4, 0)",
+    "solution_bn": [
+      "x-অক্ষে y = 0 বসাই ⟹ 5x = 20 ⟹ x = 4।",
+      "∴ ছেদবিন্দু (4, 0)।"
+    ],
+    "solution_en": [
+      "On the x-axis y = 0 ⟹ 5x = 20 ⟹ x = 4.",
+      "∴ the point is (4, 0)."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 11,
+    "bank": "ssc_2025",
+    "source_bn": "সিলেট বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Sylhet Board 2025 · Higher Mathematics (126)",
+    "question_bn": "3x − 2y + 2 = 0 ও 5x + ky − 3 = 0 রেখাদ্বয় সমান্তরাল হলে k এর মান কত?",
+    "question_en": "If 3x − 2y + 2 = 0 and 5x + ky − 3 = 0 are parallel, find k.",
+    "options_bn": [
+      "ক) 10/3",
+      "খ) 3/10",
+      "গ) −3/10",
+      "ঘ) −10/3"
+    ],
+    "options_en": [
+      "A) 10/3",
+      "B) 3/10",
+      "C) −3/10",
+      "D) −10/3"
+    ],
+    "answer_bn": "ঘ) −10/3",
+    "answer_en": "D) −10/3",
+    "solution_bn": [
+      "প্রথম রেখার ঢাল = 3/2; দ্বিতীয় রেখার ঢাল = −5/k।",
+      "সমান্তরাল ⟹ 3/2 = −5/k ⟹ 3k = −10 ⟹ k = −10/3।"
+    ],
+    "solution_en": [
+      "Slope of the first line = 3/2; of the second = −5/k.",
+      "Parallel ⟹ 3/2 = −5/k ⟹ 3k = −10 ⟹ k = −10/3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 12,
+    "bank": "ssc_2025",
+    "source_bn": "কুমিল্লা বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Cumilla Board 2025 · Higher Mathematics (126)",
+    "question_bn": "AB⃗ + BA⃗ = কত?",
+    "question_en": "Find AB⃗ + BA⃗.",
+    "options_bn": [
+      "ক) 2AB⃗",
+      "খ) 2BA⃗",
+      "গ) 0",
+      "ঘ) 2"
+    ],
+    "options_en": [
+      "A) 2AB⃗",
+      "B) 2BA⃗",
+      "C) 0",
+      "D) 2"
+    ],
+    "answer_bn": "গ) 0",
+    "answer_en": "C) 0",
+    "solution_bn": [
+      "BA⃗ = −AB⃗ (বিপরীত ভেক্টর)।",
+      "∴ AB⃗ + BA⃗ = AB⃗ − AB⃗ = 0⃗।"
+    ],
+    "solution_en": [
+      "BA⃗ = −AB⃗ (opposite vector).",
+      "∴ AB⃗ + BA⃗ = AB⃗ − AB⃗ = 0⃗."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 12,
+    "bank": "ssc_2025",
+    "source_bn": "রাজশাহী বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Rajshahi Board 2025 · Higher Mathematics (126)",
+    "question_bn": "P ও Q বিন্দুর অবস্থান ভেক্টর যথাক্রমে (a − b) ও (a + b) হলে PQ⃗ = কত?",
+    "question_en": "The position vectors of P and Q are (a − b) and (a + b). Find PQ⃗.",
+    "options_bn": [
+      "ক) 2a",
+      "খ) a − b",
+      "গ) a + b",
+      "ঘ) 2b"
+    ],
+    "options_en": [
+      "A) 2a",
+      "B) a − b",
+      "C) a + b",
+      "D) 2b"
+    ],
+    "answer_bn": "ঘ) 2b",
+    "answer_en": "D) 2b",
+    "solution_bn": [
+      "PQ⃗ = Q-এর অবস্থান ভেক্টর − P-এর অবস্থান ভেক্টর।",
+      "= (a + b) − (a − b) = 2b।"
+    ],
+    "solution_en": [
+      "PQ⃗ = position vector of Q − position vector of P.",
+      "= (a + b) − (a − b) = 2b."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 12,
+    "bank": "ssc_2025",
+    "source_bn": "ময়মনসিংহ বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Mymensingh Board 2025 · Higher Mathematics (126)",
+    "question_bn": "P ও Q-এর অবস্থান ভেক্টর যথাক্রমে 6a − 8b ও 3a − 7b হলে PQ⃗ = কত?",
+    "question_en": "The position vectors of P and Q are 6a − 8b and 3a − 7b. Find PQ⃗.",
+    "options_bn": [
+      "ক) 9a − 15b",
+      "খ) 3a − b",
+      "গ) 9a − b",
+      "ঘ) −3a + b"
+    ],
+    "options_en": [
+      "A) 9a − 15b",
+      "B) 3a − b",
+      "C) 9a − b",
+      "D) −3a + b"
+    ],
+    "answer_bn": "ঘ) −3a + b",
+    "answer_en": "D) −3a + b",
+    "solution_bn": [
+      "PQ⃗ = (3a − 7b) − (6a − 8b)।",
+      "= 3a − 7b − 6a + 8b = −3a + b।"
+    ],
+    "solution_en": [
+      "PQ⃗ = (3a − 7b) − (6a − 8b).",
+      "= 3a − 7b − 6a + 8b = −3a + b."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 12,
+    "bank": "ssc_2025",
+    "source_bn": "যশোর বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Jashore Board 2025 · Higher Mathematics (126)",
+    "question_bn": "P-এর অবস্থান ভেক্টর 2a + 3b ও Q-এর 3a − 5b হলে PQ⃗ = কত?",
+    "question_en": "The position vectors of P and Q are 2a + 3b and 3a − 5b. Find PQ⃗.",
+    "options_bn": [
+      "ক) a − 8b",
+      "খ) 8b − a",
+      "গ) a + 8b",
+      "ঘ) a + b"
+    ],
+    "options_en": [
+      "A) a − 8b",
+      "B) 8b − a",
+      "C) a + 8b",
+      "D) a + b"
+    ],
+    "answer_bn": "ক) a − 8b",
+    "answer_en": "A) a − 8b",
+    "solution_bn": [
+      "PQ⃗ = (3a − 5b) − (2a + 3b)।",
+      "= a − 8b।"
+    ],
+    "solution_en": [
+      "PQ⃗ = (3a − 5b) − (2a + 3b).",
+      "= a − 8b."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 13,
+    "bank": "ssc_2025",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Chattogram Board 2025 · Higher Mathematics (126)",
+    "question_bn": "একটি সুষম চতুস্তলকের যেকোনো ধারের দৈর্ঘ্য 6 সে.মি.। এর পৃষ্ঠতলের ক্ষেত্রফল কত?",
+    "question_en": "A regular tetrahedron has edge 6 cm. Find its total surface area.",
+    "options_bn": [
+      "ক) √3 বর্গ সে.মি.",
+      "খ) 8√3 বর্গ সে.মি.",
+      "গ) 12√3 বর্গ সে.মি.",
+      "ঘ) 36√3 বর্গ সে.মি."
+    ],
+    "options_en": [
+      "A) √3 cm²",
+      "B) 8√3 cm²",
+      "C) 12√3 cm²",
+      "D) 36√3 cm²"
+    ],
+    "answer_bn": "ঘ) 36√3 বর্গ সে.মি.",
+    "answer_en": "D) 36√3 cm²",
+    "solution_bn": [
+      "সুষম চতুস্তলকের চারটি সমবাহু ত্রিভুজাকার তল।",
+      "প্রতিটি তলের ক্ষেত্রফল = (√3/4)a² = (√3/4)(36) = 9√3।",
+      "সমগ্র পৃষ্ঠতল = 4 × 9√3 = 36√3 বর্গ সে.মি.।"
+    ],
+    "solution_en": [
+      "A regular tetrahedron has four equilateral faces.",
+      "Area of one face = (√3/4)a² = (√3/4)(36) = 9√3.",
+      "Total surface = 4 × 9√3 = 36√3 cm²."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 13,
+    "bank": "ssc_2025",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Chattogram Board 2025 · Higher Mathematics (126)",
+    "question_bn": "একটি সমবৃত্তভূমিক কোণকের উচ্চতা 24 সে.মি. এবং আয়তন 512π ঘন সে.মি. হলে হেলানো উচ্চতা কত?",
+    "question_en": "A cone has height 24 cm and volume 512π cm³. Find its slant height.",
+    "options_bn": [
+      "ক) 25 সে.মি.",
+      "খ) 25.30 সে.মি.",
+      "গ) 30 সে.মি.",
+      "ঘ) 30.25 সে.মি."
+    ],
+    "options_en": [
+      "A) 25 cm",
+      "B) 25.30 cm",
+      "C) 30 cm",
+      "D) 30.25 cm"
+    ],
+    "answer_bn": "খ) 25.30 সে.মি.",
+    "answer_en": "B) 25.30 cm",
+    "solution_bn": [
+      "V = (1/3)πr²h ⟹ 512π = (1/3)πr²(24) = 8πr²।",
+      "r² = 64 ⟹ r = 8।",
+      "l = √(h² + r²) = √(576 + 64) = √640 ≈ 25.30 সে.মি.।"
+    ],
+    "solution_en": [
+      "V = (1/3)πr²h ⟹ 512π = (1/3)πr²(24) = 8πr².",
+      "r² = 64 ⟹ r = 8.",
+      "l = √(h² + r²) = √(576 + 64) = √640 ≈ 25.30 cm."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 13,
+    "bank": "ssc_2025",
+    "source_bn": "বরিশাল বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Barishal Board 2025 · Higher Mathematics (126)",
+    "question_bn": "একটি কোণকের উচ্চতা 15 সে.মি. এবং ভূমির ব্যাস 16 সে.মি. হলে বক্রতলের ক্ষেত্রফল কত?",
+    "question_en": "A cone has height 15 cm and base diameter 16 cm. Find its curved surface area.",
+    "options_bn": [
+      "ক) 120π বর্গ সে.মি.",
+      "খ) 136π বর্গ সে.মি.",
+      "গ) 240π বর্গ সে.মি.",
+      "ঘ) 272π বর্গ সে.মি."
+    ],
+    "options_en": [
+      "A) 120π cm²",
+      "B) 136π cm²",
+      "C) 240π cm²",
+      "D) 272π cm²"
+    ],
+    "answer_bn": "খ) 136π বর্গ সে.মি.",
+    "answer_en": "B) 136π cm²",
+    "solution_bn": [
+      "ব্যাসার্ধ r = 8; h = 15 ⟹ l = √(225 + 64) = 17।",
+      "বক্রতল = πrl = π(8)(17) = 136π বর্গ সে.মি.।"
+    ],
+    "solution_en": [
+      "Radius r = 8; h = 15 ⟹ l = √(225 + 64) = 17.",
+      "Curved surface = πrl = π(8)(17) = 136π cm²."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 13,
+    "bank": "ssc_2025",
+    "source_bn": "দিনাজপুর বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dinajpur Board 2025 · Higher Mathematics (126)",
+    "question_bn": "সমবৃত্তভূমিক ও সমান উচ্চতাবিশিষ্ট একটি অর্ধগোলক, একটি কোণক ও একটি সিলিন্ডারের আয়তনের অনুপাত কত?",
+    "question_en": "A hemisphere, a cone and a cylinder have the same base radius and height. Find the ratio of their volumes.",
+    "options_bn": [
+      "ক) 3 : 2 : 1",
+      "খ) 1 : 2 : 3",
+      "গ) 2 : 3 : 1",
+      "ঘ) 2 : 1 : 3"
+    ],
+    "options_en": [
+      "A) 3 : 2 : 1",
+      "B) 1 : 2 : 3",
+      "C) 2 : 3 : 1",
+      "D) 2 : 1 : 3"
+    ],
+    "answer_bn": "ঘ) 2 : 1 : 3",
+    "answer_en": "D) 2 : 1 : 3",
+    "solution_bn": [
+      "অর্ধগোলক = (2/3)πr³, কোণক = (1/3)πr³, সিলিন্ডার = πr³।",
+      "অনুপাত = (2/3) : (1/3) : 1 = 2 : 1 : 3।"
+    ],
+    "solution_en": [
+      "Hemisphere = (2/3)πr³, cone = (1/3)πr³, cylinder = πr³.",
+      "Ratio = (2/3) : (1/3) : 1 = 2 : 1 : 3."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 14,
+    "bank": "ssc_2025",
+    "source_bn": "ঢাকা বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Dhaka Board 2025 · Higher Mathematics (126)",
+    "question_bn": "একটি ছক্কা নিক্ষেপে 4 ওঠার সম্ভাবনা কত?",
+    "question_en": "Find the probability of getting a 4 in one throw of a die.",
+    "options_bn": [
+      "ক) 1/6",
+      "খ) 1/4",
+      "গ) 2/3",
+      "ঘ) 5/6"
+    ],
+    "options_en": [
+      "A) 1/6",
+      "B) 1/4",
+      "C) 2/3",
+      "D) 5/6"
+    ],
+    "answer_bn": "ক) 1/6",
+    "answer_en": "A) 1/6",
+    "solution_bn": [
+      "n(S) = 6, অনুকূল ফল 1টি (শুধু 4)।",
+      "P = 1/6।"
+    ],
+    "solution_en": [
+      "n(S) = 6 and only one favourable outcome (4).",
+      "P = 1/6."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 14,
+    "bank": "ssc_2025",
+    "source_bn": "চট্টগ্রাম বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Chattogram Board 2025 · Higher Mathematics (126)",
+    "question_bn": "90 থেকে 100 এর মধ্যে একটি সংখ্যা দৈবভাবে চয়ন করলে মৌলিক সংখ্যা পাওয়ার সম্ভাবনা কত?",
+    "question_en": "A number is chosen at random from 90 to 100. Find the probability that it is prime.",
+    "options_bn": [
+      "ক) 1/11",
+      "খ) 2/11",
+      "গ) 3/11",
+      "ঘ) 4/11"
+    ],
+    "options_en": [
+      "A) 1/11",
+      "B) 2/11",
+      "C) 3/11",
+      "D) 4/11"
+    ],
+    "answer_bn": "ক) 1/11",
+    "answer_en": "A) 1/11",
+    "solution_bn": [
+      "90, 91, …, 100 — মোট 11টি সংখ্যা।",
+      "এই পরিসরে একমাত্র মৌলিক সংখ্যা 97।",
+      "∴ P = 1/11।"
+    ],
+    "solution_en": [
+      "90, 91, …, 100 give 11 numbers.",
+      "The only prime in this range is 97.",
+      "∴ P = 1/11."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 14,
+    "bank": "ssc_2025",
+    "source_bn": "সিলেট বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Sylhet Board 2025 · Higher Mathematics (126)",
+    "question_bn": "একটি থলেতে 16টি আম, 20টি কলা ও 28টি কমলা আছে। দৈবভাবে একটি ফল নিলে সেটি কলা হওয়ার সম্ভাবনা কত?",
+    "question_en": "A bag has 16 mangoes, 20 bananas and 28 oranges. Find the probability that a fruit drawn at random is a banana.",
+    "options_bn": [
+      "ক) 1/4",
+      "খ) 5/16",
+      "গ) 7/16",
+      "ঘ) 11/16"
+    ],
+    "options_en": [
+      "A) 1/4",
+      "B) 5/16",
+      "C) 7/16",
+      "D) 11/16"
+    ],
+    "answer_bn": "খ) 5/16",
+    "answer_en": "B) 5/16",
+    "solution_bn": [
+      "মোট = 16 + 20 + 28 = 64।",
+      "P(কলা) = 20/64 = 5/16।"
+    ],
+    "solution_en": [
+      "Total = 16 + 20 + 28 = 64.",
+      "P(banana) = 20/64 = 5/16."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  },
+  {
+    "chapter": 14,
+    "bank": "ssc_2025",
+    "source_bn": "বরিশাল বোর্ড ২০২৫ · উচ্চতর গণিত (১২৬)",
+    "source_en": "Barishal Board 2025 · Higher Mathematics (126)",
+    "question_bn": "একটি নিরপেক্ষ মুদ্রা তিনবার নিক্ষেপে অনধিক 2H আসার সম্ভাবনা কত?",
+    "question_en": "A fair coin is tossed three times. Find the probability of at most 2 heads.",
+    "options_bn": [
+      "ক) 7/8",
+      "খ) 1/2",
+      "গ) 3/8",
+      "ঘ) 1/8"
+    ],
+    "options_en": [
+      "A) 7/8",
+      "B) 1/2",
+      "C) 3/8",
+      "D) 1/8"
+    ],
+    "answer_bn": "ক) 7/8",
+    "answer_en": "A) 7/8",
+    "solution_bn": [
+      "n(S) = 2³ = 8; 3H আসার অনুকূল ফল 1টি (HHH)।",
+      "P(অনধিক 2H) = 1 − P(3H) = 1 − 1/8 = 7/8।"
+    ],
+    "solution_en": [
+      "n(S) = 2³ = 8; only one outcome gives 3 heads (HHH).",
+      "P(at most 2 heads) = 1 − P(3 heads) = 1 − 1/8 = 7/8."
+    ],
+    "classification": "Verified SSC board MCQ (board/year from source page; answer recomputed)"
+  }
+]

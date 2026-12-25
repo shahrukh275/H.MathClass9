@@ -4,6 +4,9 @@ from . import ch01, ch02, ch03, ch04, ch05, ch06, ch07
 from . import ch08, ch09, ch10, ch11, ch12, ch13, ch14, ch15
 
 from .board import BOARD
+from .board_cq import BOARD_CQ
+from .board_2025 import BOARD_2025
+from .alt_methods import ALT
 from .figures import FIGURES
 
 CHAPTERS = [
@@ -16,4 +19,12 @@ CHAPTERS = [
 for _ch in CHAPTERS:
     _ch.setdefault("mcqs", [])
     _ch["mcqs"].extend(BOARD.get(_ch["num"], []))
+    _ch["mcqs"].extend(BOARD_2025.get(_ch["num"], []))
+    # Verified board CQs first, then the AI-authored practice CQs.
+    _ch["cqs"] = BOARD_CQ.get(_ch["num"], []) + _ch.get("cqs", [])
     _ch["figures"] = FIGURES.get(_ch["num"], [])
+
+# Attach alternative-method solutions (keyed by chapter, kind and index).
+for _ch in CHAPTERS:
+    for _kind, _idx, _alt in ALT.get(_ch["num"], []):
+        _ch[_kind][_idx]["alt"] = _alt

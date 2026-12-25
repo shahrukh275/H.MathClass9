@@ -533,10 +533,44 @@ def square_identity():
     f.text((1500, 570), "area = (a + b)²", 36, HEAD)
     return f.save("square_identity.png")
 
+
+def relation_semicircle():
+    """x^2 + y^2 = 64 with y >= 0: the vertical-line test on a relation."""
+    f = Fig()
+    f.title("Relation S: x^2 + y^2 = 64, y >= 0 (upper semicircle)")
+    ox, oy = 900, 1050
+    ux = uy = 62.0
+    for i in range(-10, 11):
+        f.line((ox + i * ux, oy), (ox + i * ux, oy - 10 * uy), BORDER, 2)
+    for i in range(0, 11):
+        f.line((ox - 10 * ux, oy - i * uy), (ox + 10 * ux, oy - i * uy), BORDER, 2)
+    f.line((ox - 10 * ux - 40, oy), (ox + 10 * ux + 40, oy), HEAD, 5)
+    f.line((ox, oy + 40), (ox, oy - 10 * uy - 40), HEAD, 5)
+    f.text((ox + 10 * ux + 70, oy + 30), "x", 40, HEAD)
+    f.text((ox + 40, oy - 10 * uy - 70), "y", 40, HEAD)
+    r = 8 * ux
+    f.arc((ox, oy), r, 180, 360, ROYAL, 6)
+    f.dot((ox - r, oy), 9, ROYAL)
+    f.dot((ox + r, oy), 9, ROYAL)
+    f.text((ox - r - 40, oy + 46), "(-8,0)", 28, INK, bold=False)
+    f.text((ox + r + 40, oy + 46), "(8,0)", 28, INK, bold=False)
+    f.text((ox - 120, oy - r - 20), "(0,8)", 28, INK, bold=False)
+    # vertical-line test at x = 3
+    f.line((ox + 3 * ux, oy + 60), (ox + 3 * ux, oy - math.sqrt(64 - 9) * uy - 30),
+           GREEN, 4, dash=16)
+    f.dot((ox + 3 * ux, oy - math.sqrt(64 - 9) * uy), 10, GREEN)
+    f.text((ox + 3 * ux + 190, oy - math.sqrt(64 - 9) * uy - 30),
+           "one point per x", 30, GREEN)
+    f.text((250, 200), "Domain = [-8, 8]", 40, HEAD)
+    f.text((250, 262), "Range = [0, 8]", 40, HEAD)
+    f.text((250, 324), "S is a function", 40, GREEN)
+    f.text((250, 386), "centre (0,0), radius 8", 32, INK, bold=False)
+    return f.save("relation_semicircle.png")
+
 if __name__ == "__main__":
     for fn in (right_triangle, exterior_angle, triangle_construction, angle_bisector,
                coordinate_line, unit_circle, sine_graph, solids, venn_sets,
                circle_theorems, quadratic_parabola, inequality_line, exp_log_graphs,
                pascal_triangle, vector_addition, probability_tree, series_convergence,
-               square_identity):
+               square_identity, relation_semicircle):
         print(fn.__name__, "->", fn())
