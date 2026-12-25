@@ -39,6 +39,10 @@ Order matters: `hm_figs.py` → `hm_run.py` → `hm_index.py` → the three QA s
 - Concept, formula and callout slides reveal paragraph by paragraph via `animate_paragraph_sequence`; keep new slide types animated if they contain a line-by-line body.
 - Noto Sans Bengali is installed via `fonts-beng`.
 
+## Known gaps
+- Chapter 6 (অসমতা) has no verified board CQ: the 2025 papers in `raw.json` contain none. Do not invent one.
+- Board coverage is 2025 only (plus 2023/24 items inside the RKP pages) and 19 Udvash bank MCQs from 2019-2025. 2015-2022 board papers are not in the repo yet.
+
 ## Non-negotiables
 - Never claim a question is a verified SSC board question unless it was actually fetched and checked. Practice MCQs/CQs are AI-authored and must stay unbadged.
 - When a published answer key disagrees with the mathematics, use the correct value and say so in the steps (two live examples: the Dhaka clock-angle item and the Cumilla infinite-series item).

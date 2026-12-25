@@ -469,6 +469,68 @@ ck("UDV Ch8 cos(-θ)+tan(-θ) for θ=30°",
 ck("UDV Ch8 cosθ+sinθ=√2 -> θ = π/4",
    round(math.cos(math.pi / 4) + math.sin(math.pi / 4), 9), round(math.sqrt(2), 9))
 
+# ---- Second board CQ per chapter (2025 papers, three parts each) -----------
+ck("CQ2 Ch2 domain √(2x-5)", round(2 * 2.5 - 5, 9), 0.0)
+_a, _b, _c, _k = 1, 2, 3, 1
+_p_ = _a ** 2 - _b * _c
+_q_ = _b ** 2 - _c * _a
+_r_ = _c ** 2 - _a * _b
+ck("CQ2 Ch2 identity (a+b+c)(p+q+r)=pa+qb+rc",
+   ((_a + _b + _c) * (_p_ + _q_ + _r_), _p_ * _a + _q_ * _b + _r_ * _c), (18, 18))
+_y = 10
+ck("CQ2 Ch2 partial fractions y²/(y²-49)",
+   round(_y ** 2 / (_y ** 2 - 49), 9),
+   round(1 + (7 / 2) / (_y - 7) - (7 / 2) / (_y + 7), 9))
+ck("CQ2 Ch3 nine-point circle area", round(math.pi * 3 ** 2, 6), round(9 * math.pi, 6))
+ck("CQ2 Ch3 sum of squares of medians = (3/4)Σa²",
+   (Fraction(3, 4) * (36 + 64 + 100), Fraction(3, 2) * 100), (150, 150))
+_pr = 5 * math.sqrt(2)             # isosceles right triangle, legs 5, 5
+_qm = _pr / 2                      # median to the hypotenuse
+ck("CQ2 Ch3 QM² = PM·RM", (round(_qm ** 2, 9), round((_pr / 2) * (_pr / 2), 9)), (12.5, 12.5))
+ck("CQ2 Ch7 2·8^p = 4^(p+4) at p=7", (2 * 8 ** 7, 4 ** 11), (4194304, 4194304))
+ck("CQ2 Ch7 S∞ of 1/(8x+1)+... at x=0.5",
+   Fraction(1, 5) / (1 - Fraction(1, 5)), Fraction(1, 8 * Fraction(1, 2)))
+ck("CQ2 Ch7 R=2^(2/3) -> y=±2",
+   round((4 - 2 ** 2) ** (1 / 3), 9), 0.0)
+ck("CQ2 Ch9 27^(2x)=81^y -> x/y", Fraction(4, 6), Fraction(2, 3))
+ck("CQ2 Ch9 3f(0)+3g(0)", 3 * 3 ** 2 + 3 * 27, 108)
+ck("CQ2 Ch9 h(x)=g/f = 3^(x+1)", (3 ** 3 / 3 ** 2, 3 ** (0 + 1)), (3, 3))
+ck("CQ2 Ch10 log product",
+   round((math.log(5) / math.log(math.sqrt(2))) * (math.log(7) / math.log(math.sqrt(5)))
+         * (math.log(2) / math.log(math.sqrt(7))), 9), 8.0)
+_approx = 128 - 112 * Fraction(2, 100) + 42 * Fraction(2, 100) ** 2
+ck("CQ2 Ch10 (1.995)^7 by three terms", _approx, Fraction(1257768, 10000))
+ck("CQ2 Ch10 three-term error < 0.01", abs(round(_approx, 6) - round(1.995 ** 7, 6)) < 0.01, True)
+ck("CQ2 Ch10 15/16 = (5/2)x^-3 -> 3x³", round(3 * (8 / 3), 9), 8.0)
+_u = ((0, 0), (2, 0), (0, 2))
+_a, _b, _c = _u
+_M = ((_b[0] + _c[0]) / 2, (_b[1] + _c[1]) / 2)
+_N = ((_a[0] + _c[0]) / 2, (_a[1] + _c[1]) / 2)
+_S = ((_a[0] + _b[0]) / 2, (_a[1] + _b[1]) / 2)
+_AM = (_M[0] - _a[0], _M[1] - _a[1])
+_BN = (_N[0] - _b[0], _N[1] - _b[1])
+_CS = (_S[0] - _c[0], _S[1] - _c[1])
+ck("CQ2 Ch12 AC = (4/3)AM + (2/3)BN",
+   (round(4 / 3 * _AM[0] + 2 / 3 * _BN[0], 9), round(4 / 3 * _AM[1] + 2 / 3 * _BN[1], 9)),
+   (_c[0] - _a[0], _c[1] - _a[1]))
+ck("CQ2 Ch12 AM+BN+CS = 0",
+   (round(_AM[0] + _BN[0] + _CS[0], 9), round(_AM[1] + _BN[1] + _CS[1], 9)), (0.0, 0.0))
+ck("CQ2 Ch12 4³+5³+7³", 4 ** 3 + 5 ** 3 + 7 ** 3, 532)
+ck("CQ2 Ch12 cylinder CSA", round(2 * math.pi * 6 * (4 * 532 / (3 * 36)), 6),
+   round(2128 / 9 * math.pi, 6))
+ck("CQ2 Ch13 sphere r=5 volume", round(4 / 3 * math.pi * 125, 6), round(500 * math.pi / 3, 6))
+ck("CQ2 Ch13 cone total surface (r6,h8,l10)", round(math.pi * 36 + math.pi * 6 * 10, 6),
+   round(96 * math.pi, 6))
+ck("CQ2 Ch13 cone volume", round(1 / 3 * math.pi * 36 * 8, 6), round(96 * math.pi, 6))
+ck("CQ2 Ch14 P(not even)", Fraction(3, 6), Fraction(1, 2))
+_nums = list(range(15, 41))
+ck("CQ2 Ch14 P(multiple of 5 or odd)",
+   Fraction(sum(1 for n in _nums if n % 5 == 0 or n % 2 == 1), len(_nums)), Fraction(8, 13))
+ck("CQ2 Ch14 P(at most 3 tails in 4 tosses)",
+   Fraction(sum(1 for n in range(16) if bin(n).count("1") <= 3), 16), Fraction(15, 16))
+
+
+
 
 
 

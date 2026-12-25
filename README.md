@@ -5,8 +5,8 @@ A complete, exam-oriented PowerPoint course for **NCTB Class 9–10 Higher Mathe
 ## What you get
 
 - **15 chapters × 2 editions = 30 chapter decks**, plus a **Master Index** per edition.
-- **1,900 chapter-deck slides** (1,902 with the two Master Index decks); **750 hidden solution slides** that only appear when a solution button is clicked.
-- **948 animation timelines**: every hidden solution reveals step by step, and concept, formula and examiner-alert slides are revealed line by line too.
+- **1,964 chapter-deck slides** (1,966 with the two Master Index decks); **798 hidden solution slides** that only appear when a solution button is clicked.
+- **996 animation timelines**: every hidden solution reveals step by step, and concept, formula and examiner-alert slides are revealed line by line too.
 - **Verified SSC board bank**
   - **71 board MCQs** — Dhaka 2025 (p.22) plus the 2025 papers of all nine general boards, and four 2023/2024 triangle-centre items. Every answer was recomputed.
   - **12 full board CQs + 2 board "part (ক)" items** from the 2025 papers, solved sub-question by sub-question (ক / খ / গ), each behind its own button.
@@ -14,6 +14,7 @@ A complete, exam-oriented PowerPoint course for **NCTB Class 9–10 Higher Mathe
 - **20 rendered diagrams** (Pillow), including an upper-semicircle vertical-line-test figure and a mathematician time line for Chapter 15.
 - **65 alternative-method solutions** on examples, in-text activities and exercises, **11 more on individual board-CQ sub-questions** (the conventional method stays the default; alternatives appear only behind their own button), and 10 fastest-method shortcuts.
 - **42 in-text কাজ ও নিজে কর tasks** — one section per chapter, each task with its own hidden, animated solution.
+- **22 verified board CQs** — nine 2025 boards, three parts each, with a second CQ added to chapters 2, 3, 7, 9, 10, 12, 13 and 14 (`content/board_cq_more.py`).
 - **Udvash SSC 2026 question bank ingested (first tranche)**: 19 board MCQs from the bank's chapters 7 and 8, board years 2019-2025, every answer recomputed; the printed board tag is shown in the slide badge because Udvash is a secondary source.
 - Per chapter: cover, objectives, concepts, formulas, diagrams, worked examples, **কাজ ও নিজে কর**, exercise solutions, MCQs, board CQs (with per-part solutions), examiner alerts, revision, chapter report.
 - **Language toggle** on every slide (opens the matching slide in the other edition) and **Home / Previous / Next / Chapter Menu** navigation with a progress bar.
@@ -85,8 +86,8 @@ Build a single chapter: `python hm_run.py 8`. Refresh the board scrape: `python 
 
 ## QA snapshot (measured, not claimed)
 
-- Structural QA: **32/32 decks valid**, 1,902 slides, 750 hidden solutions, 948 timelines, 198 animated visible slides, 265 question slides, 5,492 solution links. Assertions include shape bounds, a Hide button on every hidden slide, reachability of every hidden slide, and a solution link on every question slide.
-- Math QA: **241/241 independent exact-arithmetic checks pass** (includes every ingested board answer, every in-text activity and the geometry identities, re-checked numerically).
+- Structural QA: **32/32 decks valid**, 1,966 slides, 798 hidden solutions, 996 timelines, 198 animated visible slides, 273 question slides, 5,604 solution links. Assertions include shape bounds, a Hide button on every hidden slide, reachability of every hidden slide, and a solution link on every question slide.
+- Math QA: **267/267 independent exact-arithmetic checks pass** (includes every ingested board answer, every in-text activity and the geometry identities, re-checked numerically).
 - Content QA: **0 provenance problems, 0 duplicate questions** across all five banks, and every alternative method has at least two real steps.
 - Coverage checklist: `textbook_analysis/coverage_checklist.md` — per-chapter ticks for concepts, formulas, examples, কাজ/নিজে কর, exercises, MCQ, board CQ, diagrams, hidden solutions and timing, with `n/a` used honestly where a chapter has no such item.
 

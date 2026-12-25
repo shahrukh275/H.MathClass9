@@ -76,7 +76,9 @@ def main():
         rows.append((ch, bn, en))
 
     mcq_items = board_mcq_items()
-    cq_items = [(num, c) for num in sorted(BOARD_CQ) for c in BOARD_CQ[num]]
+    from content.board_cq_more import BOARD_CQ_MORE
+    cq_items = ([(num, c) for num in sorted(BOARD_CQ) for c in BOARD_CQ[num]]
+                + [(num, c) for num in sorted(BOARD_CQ_MORE) for c in BOARD_CQ_MORE[num]])
     n_fig = sum(len(c.get("figures", [])) for c, _, _ in rows)
     n_alt = sum(alt_count(c) for c, _, _ in rows)
     n_fast = sum(1 for c, _, _ in rows for k in ("examples", "activities", "exercises")

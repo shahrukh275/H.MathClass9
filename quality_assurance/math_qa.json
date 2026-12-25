@@ -1,7 +1,7 @@
 {
   "summary": {
-    "checks": 241,
-    "passed": 241,
+    "checks": 267,
+    "passed": 267,
     "failed": 0
   },
   "checks": [
@@ -1690,6 +1690,188 @@
       "ok": true,
       "got": "1.414213562",
       "want": "1.414213562",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch2 domain √(2x-5)",
+      "ok": true,
+      "got": "0.0",
+      "want": "0.0",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch2 identity (a+b+c)(p+q+r)=pa+qb+rc",
+      "ok": true,
+      "got": "(18, 18)",
+      "want": "(18, 18)",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch2 partial fractions y²/(y²-49)",
+      "ok": true,
+      "got": "1.960784314",
+      "want": "1.960784314",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch3 nine-point circle area",
+      "ok": true,
+      "got": "28.274334",
+      "want": "28.274334",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch3 sum of squares of medians = (3/4)Σa²",
+      "ok": true,
+      "got": "(Fraction(150, 1), Fraction(150, 1))",
+      "want": "(150, 150)",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch3 QM² = PM·RM",
+      "ok": true,
+      "got": "(12.5, 12.5)",
+      "want": "(12.5, 12.5)",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch7 2·8^p = 4^(p+4) at p=7",
+      "ok": true,
+      "got": "(4194304, 4194304)",
+      "want": "(4194304, 4194304)",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch7 S∞ of 1/(8x+1)+... at x=0.5",
+      "ok": true,
+      "got": "1/4",
+      "want": "1/4",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch7 R=2^(2/3) -> y=±2",
+      "ok": true,
+      "got": "0.0",
+      "want": "0.0",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch9 27^(2x)=81^y -> x/y",
+      "ok": true,
+      "got": "2/3",
+      "want": "2/3",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch9 3f(0)+3g(0)",
+      "ok": true,
+      "got": "108",
+      "want": "108",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch9 h(x)=g/f = 3^(x+1)",
+      "ok": true,
+      "got": "(3.0, 3)",
+      "want": "(3, 3)",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch10 log product",
+      "ok": true,
+      "got": "8.0",
+      "want": "8.0",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch10 (1.995)^7 by three terms",
+      "ok": true,
+      "got": "157221/1250",
+      "want": "157221/1250",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch10 three-term error < 0.01",
+      "ok": true,
+      "got": "True",
+      "want": "True",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch10 15/16 = (5/2)x^-3 -> 3x³",
+      "ok": true,
+      "got": "8.0",
+      "want": "8.0",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch12 AC = (4/3)AM + (2/3)BN",
+      "ok": true,
+      "got": "(0.0, 2.0)",
+      "want": "(0, 2)",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch12 AM+BN+CS = 0",
+      "ok": true,
+      "got": "(0.0, 0.0)",
+      "want": "(0.0, 0.0)",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch12 4³+5³+7³",
+      "ok": true,
+      "got": "532",
+      "want": "532",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch12 cylinder CSA",
+      "ok": true,
+      "got": "742.81213",
+      "want": "742.81213",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch13 sphere r=5 volume",
+      "ok": true,
+      "got": "523.598776",
+      "want": "523.598776",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch13 cone total surface (r6,h8,l10)",
+      "ok": true,
+      "got": "301.592895",
+      "want": "301.592895",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch13 cone volume",
+      "ok": true,
+      "got": "301.592895",
+      "want": "301.592895",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch14 P(not even)",
+      "ok": true,
+      "got": "1/2",
+      "want": "1/2",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch14 P(multiple of 5 or odd)",
+      "ok": true,
+      "got": "8/13",
+      "want": "8/13",
+      "note": ""
+    },
+    {
+      "name": "CQ2 Ch14 P(at most 3 tails in 4 tosses)",
+      "ok": true,
+      "got": "15/16",
+      "want": "15/16",
       "note": ""
     }
   ]

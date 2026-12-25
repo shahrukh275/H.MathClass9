@@ -5,6 +5,7 @@ from . import ch08, ch09, ch10, ch11, ch12, ch13, ch14, ch15
 
 from .board import BOARD
 from .board_cq import BOARD_CQ
+from .board_cq_more import BOARD_CQ_MORE
 from .board_2025 import BOARD_2025
 from .alt_methods import ALT
 from .activities import ACTIVITIES
@@ -24,7 +25,9 @@ for _ch in CHAPTERS:
     _ch["mcqs"].extend(BOARD.get(_ch["num"], []))
     _ch["mcqs"].extend(BOARD_2025.get(_ch["num"], []))
     # Verified board CQs first, then the AI-authored practice CQs.
-    _ch["cqs"] = BOARD_CQ.get(_ch["num"], []) + _ch.get("cqs", [])
+    _ch["cqs"] = (BOARD_CQ.get(_ch["num"], [])
+                  + BOARD_CQ_MORE.get(_ch["num"], [])
+                  + _ch.get("cqs", []))
     _ch["figures"] = FIGURES.get(_ch["num"], [])
 
 # Attach alternative-method solutions (keyed by chapter, kind and index).
@@ -47,3 +50,13 @@ for (_num, _idx, _kind), _alt in PART_ALT.items():
 for _num, _items in UDVASH.items():
     _ch = next(c for c in CHAPTERS if c["num"] == _num)
     _ch["mcqs"] = _ch["mcqs"] + _items
+
+# Board CQs are numbered in the order they appear; renumber so a chapter with
+# two verified board CQs does not show "বোর্ড সৃজনশীল" twice without a number.
+for _ch in CHAPTERS:
+    _n = 0
+    for _cq in _ch["cqs"]:
+        if "বোর্ড" in _cq.get("source", {}).get("bn", ""):
+            _n += 1
+            _cq["title"] = {"bn": "বোর্ড সৃজনশীল %d" % _n,
+                            "en": "Board CQ %d" % _n}

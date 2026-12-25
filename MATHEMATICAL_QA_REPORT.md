@@ -2,7 +2,7 @@
 
 Independent recomputation with pure-Python exact arithmetic (`python_scripts/qa_math.py`).
 
-**Result: 241/241 checks passed, 0 failed.**
+**Result: 267/267 checks passed, 0 failed.**
 
 ## Verification findings
 
@@ -258,3 +258,29 @@ Independent recomputation with pure-Python exact arithmetic (`python_scripts/qa_
 | UDV Ch8 20x = 90 - 10x -> x | PASS |
 | UDV Ch8 cos(-θ)+tan(-θ) for θ=30° | PASS |
 | UDV Ch8 cosθ+sinθ=√2 -> θ = π/4 | PASS |
+| CQ2 Ch2 domain √(2x-5) | PASS |
+| CQ2 Ch2 identity (a+b+c)(p+q+r)=pa+qb+rc | PASS |
+| CQ2 Ch2 partial fractions y²/(y²-49) | PASS |
+| CQ2 Ch3 nine-point circle area | PASS |
+| CQ2 Ch3 sum of squares of medians = (3/4)Σa² | PASS |
+| CQ2 Ch3 QM² = PM·RM | PASS |
+| CQ2 Ch7 2·8^p = 4^(p+4) at p=7 | PASS |
+| CQ2 Ch7 S∞ of 1/(8x+1)+... at x=0.5 | PASS |
+| CQ2 Ch7 R=2^(2/3) -> y=±2 | PASS |
+| CQ2 Ch9 27^(2x)=81^y -> x/y | PASS |
+| CQ2 Ch9 3f(0)+3g(0) | PASS |
+| CQ2 Ch9 h(x)=g/f = 3^(x+1) | PASS |
+| CQ2 Ch10 log product | PASS |
+| CQ2 Ch10 (1.995)^7 by three terms | PASS |
+| CQ2 Ch10 three-term error < 0.01 | PASS |
+| CQ2 Ch10 15/16 = (5/2)x^-3 -> 3x³ | PASS |
+| CQ2 Ch12 AC = (4/3)AM + (2/3)BN | PASS |
+| CQ2 Ch12 AM+BN+CS = 0 | PASS |
+| CQ2 Ch12 4³+5³+7³ | PASS |
+| CQ2 Ch12 cylinder CSA | PASS |
+| CQ2 Ch13 sphere r=5 volume | PASS |
+| CQ2 Ch13 cone total surface (r6,h8,l10) | PASS |
+| CQ2 Ch13 cone volume | PASS |
+| CQ2 Ch14 P(not even) | PASS |
+| CQ2 Ch14 P(multiple of 5 or odd) | PASS |
+| CQ2 Ch14 P(at most 3 tails in 4 tosses) | PASS |

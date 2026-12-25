@@ -11,17 +11,17 @@
 | In-text কাজ ও নিজে কর | 42 tasks, animated, each with its own buttons |
 | Exercises | 30 exercise solutions, animated |
 | MCQ | 136 total: 71 verified board MCQs, 19 from the Udvash 2026 bank (secondary, board+year as printed), the rest AI practice |
-| CQ | 28 total, of which 14 are verified board CQs (per-part solutions) |
+| CQ | 36 total, of which 22 are verified board CQs (per-part solutions) |
 | Alternative methods | 65 on examples/activities/exercises + 11 on board CQ parts |
 | Fastest-method shortcuts | 10 |
 | Diagrams | 20 rendered figures embedded (Pillow, 16:9) |
 | Bangla PowerPoint | Complete (16 files) |
 | English PowerPoint | Complete (16 files) |
-| Hidden solution reveal | Complete (750 hidden slides, one button each) |
+| Hidden solution reveal | Complete (798 hidden slides, one button each) |
 | Hide-solution button | Present on every hidden slide (QA-asserted) |
-| Line-by-line animation | Complete (948 timelines; 198 animated visible slides) |
+| Line-by-line animation | Complete (996 timelines; 198 animated visible slides) |
 | Navigation | Structural QA pass (all hlink r:ids resolve, all hidden slides reachable) |
-| Mathematical QA | 241/241 checks passed |
+| Mathematical QA | 267/267 checks passed |
 | Content QA | 0 problems, 0 duplicates |
 | Presentation QA | 32/32 decks valid |
 | Board-CQ bank | Complete for the 2025 papers (9 boards) |

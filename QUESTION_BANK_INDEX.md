@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | RKP IT question bank | Dhaka 2025 p.22 | MCQ | 16 | every answer recomputed |
 | RKP IT question bank | 9 boards 2025 (+4 items 2023/24) | MCQ | 55 | every answer recomputed |
-| RKP IT question bank | 9 boards 2025 | CQ (ক/খ/গ) | 14 CQs / 38 sub-questions | every part re-solved |
+| RKP IT question bank | 9 boards 2025 | CQ (ক/খ/গ) | 22 CQs / 62 sub-questions | every part re-solved |
 | Udvash 2026 bank (secondary) | ch7 p.48, ch8 p.88 | MCQ | 19 | answers recomputed; printed board tags kept |
 
 Exports: `verified_board_questions/board_mcq_all.json`,
@@ -106,10 +106,18 @@ Exports: `verified_board_questions/board_mcq_all.json`,
 | 12 | 12 | Board CQ | D, E, P, Q, R, S are the midpoints of AB, AC, DE, BD, BC ... | 3 |
 | 13 | 13 | Board CQ | Three solid iron spheres of diameters 12 cm, 16 cm and r ... | 3 |
 | 14 | 14 | Board CQ | A basket has 20 black, 10 white and 12 yellow balls; one ... | 3 |
+| 15 | 2 | Board CQ | (i) (a² − bc)/p = (b² − ca)/q = (c² − ab)/r ≠ 0  (ii) Q(y... | 3 |
+| 16 | 3 | Board CQ | In ΔPQR, ∠PQR = 90° and L, M, N are the midpoints of QR, ... | 3 |
+| 17 | 7 | Board CQ | 1/(8x + 1) + 1/(8x + 1)² + 1/(8x + 1)³ + … is an infinite... | 3 |
+| 18 | 9 | Board CQ | f(x) = 3^(2x + 2) and g(x) = 27^(x + 1). | 3 |
+| 19 | 10 | Board CQ | A = (2 − x/4)⁷ and B = (x/2 + 1/x²)⁶ are two binomial exp... | 3 |
+| 20 | 12 | Board CQ | M, N, S are the midpoints of BC, AC, AB of ΔABC, and thre... | 3 |
+| 21 | 13 | Board CQ | D, E, F are the midpoints of BC, CA, AB of △ABC. | 3 |
+| 22 | 14 | Board CQ | A number is chosen at random from 15 to 40, and a fair co... | 3 |
 
 ## Classification of in-deck questions
 
-- **Verified SSC board question:** 71 MCQs + 14 CQs, each carrying a board/year
+- **Verified SSC board question:** 71 MCQs + 22 CQs, each carrying a board/year
   badge on its slide.
 - **AI-authored practice:** all remaining MCQs, CQs, examples and exercises.
   These never carry a board badge.
