@@ -28,7 +28,7 @@
   The file is **HSC Higher Mathematics** (complex numbers, De Moivre, roots of
   polynomials) — not the SSC Class 9–10 syllabus — so none of it was ingested.
   Its ToUnicode map is also broken, which garbles extracted text.
-- The 2026 Udvash SSC link is a third-party Google Drive share; not used.
+- The 2026 Udvash SSC share is a third-party Google Drive link. It was downloaded, its contents checked against the stated title and edition, and used as a secondary source - see the Udvash section below.
 
 ## Sources reviewed but not usable
 
@@ -43,3 +43,24 @@
 9. Exponential and Logarithmic Function 10. Binomial Expansion
 11. Coordinate Geometry 12. Planar Vector 13. Solid Geometry 14. Probability
 15. Some Memorable Mathematicians.
+
+## Udvash question bank (secondary source, ingested)
+
+`SSC 2026 উচ্চতর গণিত প্রশ্নব্যাংক`, Udvash Academic & Admission Care,
+September 2025 edition, 268 scanned pages, obtained from the Google Drive
+link published on udvashfreenotes.blogspot.com. File metadata and the
+sha256 checksum are in `verified_board_questions/udvash_2026.json`.
+
+The scan has no text layer, so pages were read as rendered images. The
+book prints a board abbreviation and year next to each board question
+(`[দি.বো. '২১]`), plus its own MCQ answer key and short explanations.
+**Board and year are therefore as printed by Udvash, not verified against
+the original paper**, and the slides say so in the source badge. Every
+answer was recomputed independently; one printed key
+(দি.বো. '২৫, tan20x = cot10x) is contradicted by its own worked
+explanation and by the mathematics, so the correct option is used.
+
+Currently ingested: 19 board MCQs from pdf pages 48 (chapter 7) and 88
+(chapter 8), covering board years 2019-2025. The remaining chapters of the
+bank - and the CQ section, whose printed tags reach back to ২০১৫ - are not
+ingested yet.

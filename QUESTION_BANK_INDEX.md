@@ -7,6 +7,7 @@
 | RKP IT question bank | Dhaka 2025 p.22 | MCQ | 16 | every answer recomputed |
 | RKP IT question bank | 9 boards 2025 (+4 items 2023/24) | MCQ | 55 | every answer recomputed |
 | RKP IT question bank | 9 boards 2025 | CQ (ক/খ/গ) | 14 CQs / 38 sub-questions | every part re-solved |
+| Udvash 2026 bank (secondary) | ch7 p.48, ch8 p.88 | MCQ | 19 | answers recomputed; printed board tags kept |
 
 Exports: `verified_board_questions/board_mcq_all.json`,
 `dhaka_2025_mcq.json`, `board_cq_2025.json`, and the raw scrape `raw.json`.

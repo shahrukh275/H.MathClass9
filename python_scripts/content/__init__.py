@@ -9,6 +9,7 @@ from .board_2025 import BOARD_2025
 from .alt_methods import ALT
 from .activities import ACTIVITIES
 from .cq_part_alts import PART_ALT
+from .udvash import UDVASH
 from .figures import FIGURES
 
 CHAPTERS = [
@@ -41,3 +42,8 @@ for (_num, _idx, _kind), _alt in PART_ALT.items():
     _hit = [p for p in _cq["part_solutions"] if p["kind"] == _kind]
     assert _hit, "no part %s in CQ %d/%d" % (_kind, _num, _idx)
     _hit[0]["alt"] = _alt
+
+# Udvash 2026 question-bank MCQs (secondary source, board+year as printed).
+for _num, _items in UDVASH.items():
+    _ch = next(c for c in CHAPTERS if c["num"] == _num)
+    _ch["mcqs"] = _ch["mcqs"] + _items

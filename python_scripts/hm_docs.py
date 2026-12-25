@@ -170,7 +170,11 @@ def main():
     L.append("| In-text কাজ ও নিজে কর | %d tasks, animated, each with its own buttons |" % n_act)
     L.append("| Exercises | %d exercise solutions, animated |"
              % sum(len(c.get("exercises", [])) for c, _, _ in rows))
-    L.append("| MCQ | %d total, of which %d are verified board MCQs |" % (n_mcq, len(mcq_items)))
+    n_udv = sum(1 for c, _, _ in rows for m in c.get("mcqs", [])
+                if m.get("source") and "উদ্ভাস" in m["source"]["bn"])
+    L.append("| MCQ | %d total: %d verified board MCQs, %d from the Udvash 2026 bank "
+             "(secondary, board+year as printed), the rest AI practice |"
+             % (n_mcq, len(mcq_items), n_udv))
     L.append("| CQ | %d total, of which %d are verified board CQs (per-part solutions) |"
              % (n_cq, len(cq_items)))
     L.append("| Alternative methods | %d on examples/activities/exercises + %d on board CQ parts |"
@@ -288,7 +292,9 @@ def main():
     L.append("  The file is **HSC Higher Mathematics** (complex numbers, De Moivre, roots of")
     L.append("  polynomials) — not the SSC Class 9–10 syllabus — so none of it was ingested.")
     L.append("  Its ToUnicode map is also broken, which garbles extracted text.")
-    L.append("- The 2026 Udvash SSC link is a third-party Google Drive share; not used.")
+    L.append("- The 2026 Udvash SSC share is a third-party Google Drive link. It was"
+             " downloaded, its contents checked against the stated title and edition, and"
+             " used as a secondary source - see the Udvash section below.")
     L.append("")
     L.append("## Sources reviewed but not usable")
     L.append("")
@@ -303,6 +309,27 @@ def main():
     L.append("9. Exponential and Logarithmic Function 10. Binomial Expansion")
     L.append("11. Coordinate Geometry 12. Planar Vector 13. Solid Geometry 14. Probability")
     L.append("15. Some Memorable Mathematicians.")
+    L.append("")
+    L.append("## Udvash question bank (secondary source, ingested)")
+    L.append("")
+    L.append("`SSC 2026 উচ্চতর গণিত প্রশ্নব্যাংক`, Udvash Academic & Admission Care,")
+    L.append("September 2025 edition, 268 scanned pages, obtained from the Google Drive")
+    L.append("link published on udvashfreenotes.blogspot.com. File metadata and the")
+    L.append("sha256 checksum are in `verified_board_questions/udvash_2026.json`.")
+    L.append("")
+    L.append("The scan has no text layer, so pages were read as rendered images. The")
+    L.append("book prints a board abbreviation and year next to each board question")
+    L.append("(`[দি.বো. '২১]`), plus its own MCQ answer key and short explanations.")
+    L.append("**Board and year are therefore as printed by Udvash, not verified against")
+    L.append("the original paper**, and the slides say so in the source badge. Every")
+    L.append("answer was recomputed independently; one printed key")
+    L.append("(দি.বো. '২৫, tan20x = cot10x) is contradicted by its own worked")
+    L.append("explanation and by the mathematics, so the correct option is used.")
+    L.append("")
+    L.append("Currently ingested: 19 board MCQs from pdf pages 48 (chapter 7) and 88")
+    L.append("(chapter 8), covering board years 2019-2025. The remaining chapters of the")
+    L.append("bank - and the CQ section, whose printed tags reach back to ২০১৫ - are not")
+    L.append("ingested yet.")
     with open(os.path.join(ROOT, "SOURCE_REFERENCES.md"), "w") as f:
         f.write("\n".join(L) + "\n")
 
@@ -319,6 +346,8 @@ def main():
     L.append("| RKP IT question bank | 9 boards 2025 | CQ (ক/খ/গ) | %d CQs / %d sub-questions | every part re-solved |"
              % (len(cq_items),
                 sum(len(c.get("part_solutions", [])) for _, c in cq_items)))
+    L.append("| Udvash 2026 bank (secondary) | ch7 p.48, ch8 p.88 | MCQ | %d | answers recomputed; printed board tags kept |"
+             % n_udv)
     L.append("")
     L.append("Exports: `verified_board_questions/board_mcq_all.json`,")
     L.append("`dhaka_2025_mcq.json`, `board_cq_2025.json`, and the raw scrape `raw.json`.")

@@ -35,7 +35,10 @@ def main():
     stats = []
     for ch in CHAPTERS:
         n = ch["num"]
-        board_mcq = sum(1 for m in ch.get("mcqs", []) if m.get("source"))
+        udvash_mcq = sum(1 for m in ch.get("mcqs", [])
+                         if m.get("source") and "উদ্ভাস" in m["source"]["bn"])
+        board_mcq = sum(1 for m in ch.get("mcqs", [])
+                        if m.get("source") and "উদ্ভাস" not in m["source"]["bn"])
         board_cq = sum(1 for c in ch.get("cqs", []) if c.get("source"))
         alts = sum(1 for k in ("examples", "activities", "exercises")
                    for it in ch.get(k, []) if it.get("alt"))
@@ -54,8 +57,8 @@ def main():
                 src = item.get("source")
                 title = item.get("title", {})
                 t_bn = title.get("bn", "") if isinstance(title, dict) else ""
-                if src and "বোর্ড" not in src.get("bn", ""):
-                    problems.append("%s: source without a board name" % label)
+                if src and "বোর্ড" not in src["bn"] and "উদ্ভাস" not in src["bn"]:
+                    problems.append("%s: source without a board name or bank name" % label)
                 if not src and "বোর্ড" in t_bn:
                     problems.append("%s: board-style title without provenance" % label)
                 if kind == "mcqs":
@@ -65,8 +68,12 @@ def main():
                     ans = item["answer"]["bn"]
                     if ans not in opts:
                         problems.append("%s: answer not among options" % label)
-                    if not item["solve"]["bn"]:
-                        problems.append("%s: empty MCQ solution" % label)
+                    floor = 2 if src else 1
+                    if len(item["solve"]["bn"]) < floor:
+                        problems.append("%s: sourced MCQ solution with fewer than %d steps"
+                                        % (label, floor))
+                    if len(item["solve"]["en"]) != len(item["solve"]["bn"]):
+                        problems.append("%s: BN/EN step mismatch in solve" % label)
                 else:
                     for key2 in ("std", "alt", "fast"):
                         sol = item.get(key2)
@@ -90,7 +97,8 @@ def main():
                                                 % (label, p.get("key")))
         if n <= 14 and len(ch.get("activities", [])) < 2:
             problems.append("ch%02d: fewer than two in-text activities" % n)
-        stats.append({"chapter": n, "board_mcq": board_mcq, "board_cq": board_cq,
+        stats.append({"chapter": n, "board_mcq": board_mcq, "udvash_mcq": udvash_mcq,
+                      "board_cq": board_cq,
                       "alt_methods": alts, "cq_part_alts": cq_alts,
                       "activities": len(ch.get("activities", [])),
                       "mcq": len(ch.get("mcqs", [])),
@@ -101,6 +109,7 @@ def main():
     summary = {
         "chapters": len(CHAPTERS),
         "board_mcq": sum(s["board_mcq"] for s in stats),
+        "udvash_mcq": sum(s["udvash_mcq"] for s in stats),
         "board_cq": sum(s["board_cq"] for s in stats),
         "alt_methods": sum(s["alt_methods"] for s in stats),
         "cq_part_alts": sum(s["cq_part_alts"] for s in stats),

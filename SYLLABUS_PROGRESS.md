@@ -10,8 +10,8 @@ Generated from the actual `.pptx` files (slide counts measured, not estimated).
 | 4 | জ্যামিতিক অঙ্কন | Geometric Constructions | 56 (37+19) | 56 (37+19) | 3 | 4 | 1 | 1 | 2 |
 | 5 | সমীকরণ | Equation | 64 (38+26) | 64 (38+26) | 3 | 4 | 2 | 8 | 1 |
 | 6 | অসমতা | Inequality | 56 (36+20) | 56 (36+20) | 3 | 4 | 0 | 5 | 1 |
-| 7 | অসীম ধারা | Infinite Series | 63 (37+26) | 63 (37+26) | 3 | 4 | 1 | 7 | 1 |
-| 8 | ত্রিকোণমিতি | Trigonometry | 63 (39+24) | 63 (39+24) | 3 | 5 | 1 | 5 | 2 |
+| 7 | অসীম ধারা | Infinite Series | 85 (48+37) | 85 (48+37) | 3 | 4 | 1 | 7 | 1 |
+| 8 | ত্রিকোণমিতি | Trigonometry | 79 (47+32) | 79 (47+32) | 3 | 5 | 1 | 5 | 2 |
 | 9 | সূচকীয় ও লগারিদমীয় ফাংশন | Exponential and Logarithmic Function | 66 (39+27) | 66 (39+27) | 3 | 7 | 1 | 5 | 1 |
 | 10 | দ্বিপদী বিস্তৃতি | Binomial Expansion | 64 (38+26) | 64 (38+26) | 3 | 6 | 1 | 5 | 1 |
 | 11 | স্থানাঙ্ক জ্যামিতি | Coordinate Geometry | 68 (39+29) | 68 (39+29) | 3 | 6 | 1 | 9 | 1 |
@@ -20,5 +20,5 @@ Generated from the actual `.pptx` files (slide counts measured, not estimated).
 | 14 | সম্ভাবনা | Probability | 63 (38+25) | 63 (38+25) | 3 | 5 | 1 | 5 | 1 |
 | 15 | স্মরণীয় কয়েকজন গণিতবিদ | Some Memorable Mathematicians | 22 (19+3) | 22 (19+3) | 0 | 0 | 0 | 0 | 1 |
 
-Total slides across the 15 bilingual chapter decks: **912** (×2 editions).
+Total slides across the 15 bilingual chapter decks: **950** (×2 editions).
 Master index decks: `HigherMath_Master_Bangla.pptx`, `HigherMath_Master_English.pptx`.

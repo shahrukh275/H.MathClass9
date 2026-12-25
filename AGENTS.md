@@ -11,6 +11,8 @@ python hm_index.py        # 2 master index decks
 python qa_validate.py     # -> quality_assurance/structural_qa.json
 python qa_math.py         # -> quality_assurance/math_qa.json
 python qa_content.py      # -> quality_assurance/content_qa.json (provenance, duplicates, coverage)
+# Udvash scans have no text layer: render pages and read them
+python3 -c "import pymupdf; d=pymupdf.open('udvash.pdf'); d[47].get_pixmap(dpi=90).save('p48.png')"
 python hm_figs.py         # renders diagrams -> ../diagrams (Pillow)
 python hm_docs.py         # regenerates the *.md reports
 python fetch_board.py     # re-scrapes the board bank -> verified_board_questions/raw.json

@@ -3,12 +3,12 @@
     "decks": 32,
     "ok": 32,
     "failed": 0,
-    "total_slides": 1826,
-    "total_hidden": 712,
-    "total_timing": 910,
+    "total_slides": 1902,
+    "total_hidden": 750,
+    "total_timing": 948,
     "total_animated_visible": 198,
-    "question_slides": 246,
-    "reveal_links": 5302
+    "question_slides": 265,
+    "reveal_links": 5492
   },
   "decks": [
     {
@@ -93,27 +93,27 @@
       "file": "bangla_edition/HigherMath_Ch07_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 63,
+      "slides": 85,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 26,
-      "timing": 33,
+      "hidden": 37,
+      "timing": 44,
       "animated_visible": 7,
       "question_slides": 0,
-      "reveal_links": 179
+      "reveal_links": 234
     },
     {
       "file": "bangla_edition/HigherMath_Ch08_Bangla.pptx",
       "ok": true,
       "errors": [],
-      "slides": 63,
+      "slides": 79,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 24,
-      "timing": 31,
+      "hidden": 32,
+      "timing": 39,
       "animated_visible": 7,
       "question_slides": 0,
-      "reveal_links": 185
+      "reveal_links": 225
     },
     {
       "file": "bangla_edition/HigherMath_Ch09_Bangla.pptx",
@@ -301,27 +301,27 @@
       "file": "english_edition/HigherMath_Ch07_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 63,
+      "slides": 85,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 26,
-      "timing": 33,
+      "hidden": 37,
+      "timing": 44,
       "animated_visible": 7,
-      "question_slides": 16,
-      "reveal_links": 179
+      "question_slides": 27,
+      "reveal_links": 234
     },
     {
       "file": "english_edition/HigherMath_Ch08_English.pptx",
       "ok": true,
       "errors": [],
-      "slides": 63,
+      "slides": 79,
       "w": 13.333,
       "h": 7.5,
-      "hidden": 24,
-      "timing": 31,
+      "hidden": 32,
+      "timing": 39,
       "animated_visible": 7,
-      "question_slides": 17,
-      "reveal_links": 185
+      "question_slides": 25,
+      "reveal_links": 225
     },
     {
       "file": "english_edition/HigherMath_Ch09_English.pptx",

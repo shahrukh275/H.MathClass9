@@ -2,7 +2,7 @@
 
 Independent recomputation with pure-Python exact arithmetic (`python_scripts/qa_math.py`).
 
-**Result: 219/219 checks passed, 0 failed.**
+**Result: 241/241 checks passed, 0 failed.**
 
 ## Verification findings
 
@@ -236,3 +236,25 @@ Independent recomputation with pure-Python exact arithmetic (`python_scripts/qa_
 | ACT Ch14 P(prime) and P(>4) | PASS |
 | ACT Ch14 P(exactly one head) | PASS |
 | ACT Ch14 P(red or king) | PASS |
+| UDV Ch7 t10 of -1+1/2-... | PASS |
+| UDV Ch7 1/2^9 = 1/512 | PASS |
+| UDV Ch7 S∞ of -1+1/2-... | PASS |
+| UDV Ch7 r and S7 of 1+3+9+... | PASS |
+| UDV Ch7 U10 = (1-(-1)^10)/2 | PASS |
+| UDV Ch7 t12 of 6+3+3/2 | PASS |
+| UDV Ch7 S∞ of 6+3+3/2 | PASS |
+| UDV Ch7 general term 1/5+3/25+9/125 | PASS |
+| UDV Ch7 S∞ of 1+1/2+1/4 | PASS |
+| UDV Ch7 denominators n²+1 | PASS |
+| UDV Ch7 U11, U20 of (2-(-1)^n)/2 | PASS |
+| UDV Ch7 S10 of that series | PASS |
+| UDV Ch7 (2n-1)th term of 3-3+3-... | PASS |
+| UDV Ch8 AB² for AC=4, BC=3, 120° | PASS |
+| UDV Ch8 √37 ≈ 6.08 | PASS |
+| UDV Ch8 cot210° | PASS |
+| UDV Ch8 sin(-330°) | PASS |
+| UDV Ch8 cosθ = 5/13 for legs 5,12 | PASS |
+| UDV Ch8 projection 5cot60° | PASS |
+| UDV Ch8 20x = 90 - 10x -> x | PASS |
+| UDV Ch8 cos(-θ)+tan(-θ) for θ=30° | PASS |
+| UDV Ch8 cosθ+sinθ=√2 -> θ = π/4 | PASS |

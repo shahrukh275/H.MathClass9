@@ -2,6 +2,7 @@
   "summary": {
     "chapters": 15,
     "board_mcq": 71,
+    "udvash_mcq": 19,
     "board_cq": 14,
     "alt_methods": 65,
     "cq_part_alts": 11,
@@ -13,6 +14,7 @@
     {
       "chapter": 1,
       "board_mcq": 7,
+      "udvash_mcq": 0,
       "board_cq": 1,
       "alt_methods": 6,
       "cq_part_alts": 1,
@@ -25,6 +27,7 @@
     {
       "chapter": 2,
       "board_mcq": 5,
+      "udvash_mcq": 0,
       "board_cq": 1,
       "alt_methods": 6,
       "cq_part_alts": 1,
@@ -37,6 +40,7 @@
     {
       "chapter": 3,
       "board_mcq": 4,
+      "udvash_mcq": 0,
       "board_cq": 1,
       "alt_methods": 4,
       "cq_part_alts": 0,
@@ -49,6 +53,7 @@
     {
       "chapter": 4,
       "board_mcq": 4,
+      "udvash_mcq": 0,
       "board_cq": 1,
       "alt_methods": 1,
       "cq_part_alts": 0,
@@ -61,6 +66,7 @@
     {
       "chapter": 5,
       "board_mcq": 4,
+      "udvash_mcq": 0,
       "board_cq": 2,
       "alt_methods": 7,
       "cq_part_alts": 1,
@@ -73,6 +79,7 @@
     {
       "chapter": 6,
       "board_mcq": 4,
+      "udvash_mcq": 0,
       "board_cq": 0,
       "alt_methods": 5,
       "cq_part_alts": 0,
@@ -85,11 +92,12 @@
     {
       "chapter": 7,
       "board_mcq": 4,
+      "udvash_mcq": 11,
       "board_cq": 1,
       "alt_methods": 6,
       "cq_part_alts": 1,
       "activities": 3,
-      "mcq": 7,
+      "mcq": 18,
       "cq": 2,
       "examples": 2,
       "exercises": 2
@@ -97,11 +105,12 @@
     {
       "chapter": 8,
       "board_mcq": 5,
+      "udvash_mcq": 8,
       "board_cq": 1,
       "alt_methods": 5,
       "cq_part_alts": 0,
       "activities": 3,
-      "mcq": 8,
+      "mcq": 16,
       "cq": 2,
       "examples": 2,
       "exercises": 2
@@ -109,6 +118,7 @@
     {
       "chapter": 9,
       "board_mcq": 7,
+      "udvash_mcq": 0,
       "board_cq": 1,
       "alt_methods": 4,
       "cq_part_alts": 1,
@@ -121,6 +131,7 @@
     {
       "chapter": 10,
       "board_mcq": 6,
+      "udvash_mcq": 0,
       "board_cq": 1,
       "alt_methods": 4,
       "cq_part_alts": 1,
@@ -133,6 +144,7 @@
     {
       "chapter": 11,
       "board_mcq": 6,
+      "udvash_mcq": 0,
       "board_cq": 1,
       "alt_methods": 7,
       "cq_part_alts": 2,
@@ -145,6 +157,7 @@
     {
       "chapter": 12,
       "board_mcq": 4,
+      "udvash_mcq": 0,
       "board_cq": 1,
       "alt_methods": 4,
       "cq_part_alts": 1,
@@ -157,6 +170,7 @@
     {
       "chapter": 13,
       "board_mcq": 6,
+      "udvash_mcq": 0,
       "board_cq": 1,
       "alt_methods": 2,
       "cq_part_alts": 1,
@@ -169,6 +183,7 @@
     {
       "chapter": 14,
       "board_mcq": 5,
+      "udvash_mcq": 0,
       "board_cq": 1,
       "alt_methods": 4,
       "cq_part_alts": 1,
@@ -181,6 +196,7 @@
     {
       "chapter": 15,
       "board_mcq": 0,
+      "udvash_mcq": 0,
       "board_cq": 0,
       "alt_methods": 0,
       "cq_part_alts": 0,

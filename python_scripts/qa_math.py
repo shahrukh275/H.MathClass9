@@ -435,6 +435,42 @@ ck("ACT Ch14 P(exactly one head)", Fraction(2, 4), Fraction(1, 2))
 ck("ACT Ch14 P(red or king)", Fraction(26 + 4 - 2, 52), Fraction(7, 13))
 
 
+# ---- Udvash SSC 2026 bank (secondary source, p.48 ch7, p.88 ch8) -----------
+_gp = lambda a, r, n: a * r ** (n - 1)
+ck("UDV Ch7 t10 of -1+1/2-...", _gp(-1, Fraction(-1, 2), 10), Fraction(1, 512))
+ck("UDV Ch7 1/2^9 = 1/512", Fraction(1, 2 ** 9), Fraction(1, 512))
+ck("UDV Ch7 S∞ of -1+1/2-...", Fraction(-1) / (1 - Fraction(-1, 2)), Fraction(-2, 3))
+ck("UDV Ch7 r and S7 of 1+3+9+...", (3, (3 ** 7 - 1) // 2), (3, 1093))
+ck("UDV Ch7 U10 = (1-(-1)^10)/2", Fraction(1 - (-1) ** 10, 2), 0)
+ck("UDV Ch7 t12 of 6+3+3/2", _gp(6, Fraction(1, 2), 12), Fraction(3, 2 ** 10))
+ck("UDV Ch7 S∞ of 6+3+3/2", Fraction(6) / (1 - Fraction(1, 2)), 12)
+ck("UDV Ch7 general term 1/5+3/25+9/125", [(3 ** (n - 1), 5 ** n) for n in (1, 2, 3)],
+   [(1, 5), (3, 25), (9, 125)])
+ck("UDV Ch7 S∞ of 1+1/2+1/4", Fraction(1) / (1 - Fraction(1, 2)), 2)
+ck("UDV Ch7 denominators n²+1", [n * n + 1 for n in (1, 2, 3, 4, 6)], [2, 5, 10, 17, 37])
+ck("UDV Ch7 U11, U20 of (2-(-1)^n)/2",
+   (Fraction(2 - (-1) ** 11, 2), Fraction(2 - (-1) ** 20, 2)), (Fraction(3, 2), Fraction(1, 2)))
+ck("UDV Ch7 S10 of that series",
+   sum(Fraction(2 - (-1) ** n, 2) for n in range(1, 11)), 10)
+ck("UDV Ch7 (2n-1)th term of 3-3+3-...", [3 if (n % 2 == 1) else -3 for n in (1, 3, 5)], [3, 3, 3])
+ck("UDV Ch8 AB² for AC=4, BC=3, 120°",
+   round(4 ** 2 + 3 ** 2 - 2 * 4 * 3 * math.cos(math.radians(120)), 9), 37.0)
+ck("UDV Ch8 √37 ≈ 6.08", round(math.sqrt(37), 2), 6.08)
+ck("UDV Ch8 cot210°", round(1 / math.tan(math.radians(210)), 9), round(math.sqrt(3), 9))
+ck("UDV Ch8 sin(-330°)", round(math.sin(math.radians(-330)), 9), 0.5)
+ck("UDV Ch8 cosθ = 5/13 for legs 5,12",
+   round(5 / math.hypot(5, 12), 9), round(5 / 13, 9))
+ck("UDV Ch8 projection 5cot60°", round(5 / math.tan(math.radians(60)), 9),
+   round(5 * math.sqrt(3) / 3, 9))
+ck("UDV Ch8 20x = 90 - 10x -> x", Fraction(90, 30), 3)
+ck("UDV Ch8 cos(-θ)+tan(-θ) for θ=30°",
+   round(math.cos(math.radians(30)) - math.tan(math.radians(30)), 9),
+   round(math.sqrt(3) / 6, 9))
+ck("UDV Ch8 cosθ+sinθ=√2 -> θ = π/4",
+   round(math.cos(math.pi / 4) + math.sin(math.pi / 4), 9), round(math.sqrt(2), 9))
+
+
+
 
 def main():
     passed = sum(1 for c in checks if c["ok"])

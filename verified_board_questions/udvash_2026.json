@@ -1,0 +1,49 @@
+{
+ "title": "SSC 2026 উচ্চতর গণিত প্রশ্নব্যাংক",
+ "title_en": "Udvash SSC 2026 Higher Mathematics Question Bank",
+ "publisher": "Udvash Academic & Admission Care",
+ "edition": "সর্বশেষ সংস্করণ: সেপ্টেম্বর ২০২৫ ইং",
+ "obtained_from": "https://drive.google.com/file/d/18eegXHqgFEIdhuqrtSqiFcwr8oGC_sqX/view (linked from https://udvashfreenotes.blogspot.com/2025/12/pdf-udvash-ssc-higher-math-question.html)",
+ "file": "udvash_ssc2026_higher_math_question_bank.pdf",
+ "bytes": 108702835,
+ "sha256": "188dd2d16126510f5939d29a5590b8d525e34023b0436ee2551548aa72f91b5d",
+ "pages": 268,
+ "text_layer": "none - CamScanner image scan; pages read as rendered images",
+ "structure": "per chapter: highlight sheets, then MCQ section (answer key + explanation), then 'পরিবর্তনপ্রত্যাশী নিশ্চিত প্রশ্ন' CQ section with red board+year tags",
+ "use": "secondary source: board and year are as printed by Udvash; solutions recomputed independently",
+ "ingested": [
+  {
+   "pdf_page": 48,
+   "chapter": 7,
+   "chapter_label": "অধ্যায়-০৭ (ধারা), book page 48",
+   "content": "MCQ 39-50 with answer key and explanation box",
+   "used": "MCQ 39-48, 50 (11 items); Q49 dropped as a near-duplicate of Q42"
+  },
+  {
+   "pdf_page": 88,
+   "chapter": 8,
+   "chapter_label": "অধ্যায়-০৮ (ত্রিকোণমিতি), book page 48",
+   "content": "MCQ 07-14 with answer key and explanation box",
+   "used": "all 8 items"
+  },
+  {
+   "pdf_page": 28,
+   "chapter": 2,
+   "chapter_label": "অধ্যায়-০২ (বীজগাণিতিক রাশি), book page 28",
+   "content": "surveyed only (partial-fraction CQs); not ingested yet"
+  },
+  {
+   "pdf_page": 39,
+   "chapter": 7,
+   "chapter_label": "অধ্যায়-০৭, book page 39",
+   "content": "surveyed only (CQ section, tags '১৯-'২৪); not ingested yet"
+  },
+  {
+   "pdf_page": 8,
+   "chapter": 2,
+   "chapter_label": "অধ্যায়-০২ highlight sheet",
+   "content": "surveyed only (chapter highlight sheet)"
+  }
+ ],
+ "known_issue": "Q12 (pdf page 88, দি.বো. '২৫, tan20x = cot10x) prints its key as (c) 6° while its own worked explanation gives x = 3°; the independent solution confirms 3°, so option (a) is used"
+}
